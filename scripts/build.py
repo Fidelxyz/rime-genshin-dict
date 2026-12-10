@@ -17,12 +17,14 @@ POLYPHONE_CHARACTERS_PATH = PROJECT_DIRECTORY / "data" / "polyphone_characters.t
 POLYPHONE_PHRASES_PATH = PROJECT_DIRECTORY / "data" / "polyphone_phrases.tsv"
 OUTPUT_DIRECTORY = PROJECT_DIRECTORY / "dicts"
 
-HAN_CHARACTER_RANGES = "〇㐀-䶿一-鿿豈-﫿\U00020000-\U0003ffff"
+HAN_CHARACTER_RANGES = (
+    "\u3007\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U0003ffff"
+)
 HAN_OR_LATIN_RUN_PATTERN = re.compile(f"([{HAN_CHARACTER_RANGES}]+)|([A-Za-z]+)")
 CHINESE_TEXT_PATTERN = re.compile(f"[{HAN_CHARACTER_RANGES}A-Za-z·]+")
 ENGLISH_TEXT_PATTERN = re.compile(r"[A-Za-z '-]+")
 TONELESS_SYLLABLE_PATTERN = re.compile(r"[a-z]+")
-TONE_NUMBER_BY_COMBINING_MARK = {"̄": 1, "́": 2, "̌": 3, "̀": 4}
+TONE_NUMBER_BY_COMBINING_MARK = {"\u0304": 1, "\u0301": 2, "\u030c": 3, "\u0300": 4}
 
 DICTIONARY_DESCRIPTIONS = {
     "genshin_zh_cn": "原神词库（简体中文）",
@@ -327,7 +329,9 @@ def toned_han_syllables(han_run: str, character_overrides: dict[str, str]) -> li
 
 
 def toneless_pinyin(syllable: str) -> str:
-    return strip_diacritics(unicodedata.normalize("NFD", syllable).replace("ü", "v"))
+    return strip_diacritics(
+        unicodedata.normalize("NFD", syllable).replace("u\u0308", "v")
+    )
 
 
 def strip_diacritics(text: str) -> str:
