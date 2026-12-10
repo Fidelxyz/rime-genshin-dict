@@ -33,8 +33,10 @@ DICTIONARY_DESCRIPTIONS = {
 
 
 def main():
-    register_polyphone_readings()
     words = fetch_words()
+    for warning in register_polyphone_readings(words):
+        print(f"Warning: {warning}", file=sys.stderr)
+
     errors = []
     dictionaries = build_dictionaries(words, errors)
     if errors:
@@ -45,30 +47,6 @@ def main():
         write_dictionary(dictionary_name, version, entries)
 
 
-def register_polyphone_readings():
-    """Register readings that take precedence over pypinyin's.
-
-    A character reading replaces the character's default reading, and a phrase reading also applies inside longer words.
-    """
-    pypinyin.load_single_dict(
-        {
-            ord(character): reading
-            for character, reading in read_polyphone_readings(POLYPHONE_CHARACTERS_PATH)
-        }
-    )
-    pypinyin.load_phrases_dict(
-        {
-            phrase: [[syllable] for syllable in reading.split()]
-            for phrase, reading in read_polyphone_readings(POLYPHONE_PHRASES_PATH)
-        }
-    )
-
-
-def read_polyphone_readings(path):
-    lines = path.read_text(encoding="utf-8").splitlines()
-    return [line.split("\t") for line in lines if line]
-
-
 def fetch_words():
     # The dataset host rejects the default urllib User-Agent.
     request = urllib.request.Request(
@@ -76,6 +54,104 @@ def fetch_words():
     )
     with urllib.request.urlopen(request) as response:
         return json.load(response)
+
+
+def register_polyphone_readings(words):
+    """Register readings that take precedence over pypinyin's and return warnings about corrections without effect.
+
+    A character reading replaces the character's default reading, and a phrase reading also applies inside longer words.
+    A correction has effect when it changes the reading of some simplified Chinese text in the words.
+    """
+    character_readings = read_polyphone_readings(POLYPHONE_CHARACTERS_PATH)
+    phrase_readings = read_polyphone_readings(POLYPHONE_PHRASES_PATH)
+    han_runs = [
+        (han_run, parse_character_overrides(word.get("pinyins") or []))
+        for word in words
+        if is_chinese_text(word.get("zhCN"))
+        for han_run, _ in HAN_OR_LATIN_RUN_PATTERN.findall(word["zhCN"])
+        if han_run
+    ]
+
+    default_syllables = romanize_han_runs(han_runs)
+    pypinyin.load_single_dict(
+        {ord(character): reading for character, reading in character_readings}
+    )
+    character_corrected_syllables = romanize_han_runs(han_runs)
+    pypinyin.load_phrases_dict(
+        {
+            phrase: [[syllable] for syllable in reading.split()]
+            for phrase, reading in phrase_readings
+        }
+    )
+    corrected_syllables = romanize_han_runs(han_runs)
+
+    # A character correction yields to phrase corrections, so only its lack of effect before them is reported.
+    return [
+        *correction_warnings(
+            character_readings,
+            han_runs,
+            default_syllables,
+            character_corrected_syllables,
+            report_overridden=False,
+        ),
+        *correction_warnings(
+            phrase_readings,
+            han_runs,
+            character_corrected_syllables,
+            corrected_syllables,
+            report_overridden=True,
+        ),
+    ]
+
+
+def read_polyphone_readings(path):
+    lines = path.read_text(encoding="utf-8").splitlines()
+    return [line.split("\t") for line in lines if line]
+
+
+def romanize_han_runs(han_runs):
+    return [
+        toned_han_syllables(han_run, character_overrides)
+        for han_run, character_overrides in han_runs
+    ]
+
+
+def correction_warnings(
+    readings, han_runs, uncorrected_syllables, corrected_syllables, report_overridden
+):
+    """Warn about corrections that change nothing and, when reporting overridden ones, about corrections overridden in some text.
+
+    Uncorrected syllables come from romanizing without the corrections, and corrected syllables from romanizing with them.
+    """
+    warnings = []
+    for text, reading in readings:
+        syllables = reading.split()
+        overridden_warnings = []
+        effective = False
+        for (han_run, _), uncorrected, corrected in zip(
+            han_runs, uncorrected_syllables, corrected_syllables, strict=True
+        ):
+            for start in text_positions(han_run, text):
+                end = start + len(text)
+                if corrected[start:end] != syllables:
+                    overridden_warnings.append(
+                        f"{text}\t{reading}: {han_run} reads {' '.join(corrected[start:end])}"
+                    )
+                elif uncorrected[start:end] != syllables:
+                    effective = True
+        if report_overridden and overridden_warnings:
+            warnings.extend(overridden_warnings)
+        elif not effective:
+            warnings.append(f"{text}\t{reading}: changes no reading")
+    return warnings
+
+
+def text_positions(han_run, text):
+    return [
+        start
+        for start in range(len(han_run) - len(text) + 1)
+        if han_run.startswith(text, start)
+    ]
 
 
 def build_dictionaries(words, errors):
@@ -187,13 +263,19 @@ def toned_chinese_syllables(text, character_overrides):
         if latin_run:
             syllables.append(latin_run.lower())
             continue
+        syllables.extend(toned_han_syllables(han_run, character_overrides))
+    return syllables
+
+
+def toned_han_syllables(han_run, character_overrides):
+    return [
+        character_overrides.get(character, syllable)
         for character, syllable in zip(
             han_run,
             pypinyin.lazy_pinyin(han_run, style=pypinyin.Style.TONE),
             strict=True,
-        ):
-            syllables.append(character_overrides.get(character, syllable))
-    return syllables
+        )
+    ]
 
 
 def toneless_pinyin(syllable):
