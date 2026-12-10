@@ -1,7 +1,6 @@
 """Generate Rime dictionaries from the Genshin Dictionary dataset."""
 
 import json
-import re
 import sys
 import unicodedata
 import urllib.request
@@ -9,6 +8,7 @@ from pathlib import Path
 from typing import NotRequired, TypedDict, TypeIs
 
 import pypinyin
+import regex
 
 DATASET_URL = "https://dataset.genshin-dictionary.com/words.json"
 
@@ -17,13 +17,10 @@ POLYPHONE_CHARACTERS_PATH = PROJECT_DIRECTORY / "data" / "polyphone_characters.t
 POLYPHONE_PHRASES_PATH = PROJECT_DIRECTORY / "data" / "polyphone_phrases.tsv"
 OUTPUT_DIRECTORY = PROJECT_DIRECTORY / "dicts"
 
-HAN_CHARACTER_RANGES = (
-    "\u3007\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\U00020000-\U0003ffff"
-)
-HAN_OR_LATIN_RUN_PATTERN = re.compile(f"([{HAN_CHARACTER_RANGES}]+)|([A-Za-z]+)")
-CHINESE_TEXT_PATTERN = re.compile(f"[{HAN_CHARACTER_RANGES}A-Za-z·]+")
-ENGLISH_TEXT_PATTERN = re.compile(r"[A-Za-z '-]+")
-TONELESS_SYLLABLE_PATTERN = re.compile(r"[a-z]+")
+HAN_OR_LATIN_RUN_PATTERN = regex.compile(r"(\p{Han}+)|([A-Za-z]+)")
+CHINESE_TEXT_PATTERN = regex.compile(r"[\p{Han}A-Za-z·]+")
+ENGLISH_TEXT_PATTERN = regex.compile(r"[A-Za-z '-]+")
+TONELESS_SYLLABLE_PATTERN = regex.compile(r"[a-z]+")
 TONE_NUMBER_BY_COMBINING_MARK = {"\u0304": 1, "\u0301": 2, "\u030c": 3, "\u0300": 4}
 
 DICTIONARY_DESCRIPTIONS = {
@@ -273,7 +270,7 @@ def add_chinese_entries(
 def add_english_entry(
     dictionaries: dict[str, set[DictionaryEntry]], word: Word, errors: list[str]
 ) -> None:
-    code = re.sub(r"[^A-Za-z]", "", strip_diacritics(word["en"]))
+    code = regex.sub(r"[^A-Za-z]", "", strip_diacritics(word["en"]))
     if not code:
         errors.append(f"{word['id']}: cannot encode en {word['en']!r}")
         return
