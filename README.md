@@ -10,7 +10,9 @@
 | [`dicts/genshin_zh_tw_tone.dict.yaml`](dicts/genshin_zh_tw_tone.dict.yaml) | 繁体中文 | 带声调全拼，音节以空格分隔 |
 | [`dicts/genshin_en.dict.yaml`](dicts/genshin_en.dict.yaml) | 英文 | 去掉空格和标点的字母 |
 
-读音有误的词语可在 `data/corrections.tsv` 中校正，每行为「词语<Tab>带声调符号的拼音」，包含该词语的词条都会使用校正后的读音。
+以下文件校正读音标注有误的字词：
+- [`data/polyphone_characters.tsv`](data/polyphone_characters.tsv)：覆盖多音字的默认读音
+- [`data/polyphone_phrases.tsv`](data/polyphone_phrases.tsv)：校正多音词组的读音，包含该词组的词条都会使用校正后的读音
 
 ## 许可
 

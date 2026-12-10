@@ -12,7 +12,8 @@ import pypinyin
 DATASET_URL = "https://dataset.genshin-dictionary.com/words.json"
 
 PROJECT_DIRECTORY = Path(__file__).resolve().parent.parent
-PHRASE_CORRECTIONS_PATH = PROJECT_DIRECTORY / "data" / "corrections.tsv"
+POLYPHONE_CHARACTERS_PATH = PROJECT_DIRECTORY / "data" / "polyphone_characters.tsv"
+POLYPHONE_PHRASES_PATH = PROJECT_DIRECTORY / "data" / "polyphone_phrases.tsv"
 OUTPUT_DIRECTORY = PROJECT_DIRECTORY / "dicts"
 
 HAN_CHARACTER_RANGES = "〇㐀-䶿一-鿿豈-﫿\U00020000-\U0003ffff"
@@ -32,7 +33,7 @@ DICTIONARY_DESCRIPTIONS = {
 
 
 def main():
-    register_phrase_corrections()
+    register_polyphone_readings()
     words = fetch_words()
     errors = []
     dictionaries = build_dictionaries(words, errors)
@@ -44,16 +45,28 @@ def main():
         write_dictionary(dictionary_name, version, entries)
 
 
-def register_phrase_corrections():
-    """Register phrase readings that take precedence over pypinyin's, including inside longer words."""
-    lines = PHRASE_CORRECTIONS_PATH.read_text(encoding="utf-8").splitlines()
-    corrections = [line.split("\t") for line in lines if line]
+def register_polyphone_readings():
+    """Register readings that take precedence over pypinyin's.
+
+    A character reading replaces the character's default reading, and a phrase reading also applies inside longer words.
+    """
+    pypinyin.load_single_dict(
+        {
+            ord(character): reading
+            for character, reading in read_polyphone_readings(POLYPHONE_CHARACTERS_PATH)
+        }
+    )
     pypinyin.load_phrases_dict(
         {
             phrase: [[syllable] for syllable in reading.split()]
-            for phrase, reading in corrections
+            for phrase, reading in read_polyphone_readings(POLYPHONE_PHRASES_PATH)
         }
     )
+
+
+def read_polyphone_readings(path):
+    lines = path.read_text(encoding="utf-8").splitlines()
+    return [line.split("\t") for line in lines if line]
 
 
 def fetch_words():
