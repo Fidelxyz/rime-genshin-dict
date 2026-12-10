@@ -1,0 +1,33 @@
+name: Sync upstream dataset
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * 0"
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/sync.yml
+      - scripts/**
+      - data/**
+      - pyproject.toml
+      - uv.lock
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+
+      - run: uv run scripts/build.py
+
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore: sync upstream dataset"
+          commit_author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"

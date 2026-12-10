@@ -1,0 +1,6589 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 原神詞庫（繁體中文，帶聲調）
+# Generated from https://github.com/xicri/genshin-langdata
+---
+name: genshin_zh_tw_tone
+version: "2026-10-26"
+sort: by_weight
+...
+
+阿巴圖伊	ā bā tú yī
+阿邦迪	ā bāng dí
+阿貝多	ā bèi duō
+阿倍良久	ā bèi liáng jiǔ
+阿笨	ā bèn
+阿布拉克	ā bù lā kè
+阿布帕隆	ā bù pà lóng
+阿醜	ā chǒu
+阿創	ā chuàng
+阿德菲	ā dé fēi
+阿德娜	ā dé nà
+阿咚	ā dōng
+阿嘟	ā dū
+阿多諾	ā duō nuò
+阿爾伯特	ā ěr bó tè
+阿爾妲	ā ěr dá
+阿爾方斯	ā ěr fāng sī
+阿爾卡季	ā ěr kǎ jì
+阿爾肯迪	ā ěr kěn dí
+阿爾帕	ā ěr pà
+阿爾秋姆	ā ěr qiū mǔ
+阿爾托	ā ěr tuō
+阿爾沃	ā ěr wò
+阿爾希普	ā ěr xī pǔ
+阿爾謝尼	ā ěr xiè ní
+阿梵波諦	ā fàn bō dì
+阿芬迪	ā fēn dí
+阿釜	ā fǔ
+阿伽婭	ā gā yà
+阿格拉芬娜	ā gé lā fēn nà
+阿格莫	ā gé mò
+阿瓜拉	ā guā lā
+阿桂	ā guì
+阿漢格爾	ā hàn gé ěr
+阿赫瑪爾	ā hè mǎ ěr
+阿赫瑪爾之須	ā hè mǎ ěr zhī xū
+阿赫瑪爾之眼	ā hè mǎ ěr zhī yǎn
+阿基姆	ā jī mǔ
+阿賈克斯	ā jiǎ kè sī
+阿卡馬	ā kǎ mǎ
+阿卡特	ā kǎ tè
+阿科米蒂	ā kē mǐ dì
+阿克薩科夫	ā kè sà kē fū
+阿克維莉娜	ā kè wéi lì nà
+阿克西妮婭	ā kè xī nī yà
+阿拉夫	ā lā fū
+阿拉米	ā lā mǐ
+阿萊波夫	ā lái bō fū
+阿萊夫	ā lái fū
+阿萊娜	ā lái nà
+阿萊欣娜	ā lái xīn nà
+阿蘭·吉約丹	ā lán jí yuē dān
+阿蕾奇諾	ā lěi qí nuò
+阿里夫	ā lǐ fū
+阿力	ā lì
+阿莉妲	ā lì dá
+阿蓮佐	ā lián zuǒ
+阿瑠	ā liú
+阿隆	ā lóng
+阿魯埃	ā lǔ āi
+阿羅夏	ā luó xià
+阿洛妮	ā luò nī
+阿洛契卡	ā luò qì kǎ
+阿瑪魯	ā mǎ lǔ
+阿瑪茲亞	ā mǎ zī yà
+阿麥	ā mài
+阿帽	ā mào
+阿茂	ā mào
+阿蒙	ā méng
+阿米娜	ā mǐ nà
+阿蘑娜	ā mó nà
+阿莫斯之弓	ā mò sī zhī gōng
+阿穆茜華莉	ā mù qiàn huá lì
+阿納托爾	ā nà tuō ěr
+阿娜耶	ā nà yé
+阿諾	ā nuò
+阿佩普	ā pèi pǔ
+阿佩普的綠洲守望者	ā pèi pǔ de lǜ zhōu shǒu wàng zhě
+阿讓托	ā ràng tuō
+阿如拌飯	ā rú bàn fàn
+阿如村	ā rú cūn
+阿如的倒影	ā rú de dào yǐng
+阿薩里格	ā sà lǐ gé
+阿莎莎·郎勃羅	ā shā shā láng bó luó
+阿山婆	ā shān pó
+阿舎魯	ā shè lǔ
+阿順	ā shùn
+阿斯法德	ā sī fǎ dé
+阿斯科	ā sī kē
+阿斯莫代	ā sī mò dài
+阿斯托洛吉斯·莫娜·梅姬斯圖斯	ā sī tuō luò jí sī mò nà méi jī sī tú sī
+阿索斯物質	ā suǒ sī wù zhì
+阿塔希耶	ā tǎ xī yé
+阿泰	ā tài
+阿特拉	ā tè lā
+阿特拉號	ā tè lā hào
+阿提	ā tí
+阿甜	ā tián
+阿圖科	ā tú kē
+阿托	ā tuō
+阿託力	ā tuō lì
+阿託莎	ā tuō shā
+阿陀河谷	ā tuó hé gǔ
+阿瓦扎	ā wǎ zhā
+阿維絲	ā wéi sī
+阿維蘇菈	ā wéi sū lā
+阿西木	ā xī mù
+阿夏	ā xià
+阿夏的寶庫	ā xià de bǎo kù
+阿幸	ā xìng
+阿旭	ā xù
+阿婭	ā yà
+阿亞德瓦	ā yà dé wǎ
+阿依瓦丁	ā yī wǎ dīng
+阿義	ā yì
+阿尤	ā yóu
+阿佑	ā yòu
+阿圓	ā yuán
+阿扎爾	ā zhā ěr
+阿扎澤勒	ā zhā zé lēi
+阿折羅造像	ā zhé luó zào xiàng
+阿直	ā zhí
+埃德	āi dé
+埃德恩	āi dé ēn
+埃德勒	āi dé lēi
+埃爾頓海溝	āi ěr dùn hǎi gōu
+埃爾欣根	āi ěr xīn gēn
+埃蘭	āi lán
+埃利什卡	āi lì shén kǎ
+哀鈴的餘響	āi líng de yú xiǎng
+埃洛雯	āi luò wén
+埃斯蒙德	āi sī méng dé
+埃斯諾爾	āi sī nuò ěr
+埃斯唐普	āi sī táng pǔ
+埃斯特拉岡	āi sī tè lā gāng
+埃松	āi sōng
+哀敘冰玉	āi xù bīng yù
+哀敘冰玉斷片	āi xù bīng yù duàn piàn
+哀敘冰玉塊	āi xù bīng yù kuài
+哀敘冰玉碎屑	āi xù bīng yù suì xiè
+埃澤	āi zé
+埃茲莉	āi zī lì
+皚塵與雪影	ái chén yǔ xuě yǐng
+矮靈	ǎi líng
+愛貝爾	ài bèi ěr
+艾德加	ài dé jiā
+愛德琳	ài dé lín
+艾德溫·伊斯丁豪斯	ài dé wēn yī sī dīng háo sī
+艾迪絲博士	ài dí sī bó shì
+艾爾菲	ài ěr fēi
+艾爾海森	ài ěr hǎi sēn
+艾弗提爾維特	ài fú tí ěr wéi tè
+艾嘉莉亞	ài jiā lì yà
+艾珂	ài kē
+愛可	ài kě
+愛可菲	ài kě fēi
+艾克貝特	ài kè bèi tè
+艾庫瓦	ài kù wǎ
+艾拉·馬斯克	ài lā mǎ sī kè
+愛拉尼	ài lā ní
+愛萊妲	ài lái dá
+愛萊莎	ài lái shā
+愛莉厄	ài lì è
+艾莉絲	ài lì sī
+艾莉亞	ài lì yà
+艾列爾	ài liè ěr
+艾琳	ài lín
+愛龍人的平凡生活	ài lóng rén de píng fán shēng huó
+艾倫	ài lún
+艾倫德林	ài lún dé lín
+艾蘿蒂	ài luó dì
+愛洛依絲	ài luò yī sī
+愛瑪	ài mǎ
+艾瑪托	ài mǎ tuō
+艾玫嘉	ài méi jiā
+艾梅莉埃	ài méi lì āi
+艾米	ài mǐ
+艾慕	ài mù
+愛諾	ài nuò
+愛諾的工具箱	ài nuò de gōng jù xiāng
+愛茜蘑	ài qiàn mó
+愛瑟海黛	ài sè hǎi dài
+艾維雷勒安	ài wéi léi lēi ān
+愛維琳	ài wéi lín
+愛依菈	ài yī lā
+艾伊絲	ài yī sī
+艾尤恩	ài yóu ēn
+愛憎的赫斯珀利德斯	ài zēng de hè sī pò lì dé sī
+愛茲別妲	ài zī bié dá
+安	ān
+安柏	ān bǎi
+安德烈	ān dé liè
+安德烈維奇	ān dé liè wéi qí
+安德烈亞斯	ān dé liè yà sī
+安德留斯	ān dé liú sī
+安的故事	ān de gù shì
+安東·羅傑	ān dōng luó jié
+安東·羅傑飛行器	ān dōng luó jié fēi xíng qì
+安東·梅利尼科夫	ān dōng méi lì ní kē fū
+安東尼	ān dōng ní
+安杜	ān dù
+安菲薩	ān fēi sà
+安菲莎	ān fēi shā
+安格爾望	ān gé ěr wàng
+安固諸方之述演	ān gù zhū fāng zhī shù yǎn
+安潔婭	ān jié yà
+安萊夫	ān lái fū
+安洛絲	ān luò sī
+安眠處	ān mián chù
+安眠奢想	ān mián shē xiǎng
+安娜	ān nà
+安娜絲塔夏·費奧多羅夫娜·雪奈茨娜婭	ān nà sī tǎ xià fèi ào duō luó fū nà xuě nài cí nà yà
+安妮克	ān nī kè
+安妮茲卡	ān nī zī kǎ
+安普叔	ān pǔ shū
+安切塔	ān qiè tǎ
+安全接敵實訓	ān quán jiē dí shí xùn
+安全運輸法則	ān quán yùn shū fǎ zé
+安饒之野	ān ráo zhī yě
+安塞姆	ān sāi mǔ
+安藤	ān téng
+安提戈努斯	ān tí gē nǔ sī
+安田	ān tián
+安條克	ān tiáo kè
+安託哈	ān tuō hā
+安瓦蒂尼爾湖	ān wǎ dì ní ěr hú
+暗處的規則	àn chù de guī zé
+黯淡稜鏡	àn dàn léng jìng
+黯色空殼	àn sè kōng ké
+黯色空殼·近衛	àn sè kōng ké jìn wèi
+黯色空殼·破陣	àn sè kōng ké pò zhèn
+黯色空殼·旗令	àn sè kōng ké qí lìng
+暗巷的酒與詩	àn xiàng de jiǔ yǔ shī
+暗巷獵手	àn xiàng liè shǒu
+暗巷閃光	àn xiàng shǎn guāng
+暗夜英雄	àn yè yīng xióng
+昂吉安妮	áng jí ān nī
+奧比奇	ào bǐ qí
+奧伯龍	ào bó lóng
+奧藏山	ào cáng shān
+奧黛塔	ào dài tǎ
+奧多夫	ào duō fū
+奧爾科	ào ěr kē
+奧古洛夫鎮	ào gǔ luò fū zhèn
+奧古斯都·洛夫萊斯	ào gǔ sī dōu luò fū lái sī
+奥胡帝亞	ào hú dì yà
+奧科蘭	ào kē lán
+奥克佳布里斯卡婭	ào kè jiā bù lǐ sī kǎ yà
+奧克薩娜	ào kè sà nà
+歐拉夫	ào lā fū
+奧拉維	ào lā wéi
+奧雷勒	ào léi lēi
+奧雷盧	ào léi lú
+奧列格	ào liè gé
+奧列寧娜	ào liè níng nà
+奧羅巴斯	ào luó bā sī
+奧羅巴斯之心	ào luó bā sī zhī xīn
+奧羅盧柯	ào luó lú kē
+奧摩斯港	ào mó sī gǎng
+奥妮	ào nī
+奥尼	ào ní
+奥尼揚	ào ní yáng
+奥涅戈夫	ào niè gē fū
+奧奇卡納塔	ào qí kǎ nà tǎ
+奧奇坎	ào qí kǎn
+奧茜珀娃	ào qiàn pò wá
+奧賽爾	ào sài ěr
+奥什卡里	ào shén kǎ lǐ
+奧特	ào tè
+奧維先尼科夫	ào wéi xiān ní kē fū
+奧烏茲	ào wū zī
+奥伊瓦	ào yī wǎ
+奧澤洛夫	ào zé luò fū
+奧茲	ào zī
+奧茲華爾多·赫芙那梵茵斯	ào zī huá ěr duō hè fú nà fàn yīn sī
+芭芭拉·佩奇	bā bā lā pèi qí
+巴巴託斯	bā bā tuō sī
+芭比洛斯	bā bǐ luò sī
+巴比斯	bā bǐ sī
+芭別爾·塔尼特	bā bié ěr tǎ ní tè
+八重大人	bā chóng dà rén
+八重神子	bā chóng shén zi
+八重堂	bā chóng táng
+巴蒂斯特	bā dì sī tè
+巴頓	bā dùn
+巴爾	bā ěr
+巴爾科諾	bā ěr kē nuò
+芭爾瓦涅	bā ěr wǎ niè
+巴爾澤布	bā ěr zé bù
+巴甫洛夫	bā fǔ luò fū
+巴窟納瓦	bā kū nà wǎ
+巴拉諾夫	bā lā nuò fū
+巴萊卡	bā lái kǎ
+巴蘭	bā lán
+巴螺迦	bā luó jiā
+巴螺迦修那	bā luó jiā xiū nà
+巴曼尼德	bā màn ní dé
+巴穆恩	bā mù ēn
+八奇亂鬥	bā qí luàn dòu
+八奇仙	bā qí xiān
+八衢姬之試煉	bā qú jī zhī shì liàn
+八衢彥之試煉	bā qú yàn zhī shì liàn
+巴熱諾夫	bā rè nuò fū
+巴沙爾	bā shā ěr
+八醞島	bā yùn dǎo
+跋掣	bá chè
+跋爾松	bá ěr sōng
+跋靈	bá líng
+跋松頂	bá sōng dǐng
+擘那	bāi nà
+白梣木	bái cén mù
+白辰之環	bái chén zhī huán
+白堊	bái è
+白堊之章	bái è zhī zhāng
+白堊之子	bái è zhī zi
+白湖冬羽	bái hú dōng yǔ
+白鵠騎士	bái hú qí shì
+白狐之野	bái hú zhī yě
+白樺雪葬地	bái huà xuě zàng dì
+白駒逆旅	bái jū nì lǚ
+白浪拂沙	bái làng fú shā
+白慄櫟木	bái lì lì mù
+白靈果	bái líng guǒ
+白靈果釀雞	bái líng guǒ niàng jī
+白靈果派	bái líng guǒ pài
+白露區	bái lù qū
+白露與黑潮的序詩	bái lù yǔ hēi cháo de xù shī
+白馬仙人	bái mǎ xiān rén
+白馬仙人在璃月港參觀白馬仙人	bái mǎ xiān rén zài lí yuè gǎng cān guān bái mǎ xiān rén
+白冕宮	bái miǎn gōng
+白沙皇	bái shā huáng
+白石與黃銅的造像	bái shí yǔ huáng tóng de zào xiàng
+白淞隧道	bái sōng suì dào
+白淞鮮湯	bái sōng xiān tāng
+白淞鎮	bái sōng zhèn
+白棠珍奇屋	bái táng zhēn qí wū
+白鐵大劍	bái tiě dà jiàn
+白鐵塊	bái tiě kuài
+白馱獸	bái tuó shòu
+白先生	bái xiān shēng
+白夜	bái yè
+白夜國晨昏記	bái yè guó chén hūn jì
+白夜國地理水文考	bái yè guó dì lǐ shuǐ wén kǎo
+白夜似夢初醒	bái yè shì mèng chū xǐng
+白銀伴星	bái yín bàn xīng
+白纓槍	bái yīng qiāng
+白影劍	bái yǐng jiàn
+白與黑的變奏舞	bái yǔ hēi de biàn zòu wǔ
+白雨心絃	bái yǔ xīn xián
+白玉蘿蔔	bái yù luó bo
+白之公主與六侏儒	bái zhī gōng zhǔ yǔ liù zhū rú
+白醬時蔬燴肉	bái zhī shí shū huì ròu
+白朮	bái zhú
+百步禮擲	bǎi bù lǐ zhì
+百代	bǎi dài
+擺渡人	bǎi dù rén
+百合華	bǎi hé huá
+百貨奇貨	bǎi huò qí huò
+百雷遮羅	bǎi léi zhē luó
+百人一揆	bǎi rén yī kuí
+百日白白音	bǎi rì bái bái yīn
+擺設	bǎi shè
+百識	bǎi shí
+百味一縷	bǎi wèi yī lǚ
+百聞	bǎi wén
+百無禁忌籙	bǎi wú jìn jì lù
+百曉	bǎi xiǎo
+拜達港	bài dá gǎng
+拜拉祖里	bài lā zǔ lǐ
+拜託了我的狐仙宮司	bài tuō le wǒ de hú xiān gōng sī
+拜希麥·五世	bài xī mài wǔ shì
+斑劫	bān jié
+斑斕色彩追逐戰	bān lán sè cǎi zhuī zhú zhàn
+斑目百兵衛	bān mù bǎi bīng wèi
+班尼冒險團	bān ní mào xiǎn tuán
+班尼特	bān ní tè
+半永恆統轄矩陣	bàn yǒng héng tǒng xiá jǔ zhèn
+伴月的小畫家·其二	bàn yuè de xiǎo huà jiā qí èr
+伴月的小畫家·其一	bàn yuè de xiǎo huà jiā qí yī
+伴爪同行	bàn zhǎo tóng háng
+半自動錘鍛	bàn zì dòng chuí duàn
+孢囊晶塵	bāo náng jīng chén
+薄紅蟹	báo hóng xiè
+寶兒	bǎo ér
+寶玦口	bǎo jué kǒu
+寶商街	bǎo shāng jiē
+寶石獨角魚	bǎo shí dú jiǎo yú
+寶石閃閃	bǎo shí shǎn shǎn
+寶飾的焰劍	bǎo shì de yàn jiàn
+飽飲之丘	bǎo yǐn zhī qiū
+寶藏歸離	bǎo zàng guī lí
+爆炒肉片	bào chǎo ròu piàn
+報酬	bào chóu
+爆彈丘丘人	bào dàn qiū qiū rén
+報菲	bào fēi
+暴擊率	bào jī lǜ
+爆米花	bào mǐ huā
+爆炎樹	bào yán shù
+悲悼的聖所	bēi dào de shèng suǒ
+碑碣的記錄	bēi jié de jì lù
+卑劣者的窮街陋巷	bēi liè zhě de qióng jiē lòu xiàng
+碑銘的研究	bēi míng de yán jiū
+杯中遙吟之詩	bēi zhōng yáo yín zhī shī
+北地貓	běi dì māo
+北地蘋果燜肉	běi dì píng guǒ mèn ròu
+北地煙燻雞	běi dì yān xūn jī
+北斗	běi dǒu
+北風的魂匣	běi fēng de hún xiá
+北風閃塵吹流	běi fēng shǎn chén chuī liú
+北風之環	běi fēng zhī huán
+北風之狼的廟宇	běi fēng zhī láng de miào yǔ
+北風之尾	běi fēng zhī wěi
+北港	běi gǎng
+北國銀行	běi guó yín háng
+北境秘史	běi jìng mì shǐ
+北陸單手劍原胚	běi lù dān shǒu jiàn yuán pēi
+北陸法器原胚	běi lù fǎ qì yuán pēi
+北陸弓原胚	běi lù gōng yuán pēi
+北陸雙手劍原胚	běi lù shuāng shǒu jiàn yuán pēi
+北陸長柄武器原胚	běi lù zhǎng bǐng wǔ qì yuán pēi
+貝爾福	bèi ěr fú
+被浸染的纓盔	bèi jìn rǎn de yīng kuī
+貝殻彩糖	bèi ké cǎi táng
+悖理	bèi lǐ
+貝蓮	bèi lián
+被憐愛的少女	bèi lián ài de shào nǚ
+貝洛澤塞	bèi luò zé sāi
+貝妮蒂	bèi nī dì
+貝努	bèi nǔ
+貝瑟·埃爾頓	bèi sè āi ěr dùn
+貝蘇琪	bèi sū qí
+貝特	bèi tè
+貝雅特麗奇	bèi yǎ tè lì qí
+備用法案	bèi yòng fǎ àn
+奔奔	bēn bēn
+奔狼的領主	bēn láng de lǐng zhǔ
+奔狼嶺	bēn láng lǐng
+奔霄頌玉輪	bēn xiāo sòng yù lún
+奔行世間	bēn xíng shì jiān
+本瑟姆	běn sè mǔ
+本相元件	běn xiàng yuán jiàn
+蹦蹦炸彈	bèng bèng zhà dàn
+比夫蘢	bǐ fū lóng
+比勒琪絲的哀歌	bǐ lēi qí sī de āi gē
+比羅	bǐ luó
+彼塞姆斯基	bǐ sāi mǔ sī jī
+筆騰墨躍	bǐ téng mò yuè
+比約恩	bǐ yuē ēn
+庇笛	bì dí
+庇蘭	bì lán
+碧藍岩居蟹	bì lán yán jū xiè
+壁爐之家	bì lú zhī jiā
+碧落之瓏	bì luò zhī lóng
+避讓之丘	bì ràng zhī qiū
+畢塞爾特	bì sāi ěr tè
+碧水原	bì shuǐ yuán
+必要手續	bì yào shǒu xù
+庇佑之冠	bì yòu zhī guān
+邊地薄餅	biān dì báo bǐng
+遍結寒霜的傲骨	biàn jié hán shuāng de ào gǔ
+便攜動力鋸	biàn xié dòng lì jù
+便攜式空氣動力膠質泡生髮器	biàn xié shì kōng qì dòng lì jiāo zhì pào shēng fà qì
+隨身軸承	biàn xié zhóu chéng
+變異雷史萊姆	biàn yì léi shǐ lái mǔ
+別爾斯基	bié ěr sī jī
+別蕾娜	bié lěi nà
+別斯特洛夫	bié sī tè luò fū
+繽紛蹈險奇行	bīn fēn dǎo xiǎn qí xíng
+繽紛馬卡龍	bīn fēn mǎ kǎ lóng
+鑌鐵沙丘	bīn tiě shā qiū
+冰醋栗	bīng cù lì
+冰醋栗冰淇淋	bīng cù lì bīng qí lín
+冰彈丘丘人	bīng dàn qiū qiū rén
+冰盾丘丘暴徒	bīng dùn qiū qiū bào tú
+冰盾丘丘人	bīng dùn qiū qiū rén
+冰風迷途的勇士	bīng fēng mí tú de yǒng shì
+冰風組曲	bīng fēng zǔ qǔ
+冰宮密令	bīng gōng mì lìng
+冰鉤鉤果汁	bīng gōu gōu guǒ zhī
+冰箭丘丘人	bīng jiàn qiū qiū rén
+冰晶蝶	bīng jīng dié
+冰漂浮靈	bīng piāo fú líng
+冰魄蟲	bīng pò chóng
+冰丘丘薩滿	bīng qiū qiū sà mǎn
+冰深淵法師	bīng shēn yuān fǎ shī
+冰神	bīng shén
+冰史萊姆	bīng shǐ lái mǔ
+冰霜騙騙花	bīng shuāng piàn piàn huā
+冰霧花	bīng wù huā
+冰霧花花朵	bīng wù huā huā duǒ
+冰星果	bīng xīng guǒ
+冰雪故園的終期	bīng xuě gù yuán de zhōng qī
+冰雪迷宮探行推演	bīng xuě mí gōng tàn xíng tuī yǎn
+冰螢	bīng yíng
+冰螢術士	bīng yíng shù shì
+冰之女皇	bīng zhī nǚ huáng
+併生嵌合胞	bìng shēng qiàn hé bāo
+波愛修斯	bō ài xiū sī
+波波拉諾	bō bō lā nuò
+缽參花	bō cān huā
+波頓	bō dùn
+波爾托	bō ěr tuō
+波格丹娜	bō gé dān nà
+波吉吉	bō jí jí
+波隆斯基	bō lóng sī jī
+波亂月白經津	bō luàn yuè bái jīng jīn
+波洛	bō luò
+波洛維科娃	bō luò wéi kē wá
+玻娜	bō nà
+波尼尼	bō ní ní
+波奇奇	bō qí qí
+波傾浪覆	bō qīng làng fù
+玻瑞亞斯	bō ruì yà sī
+波澤娜	bō zé nà
+博比克	bó bǐ kè
+狛荷屋	bó hé wū
+博加托夫	bó jiā tuō fū
+博來	bó lái
+博蒙特工坊	bó méng tè gōng fāng
+博士	bó shì
+博斯	bó sī
+伯特蘭	bó tè lán
+薄田	bó tián
+博物通志·水國尋跡	bó wù tōng zhì shuǐ guó xún jì
+博彦	bó yàn
+伯陽	bó yáng
+薄荷	bò hé
+薄荷大福	bò hé dà fú
+薄荷豆湯	bò hé dòu tāng
+薄荷果凍	bò hé guǒ dòng
+薄荷醬烤魚	bò hé jiàng kǎo yú
+薄荷曼果茶	bò hé màn guǒ chá
+薄荷泡泡糖	bò hé pào pào táng
+薄荷樹莓飲	bò hé shù méi yǐn
+補償原石	bǔ cháng yuán shí
+捕盜	bǔ dào
+捕風的歸客	bǔ fēng de guī kè
+捕風的異鄉人	bǔ fēng de yì xiāng rén
+捕風瓶	bǔ fēng píng
+不敗陽焔之章	bù bài yáng yàn zhī zhāng
+不卜廬	bù bo lú
+布布莉克	bù bù lì kè
+不存在的國土	bù cún zài de guó tǔ
+布達諾娃	bù dá nuò wá
+不凋的絹華	bù diāo de juàn huá
+布丁島	bù dīng dǎo
+不動玄石之相	bù dòng xuán shí zhī xiāng
+布爾采夫	bù ěr cǎi fū
+布法蒂公館	bù fǎ dì gōng guǎn
+布基納	bù jī nà
+布蘭琪	bù lán qí
+布雷克	bù léi kè
+佈列松	bù liè sōng
+布柳什科	bù liǔ shén kē
+布倫妮	bù lún nī
+布洛克	bù luò kè
+布洛維諾夫	bù luò wéi nuò fū
+不滅衍生造物	bù miè yǎn shēng zào wù
+不滅月華	bù miè yuè huá
+布納馬	bù nà mǎ
+布匹	bù pǐ
+不榮譽的試煉	bù róng yù de shì liàn
+不思議分身幻夢	bù sī yì fēn shēn huàn mèng
+不死者的哀鈴	bù sǐ zhě de āi líng
+不死詛咒	bù sǐ zǔ zhòu
+不速之客	bù sù zhī kè
+布圖琳娜	bù tú lín nà
+布希柯	bù xī kē
+不祥的面具	bù xiáng de miàn jù
+布耶爾	bù yé ěr
+不移	bù yí
+步雲	bù yún
+部族紀聞	bù zú jì wén
+裁斷	cái duàn
+裁葉萃光	cái yè cuì guāng
+才藏	cái zàng
+彩冰鎮	cǎi bīng zhèn
+彩彩洞	cǎi cǎi dòng
+彩彩崖	cǎi cǎi yá
+彩繪贈禮	cǎi huì zèng lǐ
+採樵谷	cǎi qiáo gǔ
+采若	cǎi ruò
+彩石頂	cǎi shí dǐng
+彩糖與薔薇的幻色頌	cǎi táng yǔ qiáng wēi de huàn sè sòng
+彩特琳德	cǎi tè lín dé
+彩鷂櫛春風	cǎi yào zhì chūn fēng
+菜菜子	cài cài zi
+參究故墟·穏健知行	cān jiū gù xū wěn jiàn zhī xíng
+參量質變儀	cān liàng zhì biàn yí
+餐食大事	cān shí dà shì
+參尋榮耀追遊錄	cān xún róng yào zhuī yóu lù
+殘毀的橫脊	cán huǐ de héng jí
+殘毀的劍柄	cán huǐ de jiàn bǐng
+殘火燈燭	cán huǒ dēng zhú
+残酷嘟嘟蓮	cán kù dū dū lián
+殘失的焰劍	cán shī de yàn jiàn
+殘損的月鐵	cán sǔn de yuè tiě
+殘像暗戰	cán xiàng àn zhàn
+蒼白的遺榮	cāng bái de yí róng
+蒼白之火	cāng bái zhī huǒ
+倉儲事務	cāng chǔ shì wù
+蒼翠獵弓	cāng cuì liè gōng
+蒼風高地	cāng fēng gāo dì
+蒼古自由之誓	cāng gǔ zì yóu zhī shì
+蒼晶螺	cāng jīng luó
+蒼晶區	cāng jīng qū
+蒼礫蕊羽	cāng lì ruǐ yǔ
+蒼靈鯉	cāng líng lǐ
+蒼漠囿土	cāng mò yòu tǔ
+蒼遒的木靈長	cāng qiú de mù líng zhǎng
+蒼絨狼	cāng róng láng
+蒼天清風之翼	cāng tiān qīng fēng zhī yì
+蒼紋角杯	cāng wén jiǎo bēi
+蒼星軍勢的集結	cāng xīng jūn shì de jí jié
+蒼星軍勢的鳴令	cāng xīng jūn shì de míng lìng
+蒼星軍勢的始動	cāng xīng jūn shì de shǐ dòng
+蒼星軍勢的征服	cāng xīng jūn shì de zhēng fú
+蒼耀	cāng yào
+藏窖靈漿的酣暢	cáng jiào líng jiāng de hān chàng
+藏窖靈漿的酩酊	cáng jiào líng jiāng de mǐng dǐng
+藏窖靈漿的斟酌	cáng jiào líng jiāng de zhēn zhuó
+藏窖靈漿的恣意	cáng jiào líng jiāng de zì yì
+藏金盜寶鼬	cáng jīn dào bǎo yòu
+藏雷野實	cáng léi yě shí
+藏銀鴉印	cáng yín yā yìn
+藏影燈	cáng yǐng dēng
+草晶蝶	cǎo jīng dié
+草露	cǎo lù
+草漂浮靈	cǎo piāo fú líng
+草丘丘薩滿	cǎo qiū qiū sà mǎn
+草神	cǎo shén
+草神瞳共鳴石	cǎo shén tóng gòng míng shí
+草史萊姆	cǎo shǐ lái mǔ
+草原核	cǎo yuán hé
+草之尋寶羅盤	cǎo zhī xún bǎo luó pán
+草之印	cǎo zhī yìn
+草種子	cǎo zhǒng zi
+測定摹繪研學	cè dìng mó huì yán xué
+測繪員蛋堡	cè huì yuán dàn bǎo
+測距規	cè jù guī
+曾拋棄過去的人	céng pāo qì guò qù de rén
+曾我隅田流左近重衡	céng wǒ yú tián liú zuǒ jìn zhòng héng
+層岩巨淵	céng yán jù yuān
+層岩巨淵·地下礦區	céng yán jù yuān dì xià kuàng qū
+層岩巨淵深遊記	céng yán jù yuān shēn yóu jì
+層岩巨淵尋訪記	céng yán jù yuān xún fǎng jì
+插電戰鬥方案	chā diàn zhàn dòu fāng àn
+茶博士劉蘇	chá bó shì liú sū
+查爾斯	chá ěr sī
+察爾瓦	chá ěr wǎ
+茶會多重奏	chá huì duō chóng zòu
+茶會序曲·花草香茶	chá huì xù qǔ huā cǎo xiāng chá
+茶會序曲·拉花咖啡	chá huì xù qǔ lā huā kā fēi
+查帕莉	chá pà lì
+查丘	chá qiū
+茶燻乳鴿	chá xūn rǔ gē
+查耶維奇	chá yé wéi qí
+柴門二郎	chái mén èr láng
+柴門惠理	chái mén huì lǐ
+柴門克巳	chái mén kè sì
+柴薪之丘	chái xīn zhī qiū
+柴葉紫	chái yè zǐ
+禪那園	chán nà yuán
+巉巖琢塑之樽	chán yán zuó sù zhī zūn
+常暗圓環	cháng àn yuán huán
+長岡秀滿	cháng gāng xiù mǎn
+常九爺	cháng jiǔ yé
+長驅直入	cháng qū zhí rù
+常燃火種	cháng rán huǒ zhǒng
+長生	cháng shēng
+長生仙	cháng shēng xiān
+常勝傳說	cháng shèng chuán shuō
+常世國龍蛇傳	cháng shì guó lóng shé chuán
+常世入口	cháng shì rù kǒu
+常世之莢	cháng shì zhī jiá
+長野原龍之介	cháng yě yuán lóng zhī jiè
+長野原煙花店	cháng yě yuán yān huā diàn
+常夜	cháng yè
+常夜靈廟	cháng yè líng miào
+長夜燃火	cháng yè rán huǒ
+長夜燧火的殘照	cháng yè suì huǒ de cán zhào
+長夜燧火的烈輝	cháng yè suì huǒ de liè huī
+長夜燧火的明焰	cháng yè suì huǒ de míng yàn
+長夜燧火的餘燼	cháng yè suì huǒ de yú jìn
+長夜之誓	cháng yè zhī shì
+暢暢和她的小夥伴	chàng chàng hé tā de xiǎo huǒ bàn
+超導	chāo dǎo
+超激化	chāo jī huà
+超級大炮	chāo jí dà pào
+超級至尊披薩	chāo jí zhì zūn pī sà
+超厲害·大蘿蔔	chāo lì hài dà luó bo
+超厲害魔法鑰匙	chāo lì hài mó fǎ yào shi
+超越之匙	chāo yuè zhī shi
+超越之盞	chāo yuè zhī zhǎn
+超載	chāo zài
+超綻放	chāo zhàn fàng
+超重型陸巡艦·機動戰壘	chāo zhòng xíng lù xún jiàn jī dòng zhàn lěi
+朝倉	cháo cāng
+朝向炎崖之路	cháo xiàng yán yá zhī lù
+潮湧之章	cháo yǒng zhī zhāng
+掣電樹	chè diàn shù
+塵埃落定	chén āi luò dìng
+沉波蜜桃	chén bō mì táo
+沉波之盞	chén bō zhī zhǎn
+塵歌壺	chén gē hú
+塵光七諭	chén guāng qī yù
+沉積殘片	chén jī cán piàn
+沉積結塊	chén jī jié kuài
+沉積增生物	chén jī zēng shēng wù
+陳嬌花	chén jiāo huā
+沉瓏淵	chén lóng yuān
+沉淪之心	chén lún zhī xīn
+沉眠之庭	chén mián zhī tíng
+沉秋拾劍錄	chén qiū shí jiàn lù
+辰砂往生錄	chén shā wǎng shēng lù
+辰砂之紡錘	chén shā zhī fǎng chuí
+塵世之鎖	chén shì zhī suǒ
+沉睡之國	chén shuì zhī guó
+晨曦酒莊	chén xī jiǔ zhuāng
+晨星與月的曉歌	chén xīng yǔ yuè de xiǎo gē
+塵與燈的輓歌	chén yǔ dēng de wǎn gē
+沉玉茶露	chén yù chá lù
+沉玉谷	chén yù gǔ
+塵之魔神	chén zhī mó shén
+沉重號角	chén zhòng hào jiǎo
+趁夢想氣息逗留	chèn mèng xiǎng qì xī dòu liú
+讖鳥	chèn niǎo
+趁鮮花氣息逗留	chèn xiān huā qì xī dòu liú
+檉木	chēng mù
+承光的鱗羽	chéng guāng de lín yǔ
+澄晶果粒餌	chéng jīng guǒ lì ěr
+澄晶實	chéng jīng shí
+成就	chéng jiù
+乘浪的迴旋	chéng làng de huí xuán
+承仙所託	chéng xiān suǒ tuō
+程準列車馭法	chéng zhǔn liè chē yù fǎ
+螭骨劍	chī gǔ jiàn
+吃虎魚刀	chī hǔ yú dāo
+嗤笑之面	chī xiào zhī miàn
+持戟羽騎士	chí jǐ yǔ qí shì
+馳嵐·霜夜靈嗣	chí lán shuāng yè líng sì
+馳輪車	chí lún chē
+池田總四郎	chí tián zǒng sì láng
+池中宅邸	chí zhōng zhái dǐ
+翅膀折斷的獵鷹	chì bǎng zhé duàn de liè yīng
+赤腹蘭鴴	chì fù lán héng
+赤鸛	chì guàn
+熾光獵獸	chì guāng liè shòu
+赤紅岩居蟹	chì hóng yán jū xiè
+赤紅一杵	chì hóng yī chǔ
+熾繪奇旅	chì huì qí lǚ
+熾魂鬥士的雪界之旅	chì hún dòu shì de xuě jiè zhī lǚ
+熾魂鬥士戰記·第二冊	chì hún dòu shì zhàn jì dì èr cè
+赤角石潰杵	chì jiǎo shí kuì chǔ
+赤金的城墟	chì jīn de chéng xū
+熾金之鍋	chì jīn zhī guō
+赤鷲	chì jiù
+熾烈傳說·跨界亂鬥	chì liè chuán shuō kuà jiè luàn dòu
+熾烈的還魂詩	chì liè de huán hún shī
+熾烈的炎之魔女	chì liè de yán zhī mó nǚ
+赤龍之章	chì lóng zhī zhāng
+赤糜餌	chì mí ěr
+赤魔王	chì mó wáng
+赤念果	chì niàn guǒ
+熾熱騙騙花	chì rè piàn piàn huā
+赤蕊	chì ruǐ
+赤沙石板	chì shā shí bǎn
+赤沙之檻	chì shā zhī kǎn
+赤沙之杖	chì shā zhī zhàng
+赤穗酒枡	chì suì jiǔ shēng
+熾鐵巨斧魚	chì tiě jù fǔ yú
+赤土之王與三朝聖者	chì tǔ zhī wáng yǔ sān cháo shèng zhě
+赤王	chì wáng
+赤王陵	chì wáng líng
+赤望臺	chì wàng tái
+熾岩鬥士急流魚	chì yán dòu shì jí liú yú
+赤羽團扇	chì yǔ tuán shàn
+赤月	chì yuè
+赤月之形	chì yuè zhī xíng
+赤璋城垣	chì zhāng chéng yuán
+斥逐與驅散惡客	chì zhú yǔ qū sàn è kè
+熾鬃之獅	chì zōng zhī shī
+衝鋒丘丘人	chōng fēng qiū qiū rén
+憧憬	chōng jǐng
+衝浪時光	chōng làng shí guāng
+沖天轉轉	chōng tiān zhuǎn zhuǎn
+崇高大道	chóng gāo dà dào
+重雲	chóng yún
+抽	chōu
+稠汁蔬菜燉肉	chóu zhī shū cài dùn ròu
+丑角	chǒu jué
+初誕靈焰	chū dàn líng yàn
+初雷幽谷	chū léi yōu gǔ
+初露之源	chū lù zhī yuán
+初生的濁水幻靈	chū shēng de zhuó shuǐ huàn líng
+初識暗淵毒瘴現	chū shí àn yuān dú zhàng xiàn
+初始之翼	chū shǐ zhī yì
+廚師的訴說	chú zi de sù shuō
+楚古諾夫	chǔ gǔ nuò fū
+楚普卡塔津	chǔ pǔ kǎ tǎ jīn
+楚儀	chǔ yí
+楚瑜商行	chǔ yú shāng háng
+觸不可及的戀人	chù bù kě jí de liàn rén
+穿越煙帷與暗林	chuān yuè yān wéi yǔ àn lín
+傳說任務	chuán shuō rèn wù
+傳說中的天蛇船	chuán shuō zhōng de tiān shé chuán
+傳送錨點	chuán sòng máo diǎn
+船塢長劍	chuán wù cháng jiàn
+傳心同視	chuán xīn tóng shì
+串串三味	chuàn chuàn sān wèi
+創生法·擬造陽華	chuàng shēng fǎ nǐ zào yáng huá
+創世結晶	chuàng shì jié jīng
+垂香木	chuí xiāng mù
+春景花房	chūn jǐng huā fáng
+春曦畫桃符	chūn xī huà táo fú
+春香窯	chūn xiāng yáo
+純白騎士	chún bái qí shì
+純聖露滴的醴泉	chún shèng lù dī de lǐ quán
+純聖露滴的濾渣	chún shèng lù dī de lǜ zhā
+純聖露滴的凝華	chún shèng lù dī de níng huá
+純聖露滴的真粹	chún shèng lù dī de zhēn cuì
+純水精靈	chún shuǐ jīng líng
+純水流華	chún shuǐ liú huá
+純水騎士	chún shuǐ qí shì
+慈水怒濤之翼	cí shuǐ nù tāo zhī yì
+茨韋特科夫	cí wéi tè kē fū
+慈心	cí xīn
+辭行久遠之軀	cí xíng jiǔ yuǎn zhī qū
+此詩送此城	cǐ shī sòng cǐ chéng
+賜福森林	cì fú sēn lín
+刺葵木	cì kuí mù
+刺梨小徑	cì lí xiǎo jìng
+刺梨岩	cì lí yán
+刺梨鎮	cì lí zhèn
+刺玫會	cì méi huì
+刺身拼盤	cì shēn pīn pán
+蔥蘢之願	cōng lóng zhī yuàn
+叢沈	cóng shěn
+從一案到另一案	cóng yī àn dào lìng yī àn
+簇火讚歌	cù huǒ zàn gē
+摧冰而行的執望	cuī bīng ér xíng de zhí wàng
+璀璨原鑽	cuǐ càn yuán zuān
+翠草之龍	cuì cǎo zhī lóng
+脆脆雞腿堡	cuì cuì jī tuǐ bǎo
+脆脆烤肉	cuì cuì kǎo ròu
+萃華木	cuì huá mù
+淬金冷玉	cuì jīn lěng yù
+翠玦坡	cuì jué pō
+翠翎恐蕈	cuì líng kǒng xùn
+翠綠的獵人之冠	cuì lǜ de liè rén zhī guān
+翠綠獵人的篤定	cuì lǜ liè rén de dǔ dìng
+翠綠獵人的容器	cuì lǜ liè rén de róng qì
+翠綠之影	cuì lǜ zhī yǐng
+萃凝晶	cuì níng jīng
+脆弱的骨片	cuì ruò de gǔ piàn
+脆弱樹脂	cuì ruò shù zhī
+村上	cūn shàng
+寸心餘響	cùn xīn yú xiǎng
+嵯峨群峰之翼	cuó é qún fēng zhī yì
+錯憶尋跡	cuò yì xún jì
+達達利亞	dá dá lì yà
+達達烏帕谷	dá dá wū pà gǔ
+達爾戈	dá ěr gē
+達爾維什	dá ěr wéi shén
+達馬山	dá mǎ shān
+達莫維百貨	dá mò wéi bǎi huò
+達妮卡	dá nī kǎ
+達妮什瓦	dá nī shén wǎ
+達尼拉	dá ní lā
+達什科夫	dá shén kē fū
+達伊尼爾	dá yī ní ěr
+打手丘丘人	dǎ shǒu qiū qiū rén
+大巴扎	dà bā zhā
+大病初癒	dà bìng chū yù
+大赤沙海	dà chì shā hǎi
+大慈樹王	dà cí shù wáng
+大盜電德·米勒傳奇	dà dào diàn dé mǐ lēi chuán qí
+大地紀行	dà dì jì xíng
+大方廣	dà fāng guǎng
+大風機關	dà fēng jī guān
+大風紀官	dà fēng jì guān
+大和田	dà hé tián
+大黃金盜寶鼬	dà huáng jīn dào bǎo yòu
+大黃金吮指雞	dà huáng jīn shǔn zhǐ jī
+大桔騎士	dà jú qí shì
+大靈	dà líng
+大夢的醒轉	dà mèng de xǐng zhuǎn
+大迷糊	dà mí hū
+大魔法師的試煉之旅	dà mó fǎ shī de shì liàn zhī lǚ
+大日御輿	dà rì yù yú
+大肉丸	dà ròu wán
+大生意	dà shēng yì
+大樹·紮根態	dà shù zhā gēn tài
+大天使海兔	dà tiān shǐ hǎi tù
+大鐵塊	dà tiě kuài
+大團長	dà tuán zhǎng
+大碗茶	dà wǎn chá
+大喜兒	dà xǐ ér
+大賢者	dà xián zhě
+大小姐	dà xiǎo jiě
+大型冰史萊姆	dà xíng bīng shǐ lái mǔ
+大型草史萊姆	dà xíng cǎo shǐ lái mǔ
+大型風史萊姆	dà xíng fēng shǐ lái mǔ
+大型火史萊姆	dà xíng huǒ shǐ lái mǔ
+大型狂蔓隙境原體	dà xíng kuáng màn xì jìng yuán tǐ
+大型雷史萊姆	dà xíng léi shǐ lái mǔ
+大型水史萊姆	dà xíng shuǐ shǐ lái mǔ
+大型碎石隙境原體	dà xíng suì shí xì jìng yuán tǐ
+大型巖史萊姆	dà xíng yán shǐ lái mǔ
+大雪豬王	dà xuě zhū wáng
+大英雄的經驗	dà yīng xióng de jīng yàn
+大掌書	dà zhǎng shū
+大壮	dà zhuàng
+待訪曙光	dài fǎng shǔ guāng
+玳龜	dài guī
+代價	dài jià
+代理團長	dài lǐ tuán zhǎng
+黛絲蕾	dài sī lěi
+戴因	dài yīn
+戴因斯雷布	dài yīn sī léi bù
+丹迪	dān dí
+丹頸長翎䴉	dān jǐng zhǎng líng huán
+丹砂崖	dān shā yá
+單手劍	dān shǒu jiàn
+丹尤莎·謝斯特寧	dān yóu shā xiè sī tè níng
+蛋包飯	dàn bāo fàn
+蛋包飯圓舞曲	dàn bāo fàn yuán wǔ qǔ
+彈彈菇	dàn dàn gū
+彈弓	dàn gōng
+蛋捲螺栓	dàn juǎn luó shuān
+彈無虛發	dàn wú xū fā
+鐺鐺七分甜	dāng dāng qī fēn tián
+刀劍成夢	dāo jiàn chéng mèng
+導光四面體	dǎo guāng sì miàn tǐ
+導能繪卷	dǎo néng huì juǎn
+導能原盤·跋尾	dǎo néng yuán pán bá wěi
+導能原盤·緒論	dǎo néng yuán pán xù lùn
+導能原盤·引理	dǎo néng yuán pán yǐn lǐ
+蹈刃破決	dǎo rèn pò jué
+島政興	dǎo zhèng xīng
+盜寶團	dào bǎo tuán
+盜寶團·冰之藥劑師	dào bǎo tuán bīng zhī yào jì shī
+盜寶團·斥候	dào bǎo tuán chì hòu
+盜寶團·粉碎者	dào bǎo tuán fěn suì zhě
+盜寶團·海上男兒	dào bǎo tuán hǎi shàng nán ér
+盜寶團·火之藥劑師	dào bǎo tuán huǒ zhī yào jì shī
+盜寶團·掘墓者	dào bǎo tuán jué mù zhě
+盜寶團·雷之藥劑師	dào bǎo tuán léi zhī yào jì shī
+盜寶團·拳術家	dào bǎo tuán quán shù jiā
+盜寶團·神射手	dào bǎo tuán shén shè shǒu
+盜寶團·水之藥劑師	dào bǎo tuán shuǐ zhī yào jì shī
+盜寶團·雜工	dào bǎo tuán zá gōng
+盜寶鼬	dào bǎo yòu
+道成林	dào chéng lín
+稻城螢美	dào chéng yíng měi
+到燈塔去	dào dēng tǎ qù
+盜火賢者	dào huǒ xián zhě
+悼靈花	dào líng huā
+稻妻	dào qī
+稻妻城	dào qī chéng
+稻妻秘見錄	dào qī mì jiàn lù
+稻妻時尚入門	dào qī shí shàng rù mén
+稻妻銷售員	dào qī xiāo shòu yuán
+盜亦無道	dào yì wú dào
+道子	dào zi
+德安公	dé ān gōng
+德巴內	dé bā nèi
+德波大蛋糕·絢麗型	dé bō dà dàn gāo xuàn lì xíng
+德波大飯店	dé bō dà fàn diàn
+德波小蛋糕·改良型	dé bō xiǎo dàn gāo gǎi liáng xíng
+得償所願的尋寶之旅	dé cháng suǒ yuàn de xún bǎo zhī lǚ
+德爾斐·皮托呢	dé ěr fěi pí tuō ne
+德貴	dé guì
+德克斯特	dé kè sī tè
+德拉蘿詩	dé lā luó shī
+德肋庇革勞諾之箭	dé lē bì gé láo nuò zhī jiàn
+德羅茲多娃	dé luó zī duō wá
+德洛菲婭	dé luò fēi yà
+德米安	dé mǐ ān
+德米多夫	dé mǐ duō fū
+德皮耶裡	dé pí yé lǐ
+德文特	dé wén tè
+德沃沙克	dé wò shā kè
+得閒飲茶	dé xián yǐn chá
+德長	dé zhǎng
+的粒果片片	de lì guǒ piàn piàn
+燈後勤績	dēng hòu qín jì
+燈下演武	dēng xià yǎn wǔ
+燈之妖精	dēng zhī yāo jīng
+等量交換	děng liàng jiāo huàn
+低語森林	dī yǔ sēn lín
+迪奧娜·凱茨萊茵	dí ào nà kǎi cí lái yīn
+狄奧提瑪	dí ào tí mǎ
+滌塵鈴	dí chén líng
+迪爾菲	dí ěr fēi
+迪弗	dí fú
+迪芙妲鰩	dí fú dá yáo
+迪弗舊窟	dí fú jiù kū
+荻花洲	dí huā zhōu
+笛劍	dí jiàn
+滌淨青金	dí jìng qīng jīn
+滌淨青金斷片	dí jìng qīng jīn duàn piàn
+滌淨青金塊	dí jìng qīng jīn kuài
+滌淨青金碎屑	dí jìng qīng jīn suì xiè
+迪盧克·萊艮芬德	dí lú kè lái gěn fēn dé
+狄米特列夫	dí mǐ tè liè fū
+迪娜澤黛·呼瑪伊	dí nà zé dài hū mǎ yī
+笛特	dí tè
+迪希雅	dí xī yǎ
+迪亞法飯店	dí yà fǎ fàn diàn
+第八席	dì bā xí
+地方傳奇	dì fāng chuán qí
+帝皇的決斷	dì huáng de jué duàn
+蒂萊爾	dì lái ěr
+蒂蕾娜	dì lěi nà
+地靈龕	dì líng kān
+蒂瑪烏斯	dì mǎ wū sī
+地脈	dì mài
+地脈的舊枝	dì mài de jiù zhī
+地脈的枯葉	dì mài de kū yè
+地脈的新芽	dì mài de xīn yá
+地脈衍出·藏金之花	dì mài yǎn chū cáng jīn zhī huā
+地脈衍出·啟示之花	dì mài yǎn chū qǐ shì zhī huā
+地脈移湧	dì mài yí yǒng
+地脈異常	dì mài yì cháng
+地脈鎮石	dì mài zhèn shí
+地脈之花	dì mài zhī huā
+地面礦區	dì miàn kuàng qū
+第十一席	dì shí yī xí
+地頭蛇	dì tóu shé
+蒂圖	dì tú
+地下水澤	dì xià shuǐ zé
+蒂亞戈	dì yà gē
+地獄	dì yù
+地域特產	dì yù tè chǎn
+地中的香海	dì zhōng de xiāng hǎi
+地中之鹽	dì zhōng zhī yán
+諦蹤匿行	dì zōng nì xíng
+電氣騙騙花	diàn qì piàn piàn huā
+電氣水晶	diàn qì shuǐ jīng
+電壓衝鋒	diàn yā chōng fēng
+電影機	diàn yǐng jī
+凋零	diāo líng
+凋零彈	diāo líng dàn
+雕貓之法	diāo māo zhī fǎ
+雕琢童心	diāo zhuó tóng xīn
+調查小隊隊長	diào chá xiǎo duì duì zhǎng
+蝶變	dié biàn
+迭躍	dié yuè
+叮鈴哐啷大作戰	dīng líng kuāng lāng dà zuò zhàn
+叮鈴哐啷蛋卷工坊	dīng líng kuāng lāng dàn juǎn gōng fāng
+叮鈴哐啷軍團	dīng líng kuāng lāng jūn tuán
+咚咚嘭嘭	dōng dōng pēng pēng
+咚咚小圓帽	dōng dōng xiǎo yuán mào
+東風的吐息	dōng fēng de tǔ xī
+東風之翎	dōng fēng zhī líng
+東風之爪	dōng fēng zhī zhǎo
+冬國仕女	dōng guó shì nǚ
+東花坊時雨	dōng huā fāng shí yǔ
+冬極白星	dōng jí bái xīng
+冬凌草	dōng líng cǎo
+冬妮婭	dōng nī yà
+冬契軍	dōng qì jūn
+東升	dōng shēng
+凍結	dòng jié
+洞天寶錢	dòng tiān bǎo qián
+鬥蟲	dòu chóng
+鬥魂試練	dòu hún shì liàn
+鬥棘魚	dòu jí yú
+督察長祭刀	dū chá zhǎng jì dāo
+嘟嘟大魔王	dū dū dà mó wáng
+嘟嘟光盾	dū dū guāng dùn
+嘟嘟可	dū dū kě
+嘟嘟可爆轟大亂鬥	dū dū kě bào hōng dà luàn dòu
+嘟嘟可故事集	dū dū kě gù shì jí
+嘟嘟可轟轟奇遇記	dū dū kě hōng hōng qí yù jì
+嘟嘟可滿壘大傳球	dū dū kě mǎn lěi dà chuán qiú
+嘟嘟可砰砰歷險記	dū dū kě pēng pēng lì xiǎn jì
+嘟嘟蓮	dū dū lián
+嘟嘟蓮海鮮羹	dū dū lián hǎi xiān gēng
+獨家秘聞·美食專欄	dú jiā mì wén měi shí zhuān lán
+獨門秘法	dú mén mì fǎ
+獨木難支	dú mù nán zhī
+毒蠍	dú xiē
+獨眼小僧	dú yǎn xiǎo sēng
+賭聖遺物	dǔ shèng yí wù
+賭徒	dǔ tú
+渡邊	dù biān
+渡厄廳	dù è tīng
+渡過烈火的賢人	dù guò liè huǒ de xián rén
+渡火者的煎熬	dù huǒ zhě de jiān áo
+渡火者的解脫	dù huǒ zhě de jiě tuō
+渡火者的決絕	dù huǒ zhě de jué jué
+渡火者的醒悟	dù huǒ zhě de xǐng wù
+渡火者的智慧	dù huǒ zhě de zhì huì
+杜吉耶	dù jí yé
+鍍金旅團	dù jīn lǚ tuán
+鍍金旅團·白日鳴雷	dù jīn lǚ tuán bái rì míng léi
+鍍金旅團·熾沙敘事人	dù jīn lǚ tuán chì shā xù shì rén
+鍍金旅團·熾陽凝冰	dù jīn lǚ tuán chì yáng níng bīng
+鍍金旅團·刀舞者	dù jīn lǚ tuán dāo wǔ zhě
+鍍金旅團·機弩兵	dù jīn lǚ tuán jī nǔ bīng
+鍍金旅團·靈風獵手	dù jīn lǚ tuán líng fēng liè shǒu
+鍍金旅團·魔巖役使	dù jīn lǚ tuán mó yán yì shǐ
+鍍金旅團·破陣者	dù jīn lǚ tuán pò zhèn zhě
+鍍金旅團·沙中淨水	dù jīn lǚ tuán shā zhōng jìng shuǐ
+鍍金旅團·鴉喙戟手	dù jīn lǚ tuán yā huì jǐ shǒu
+鍍金旅團·葉輪舞者	dù jīn lǚ tuán yè lún wǔ zhě
+鍍金旅團·陣前斧手	dù jīn lǚ tuán zhèn qián fǔ shǒu
+杜拉夫·凱茨萊茵	dù lā fū kǎi cí lái yīn
+渡來禽肉	dù lái qín ròu
+杜蘭	dù lán
+杜林	dù lín
+杜麥尼	dù mài ní
+杜納塔斯	dù nà tǎ sī
+杜南納前進站	dù nán nà qián jìn zhàn
+杜斯塔婭	dù sī tǎ yà
+杜塔	dù tǎ
+杜佐洛夫	dù zuǒ luò fū
+斷浪長鰭	duàn làng zhǎng qí
+椴木	duàn mù
+煅石之輪	duàn shí zhī lún
+斷罪之皇女	duàn zuì zhī huáng nǚ
+堆高高	duī gāo gāo
+對沙蟲用殺蟲炮	duì shā chóng yòng shā chóng pào
+隊長	duì zhǎng
+墩墩桃	dūn dūn táo
+敦克哈斯	dūn kè hā sī
+鈍角犀	dùn jiǎo xī
+頓斯科	dùn sī kē
+遁玉陵	dùn yù líng
+多巴	duō bā
+多布菈娃	duō bù lā wá
+多彩之森	duō cǎi zhī sēn
+多達馬尼	duō dá mǎ ní
+多多燒	duō duō shāo
+多莉·桑歌瑪哈巴依	duō lì sāng gē mǎ hā bā yī
+多洛霍夫	duō luò huò fū
+多尼婭	duō ní yà
+多人遊戲	duō rén yóu xì
+多托雷	duō tuō léi
+掇星攫辰天君	duō xīng jué chén tiān jūn
+墮天的落羽	duò tiān de luò yǔ
+厄布拉神柱	è bù lā shén zhù
+厄代爾	è dài ěr
+鱷鱷炮炮	è è pào pào
+厄爾蜜	è ěr mì
+厄歌莉婭	è gē lì yà
+厄卡特爾	è kǎ tè ěr
+厄裡那斯	è lǐ nà sī
+噩夢的溫床	è mèng de wēn chuáng
+厄瑞玻斯	è ruì bō sī
+厄瑞玻斯的秘密	è ruì bō sī de mì mì
+厄舍	è shě
+厄水之禍	è shuǐ zhī huò
+惡王丸	è wáng wán
+鱷型渦流聚引原理鱷式外甲海戰用重型艦炮式娛樂水球發射炮	è xíng wō liú jù yǐn yuán lǐ è shì wài jiǎ hǎi zhàn yòng zhòng xíng jiàn pào shì yú lè shuǐ qiú fā shè pào
+噩影澤地	è yǐng zé dì
+鱷魚大王	è yú dà wáng
+鱷魚肉乾	è yú ròu gān
+恩波索	ēn bō suǒ
+恩胡馬	ēn hú mǎ
+恩孔加	ēn kǒng jiā
+恩裡	ēn lǐ
+厄尼斯特	ēn nèi sī tè
+恩鐵戈	ēn tiě gē
+二重身	èr chóng shēn
+二淨甸	èr jìng diān
+二十九海洋代伊聯盟	èr shí jiǔ hǎi yáng dài yī lián méng
+二相恆光元件	èr xiāng héng guāng yuán jiàn
+二相噬光元件	èr xiāng shì guāng yuán jiàn
+發光仙靈	fā guāng xiān líng
+發酵果實汁	fā jiào guǒ shí zhī
+發條公主	fā tiáo gōng zhǔ
+發條機關	fā tiáo jī guān
+伐難	fá nán
+法德瓦	fǎ dé wǎ
+法厄同	fǎ è tóng
+法厄同們全跳舞	fǎ è tóng men quán tiào wǔ
+法爾伽	fǎ ěr gā
+法爾伽的私房錢	fǎ ěr gā de sī fáng qián
+法潔歐	fǎ jié ōu
+法傑伊	fǎ jié yī
+法拉	fǎ lā
+法拉娜	fǎ lā nà
+法留納	fǎ liú nà
+法留納法寶	fǎ liú nà fǎ bǎo
+法留納神機	fǎ liú nà shén jī
+法邏斯燈塔	fǎ luó sī dēng tǎ
+法涅斯	fǎ niè sī
+法器	fǎ qì
+法斯賓德	fǎ sī bīn dé
+琺露珊	fà lù shān
+琺露珊前輩	fà lù shān qián bèi
+帆影遊風	fān yǐng yóu fēng
+翻魚攪浪	fān yú jiǎo làng
+繁光軀外骸	fán guāng qū wài hái
+繁花鬥士急流魚	fán huā dòu shì jí liú yú
+繁花之語	fán huā zhī yǔ
+反抗軍	fǎn kàng jūn
+反曲弓	fǎn qū gōng
+範兵衛	fàn bīng wèi
+範二爺	fàn èr yé
+梵米爾	fàn mǐ ěr
+飯糰	fàn tuán
+方格爾	fāng gé ěr
+方塊戲法	fāng kuài xì fǎ
+方妮雅	fāng nī yǎ
+芳年	fāng nián
+方入巨淵初探勘	fāng rù jù yuān chū tàn kān
+方向逆心	fāng xiàng nì xīn
+防潮藥劑	fáng cháo yào jì
+防塵藥劑	fáng chén yào jì
+防風藥劑	fáng fēng yào jì
+防沙壁	fáng shā bì
+防禦力	fáng yù lì
+仿若無因飄落的輕雨	fǎng ruò wú yīn piāo luò de qīng yǔ
+仿生摹行	fǎng shēng mó xíng
+紡夜天鏡	fǎng yè tiān jìng
+紡月的夜歌	fǎng yuè de yè gē
+紡墜終久之夢	fǎng zhuì zhōng jiǔ zhī mèng
+放電石	fàng diàn shí
+放牛的	fàng niú de
+放熱瓶	fàng rè píng
+放鬆時間	fàng sōng shí jiān
+放逐者的荒歌	fàng zhú zhě de huāng gē
+飛迸湍流大作戰	fēi bèng tuān liú dà zuò zhàn
+飛迸湍流二重奏	fēi bèng tuān liú èr chóng zòu
+飛彩鐫流年	fēi cǎi juān liú nián
+飛船休眠艙	fēi chuán xiū mián cāng
+菲多赫	fēi duō hè
+菲爾戈黛特	fēi ěr gē dài tè
+菲爾曼	fēi ěr màn
+菲爾納斯	fēi ěr nà sī
+非法飄蕩	fēi fǎ piāo dàng
+緋紅玉髓	fēi hóng yù suǐ
+緋花之壺	fēi huā zhī hú
+菲樂絲	fēi lè sī
+飛雷之弦振	fēi léi zhī xián zhèn
+菲莉吉絲	fēi lì jí sī
+菲利斯·尤格	fēi lì sī yóu gé
+菲林斯	fēi lín sī
+菲洛梅娜	fēi luò méi nà
+飛帽匠戲法	fēi mào jiàng xì fǎ
+菲米尼	fēi mǐ ní
+緋木村	fēi mù cūn
+飛漆濺彩	fēi qī jiàn cǎi
+飛泉遊隙	fēi quán yóu xì
+緋沙鹽沼	fēi shā yán zhǎo
+飛蛇	fēi shé
+飛天大御劍	fēi tiān dà yù jiàn
+飛天御劍	fēi tiān yù jiàn
+飛鼯	fēi wú
+飛向天空的約定	fēi xiàng tiān kōng de yuē dìng
+菲謝爾·馮·露弗施洛斯·那菲多特	fēi xiè ěr féng lù fú shī luò sī nà fēi duō tè
+菲謝爾皇女夜譚	fēi xiè ěr huáng nǚ yè tán
+飛行堇瓜	fēi xíng jǐn guā
+菲耶蒂娜	fēi yé dì nà
+緋櫻餅	fēi yīng bǐng
+緋櫻天婦羅	fēi yīng tiān fù luó
+緋櫻蝦仙貝	fēi yīng xiā xiān bèi
+緋櫻繡球	fēi yīng xiù qiú
+飛螢	fēi yíng
+飛蠅假餌	fēi yíng jiǎ ěr
+非有非無之籠	fēi yǒu fēi wú zhī lóng
+飛玉趣擲	fēi yù qù zhì
+緋雲坡	fēi yún pō
+飛雲商會	fēi yún shāng huì
+非自願的祭獻	fēi zì yuàn de jì xiàn
+朏魄含光	fěi pò hán guāng
+翡玉法珠	fěi yù fǎ zhū
+翡玉斧槍魚	fěi yù fǔ qiāng yú
+翡玉什錦袋	fěi yù shí jǐn dài
+費奧潘·謝爾蓋耶維奇·維克塞	fèi ào pān xiè ěr gài yé wéi qí wéi kè sāi
+費迪南德	fèi dí nán dé
+肺棘魚	fèi jí yú
+費盧妮婭	fèi lú nī yà
+費索勒	fèi suǒ lēi
+紛變繁相豪武譚	fēn biàn fán xiāng háo wǔ tán
+芬德	fēn dé
+芬德尼爾之頂	fēn dé ní ěr zhī dǐng
+芬恩	fēn ēn
+分流識海	fēn liú shí hǎi
+焚風試煉處	fén fēng shì liàn chù
+焚盡的熾炎魔女	fén jǐn de chì yán mó nǚ
+焚盡之環	fén jǐn zhī huán
+焚燃·大靈顯化身	fén rán dà líng xiǎn huà shēn
+焚曜千陽	fén yào qiān yáng
+焚真之天象	fén zhēn zhī tiān xiàng
+粉碎之冰	fěn suì zhī bīng
+楓	fēng
+鋒	fēng
+風暴後遺症	fēng bào hòu yí zhèng
+蜂巢	fēng cháo
+風車菊	fēng chē jú
+風車鎮	fēng chē zhèn
+楓達	fēng dá
+楓丹	fēng dān
+楓丹地靈龕之鑰	fēng dān dì líng kān zhī yào
+楓丹動能工程科學研究院	fēng dān dòng néng gōng chéng kē xué yán jiū yuàn
+楓丹動能工程科學研究院區	fēng dān dòng néng gōng chéng kē xué yán jiū yuàn qū
+楓丹動物寓言集	fēng dān dòng wù yù yán jí
+楓丹科學院	fēng dān kē xué yuàn
+楓丹廷	fēng dān tíng
+楓丹廷區	fēng dān tíng qū
+楓丹洋蔥湯	fēng dān yáng cōng tāng
+風滾草	fēng gǔn cǎo
+楓紅之章	fēng hóng zhī zhāng
+風后寶礦	fēng hòu bǎo kuàng
+風花的呼吸	fēng huā de hū xī
+風花節	fēng huā jié
+風紀官	fēng jì guān
+風晶蝶	fēng jīng dié
+風來人劍鬥綺譚	fēng lái rén jiàn dòu qǐ tán
+風龍廢墟	fēng lóng fèi xū
+封魔繪卷	fēng mó huì juǎn
+風魔龍	fēng mó lóng
+楓木	fēng mù
+豐年有餘	fēng nián yǒu yú
+風漂浮靈	fēng piāo fú líng
+風起地	fēng qǐ dì
+風起風息	fēng qǐ fēng xī
+風起鶴歸	fēng qǐ hè guī
+風起微瀾	fēng qǐ wēi lán
+風起之日	fēng qǐ zhī rì
+風丘丘薩滿	fēng qiū qiū sà mǎn
+豐饒的祝願	fēng ráo de zhù yuàn
+豐饒綠洲	fēng ráo lǜ zhōu
+豐稔之賜	fēng rěn zhī cì
+鋒刃林澤	fēng rèn lín zé
+風沙轟鳴	fēng shā hōng míng
+風神	fēng shén
+風神瞳共鳴石	fēng shén tóng gòng míng shí
+風神與蒙德	fēng shén yǔ méng dé
+風神雜燴菜	fēng shén zá huì cài
+風蝕沙蟲	fēng shí shā chóng
+風史萊姆	fēng shǐ lái mǔ
+風停了	fēng tíng le
+風物留影	fēng wù liú yǐng
+風物之歌	fēng wù zhī gē
+風物之詩琴	fēng wù zhī shī qín
+風息花	fēng xī huā
+風息山	fēng xī shān
+風仙	fēng xiān
+風嘯山坡	fēng xiào shān pō
+風信之鋒	fēng xìn zhī fēng
+風行迷蹤	fēng xíng mí zōng
+風行迷蹤·謀策之局	fēng xíng mí zōng móu cè zhī jú
+風役人	fēng yì rén
+風鷹劍	fēng yīng jiàn
+風湧的高崖	fēng yǒng de gāo yá
+風佑之羽球	fēng yòu zhī yǔ qiú
+楓原萬葉	fēng yuán wàn yè
+豐運	fēng yùn
+風之厄靈	fēng zhī è líng
+風之尋寶羅盤	fēng zhī xún bǎo luó pán
+風之翼	fēng zhī yì
+風之印	fēng zhī yìn
+風種子	fēng zhǒng zi
+逢嶽之野	féng yuè zhī yě
+縫隙間的夢	fèng xì jiān de mèng
+否定裁斷	fǒu dìng cái duàn
+伏鰲谷	fú áo gǔ
+浮光鳴召	fú guāng míng zhào
+浮光球	fú guāng qiú
+浮光之路	fú guāng zhī lù
+芙佳	fú jiā
+浮錦	fú jǐn
+芙卡洛斯	fú kǎ luò sī
+弗拉德	fú lā dé
+弗拉戈夫	fú lā gē fū
+弗萊琪	fú lái qí
+芙蕾爾	fú lěi ěr
+芙里達	fú lǐ dá
+弗里曼	fú lǐ màn
+福利餐	fú lì cān
+浮流鳥	fú liú niǎo
+浮露白霜	fú lòu bái shuāng
+福羅貝爾	fú luó bèi ěr
+佛羅德洛克·弗朗孔斯汀	fú luó dé luò kè fú lǎng kǒng sī tīng
+芙蘿拉	fú luó lā
+浮羅囿	fú luó yòu
+芙洛	fú luò
+弗洛萊恩	fú luò lái ēn
+佛瑪洛鰩	fú mǎ luò yáo
+福內烏冬	fú nèi wū dōng
+伏尼契商會	fú ní qì shāng huì
+芙寧娜	fú níng nà
+芙寧娜女士	fú níng nà nǚ shì
+浮漚泊	fú ōu pō
+浮燃鳥	fú rán niǎo
+芙蓉	fú róng
+弗瑞奧薩	fú ruì ào sà
+浮舍	fú shě
+浮生石	fú shēng shí
+浮世浮生千巖間	fú shì fú shēng qiān yán jiān
+浮土靜界	fú tǔ jìng jiè
+符文機關	fú wén jī guān
+符文之齒	fú wén zhī chǐ
+浮雪之上	fú xuě zhī shàng
+浮游草蕈獸	fú yóu cǎo xùn shòu
+浮游干核	fú yóu gàn hé
+浮游晶化核	fú yóu jīng huà hé
+浮游水蕈獸	fú yóu shuǐ xùn shòu
+浮游幽核	fú yóu yōu hé
+浮羽之灣	fú yǔ zhī wān
+弗約爾斯卡婭	fú yuē ěr sī kǎ yà
+弗茲達洛	fú zī dá luò
+腐殖之劍	fǔ zhí zhī jiàn
+腐殖之牙	fǔ zhí zhī yá
+復地重天	fù dì zhòng tiān
+富貴登門	fù guì dēng mén
+復刻	fù kè
+複律官	fù lǜ guān
+復律庭	fù lǜ tíng
+富尼耶	fù ní yé
+富人	fù rén
+復甦階段	fù sū jiē duàn
+復甦水團	fù sū shuǐ tuán
+覆雪之國	fù xuě zhī guó
+覆雪之路	fù xuě zhī lù
+伽吠毗陀	gā fèi pí tuó
+咖喱蝦	gā lí xiā
+伽祿	gā lù
+伽烏迦那	gā wū jiā nà
+嘎吱嘎吱甜甜杯	gā zhī gā zhī tián tián bēi
+蓋納	gài nà
+蓋伊	gài yī
+甘金島	gān jīn dǎo
+柑橘	gān jú
+甘樂	gān lè
+甘露池	gān lù chí
+甘露餌	gān lù ěr
+甘露封印	gān lù fēng yìn
+甘露花海	gān lù huā hǎi
+甘露遊蜉	gān lù yóu fú
+甘雨	gān yǔ
+感電	gǎn diàn
+干炒魚河	gàn chǎo yú hé
+干燒香魚	gàn shāo xiāng yú
+紺田傳助	gàn tián chuán zhù
+紺田村	gàn tián cūn
+紺田煮	gàn tián zhǔ
+鋼輪弓	gāng lún gōng
+鋼鐵之舞	gāng tiě zhī wǔ
+港灣牛肚	gǎng wān niú dǔ
+高風的演練	gāo fēng de yǎn liàn
+高拉默	gāo lā mò
+高美	gāo měi
+高塔孤王的殘垣	gāo tǎ gū wáng de cán yuán
+高塔孤王的斷片	gāo tǎ gū wáng de duàn piàn
+高塔孤王的破瓦	gāo tǎ gū wáng de pò wǎ
+高塔孤王的碎夢	gāo tǎ gū wáng de suì mèng
+高翔之羽	gāo xiáng zhī yǔ
+高壓水流溢口	gāo yā shuǐ liú yì kǒu
+縞瑪瑙	gǎo mǎ nǎo
+告密的心	gào mì de xīn
+告死之霜	gào sǐ zhī shuāng
+歌塵浪市真君	gē chén làng shì zhēn jūn
+歌德	gē dé
+戈爾金	gē ěr jīn
+歌爾琴娜	gē ěr qín nà
+戈爾什科夫	gē ěr shén kē fū
+歌劇院	gē jù yuàn
+戈里尼什青	gē lǐ ní shén qīng
+戈利科夫	gē lì kē fū
+哥倫比婭·希珀塞萊尼婭	gē lún bǐ yà xī pò sāi lái ní yà
+哥倫比婭贈予你的祈月之花	gē lún bǐ yà zèng yǔ nǐ de qí yuè zhī huā
+哥倫比婭準備的祈月糖	gē lún bǐ yà zhǔn bèi de qí yuè táng
+戈洛溫	gē luò wēn
+哥們	gē men
+歌裴莉婭	gē péi lì yà
+歌裴莉婭的葬送	gē péi lì yà de zàng sòng
+歌仙之章	gē xiān zhī zhāng
+格蘭菲狄	gé lán fēi dí
+格里戈里	gé lǐ gē lǐ
+格里克	gé lǐ kè
+格列布	gé liè bù
+格魯波夫	gé lǔ bō fū
+格魯波夫黑列巴	gé lǔ bō fū hēi liè bā
+葛羅麗	gé luó lì
+格羅莫夫	gé luó mò fū
+格洛德克	gé luò dé kè
+葛瑞絲	gé ruì sī
+格瓦斯	gé wǎ sī
+格維妲	gé wéi dá
+格烏登提	gé wū dēng tí
+根付之源	gēn fù zhī yuán
+亙古樹海之一瞬	gèn gǔ shù hǎi zhī yī shùn
+耕地機	gēng dì jī
+弓	gōng
+弓藏	gōng cáng
+宮地	gōng dì
+攻奪圓滾滾秘境	gōng duó yuán gǔn gǔn mì jìng
+公雞	gōng jī
+攻擊力	gōng jī lì
+攻堅特化型機關	gōng jiān tè huà xíng jī guān
+公爵	gōng jué
+龔妙	gōng miào
+攻守兼備	gōng shǒu jiān bèi
+公義的酬報	gōng yì de chóu bào
+攻逐饗會	gōng zhú xiǎng huì
+公子	gōng zi
+工作迫近	gōng zuò pò jìn
+供奉	gòng fèng
+貢祭熾心的躊躇	gòng jì chì xīn de chóu chú
+貢祭熾心的惶恐	gòng jì chì xīn de huáng kǒng
+貢祭熾心的決絕	gòng jì chì xīn de jué jué
+貢祭熾心的榮膺	gòng jì chì xīn de róng yīng
+共鳴	gòng míng
+共飲之杯	gòng yǐn zhī bēi
+鉤鉤果	gōu gōu guǒ
+篝火邊的歡騰	gōu huǒ biān de huān téng
+狗三兒	gǒu sān ér
+菇測高度	gū cè gāo dù
+孤島診療譚	gū dǎo zhěn liáo tán
+孤獨的海獸	gū dú de hǎi shòu
+孤帆幽影	gū fān yōu yǐng
+孤高的美食家	gū gāo de měi shí jiā
+咕咕丸	gū gū wán
+孤艦履孤雲	gū jiàn lǚ gū yún
+孤劍爭逐	gū jiàn zhēng zhú
+孤雲閣	gū yún gé
+孤雲寒林的光砂	gū yún hán lín de guāng shā
+孤雲寒林的輝巖	gū yún hán lín de huī yán
+孤雲寒林的神體	gū yún hán lín de shén tǐ
+孤雲寒林的聖骸	gū yún hán lín de shèng hái
+孤雲凌霄之處	gū yún líng xiāo zhī chù
+菇茲亞	gū zī yà
+古茶樹坡	gǔ chá shù pō
+古德溫	gǔ dé wēn
+古恩希爾德家族	gǔ ēn xī ěr dé jiā zú
+古法秘製椰炭餅	gǔ fǎ mì zhì yē tàn bǐng
+古谷升	gǔ gǔ shēng
+古華派	gǔ huá pài
+古拉卜	gǔ lā bǔ
+古老的顏色	gǔ lǎo de yán sè
+古老的自鳴音樂盒	gǔ lǎo de zì míng yīn yuè hé
+古雷試煉場	gǔ léi shì liàn chǎng
+古列維科夫	gǔ liè wéi kē fū
+古盧霍夫	gǔ lú huò fū
+古洛韋	gǔ luò wéi
+古名	gǔ míng
+谷木的殘靈	gǔ mù de cán líng
+古薩羅夫	gǔ sà luó fū
+古瑟雷德	gǔ sè léi dé
+古時孤影	gǔ shí gū yǐng
+古石螺	gǔ shí luó
+古獸冰原	gǔ shòu bīng yuán
+古斯托特	gǔ sī tuō tè
+古田	gǔ tián
+古鐵錢	gǔ tiě qián
+古聞之章	gǔ wén zhī zhāng
+古謝娃	gǔ xiè wá
+古巖龍蜥	gǔ yán lóng xī
+古月風暴研究所	gǔ yuè fēng bào yán jiū suǒ
+谷中	gǔ zhōng
+固晶甲蟲	gù jīng jiǎ chóng
+固若金湯	gù ruò jīn tāng
+故事構思法	gù shì gòu sī fǎ
+怪盜貂將	guài dào diāo jiāng
+關懷備至	guān huái bèi zhì
+管道轉向閥	guǎn dào zhuǎn xiàng fá
+罐罐燜肉	guàn guàn mèn ròu
+貫虹之槊	guàn hóng zhī shuò
+貫月矢	guàn yuè shǐ
+罐裝知識	guàn zhuāng zhī shí
+光華容彩祭	guāng huá róng cǎi jì
+光界之印	guāng jiè zhī yìn
+光界錐鑿	guāng jiè zhuī záo
+光斕彩鏡	guāng lán cǎi jìng
+光明火壇	guāng míng huǒ tán
+光焰蹈躍	guāng yàn dǎo yuè
+光影研學·旖旎水界	guāng yǐng yán xué yǐ nǐ shuǐ jiè
+光之獅	guāng zhī shī
+光晝影底集	guāng zhòu yǐng dǐ jí
+廣海	guǎng hǎi
+廣海的守望	guǎng hǎi de shǒu wàng
+歸火聖夜巡禮	guī huǒ shèng yè xún lǐ
+歸寂之庭	guī jì zhī tíng
+歸家的微光	guī jiā de wēi guāng
+龜井宗久	guī jǐng zōng jiǔ
+歸離原	guī lí yuán
+歸途	guī tú
+規章問題	guī zhāng wèn tí
+歸終	guī zhōng
+歸終機	guī zhōng jī
+鬼伯伯	guǐ bó bo
+鬼兜蟲	guǐ dōu chóng
+桂瀾	guì lán
+桂木斬長正	guì mù zhǎn zhǎng zhèng
+鍋巴	guō bā
+郭狐之章	guō hú zhī zhāng
+國崩	guó bēng
+果果軟糖	guǒ guǒ ruǎn táng
+果果仙酪	guǒ guǒ xiān lào
+果酒湖	guǒ jiǔ hú
+果釀餌	guǒ niàng ěr
+果味奶糖	guǒ wèi nǎi táng
+果香串烤	guǒ xiāng chuàn kǎo
+過熟的火榴果	guò shú de huǒ liú guǒ
+過載	guò zài
+哈登	hā dēng
+哈多	hā duō
+哈夫丹	hā fū dān
+哈夫納	hā fū nà
+哈艮圖斯	hā gěn tú sī
+哈賈娜德	hā jiǎ nà dé
+哈利	hā lǐ
+哈里斯	hā lǐ sī
+哈魯特	hā lǔ tè
+哈南帕查記事	hā nán pà chá jì shì
+哈瓦瑪瑪茲	hā wǎ mǎ mǎ zī
+骸館	hái guǎn
+海芭夏	hǎi bā xià
+海草	hǎi cǎo
+海德薇卡	hǎi dé wēi kǎ
+海的那頭是故鄉	hǎi de nà tóu shì gù xiāng
+海燈節	hǎi dēng jié
+海燈音樂節	hǎi dēng yīn yuè jié
+海迪夫·普爾希納	hǎi dí fū pǔ ěr xī nà
+海爾希	hǎi ěr xī
+海風之夢	hǎi fēng zhī mèng
+海港魚魚堡	hǎi gǎng yú yú bǎo
+海皇香脂	hǎi huáng xiāng zhī
+海捷德	hǎi jié dé
+海精靈們的禮物	hǎi jīng líng men de lǐ wù
+海精之章	hǎi jīng zhī zhāng
+海藍蟹	hǎi lán xiè
+海老名權四郎	hǎi lǎo míng quán sì láng
+海勒姆	hǎi lēi mǔ
+海莉	hǎi lì
+海靈芝	hǎi líng zhī
+海龍	hǎi lóng
+海露港	hǎi lù gǎng
+海露花	hǎi lù huā
+海露站	hǎi lù zhàn
+海亂鬼·雷騰	hǎi luàn guǐ léi téng
+海亂鬼·炎威	hǎi luàn guǐ yán wēi
+海倫	hǎi lún
+海螺筆記本	hǎi luó bǐ jì běn
+海螺的迴響	hǎi luó de huí xiǎng
+海洛塔帝	hǎi luò tǎ dì
+海沫村	hǎi mò cūn
+海沫與流紅的繪染	hǎi mò yǔ liú hóng de huì rǎn
+海妮耶	hǎi nī yé
+海鳥的駐足	hǎi niǎo de zhù zú
+海祇島	hǎi qí dǎo
+海染硨磲	hǎi rǎn chē qú
+海珊那	hǎi shān nà
+海上盛珠鈿	hǎi shàng shèng zhū diàn
+海上拾玉	hǎi shàng shí yù
+海薇瑪夫人	hǎi wēi mǎ fū rén
+海薇瑪樂園全景紀念圖	hǎi wēi mǎ lè yuán quán jǐng jì niàn tú
+海薇瑪映影歡樂城	hǎi wēi mǎ yìng yǐng huān lè chéng
+海屑鎮	hǎi xiè zhèn
+海崖鸚	hǎi yá yīng
+海亞姆	hǎi yà mǔ
+海彥	hǎi yàn
+海妖	hǎi yāo
+海鷹	hǎi yīng
+海淵仙草靈驗記	hǎi yuān xiān cǎo líng yàn jì
+海淵終曲	hǎi yuān zhōng qū
+海原巡迴法官	hǎi yuán xún huí fǎ guān
+駭浪派	hài làng pài
+亥珀波瑞亞	hài pò bō ruì yà
+酣樂之殿	hān lè zhī diàn
+酣悅晶石	hān yuè jīng shí
+寒鋒	hán fēng
+寒鋒鐵器	hán fēng tiě qì
+寒霜	hán shuāng
+寒天之釘	hán tiān zhī dīng
+寒鴉的系譜	hán yā de xì pǔ
+撼地者	hàn dì zhě
+漢娜洛蕾	hàn nà luò lěi
+漢佩克	hàn pèi kè
+漢斯	hàn sī
+漢斯·亞齊博爾德	hàn sī yà qí bó ěr dé
+嗥狼追獵者	háo láng zhuī liè zhě
+豪特利	háo tè lì
+豪宴熱鬥	háo yàn rè dòu
+好感度	hǎo gǎn dù
+好事多磨	hǎo shì duō mó
+好運傳遞	hǎo yùn chuán dì
+好運速轉	hǎo yùn sù zhuǎn
+好奇的帕琪	hào qí de pà qí
+合成	hé chéng
+合成臺	hé chéng tái
+合成臺疑案	hé chéng tái yí àn
+河谷的黯道	hé gǔ de àn dào
+合劑演進	hé jì yǎn jìn
+和璞鳶	hé pú yuān
+何人所珍藏之花	hé rén suǒ zhēn cáng zhī huā
+合朔之刻	hé shuò zhī kè
+河童	hé tóng
+核心輪縠	hé xīn lún hú
+和旋舞劇	hé xuán wǔ jù
+何爺	hé yé
+何以擊石	hé yǐ jī shí
+和裕茶館	hé yù chá guǎn
+赫布里穆	hè bù lǐ mù
+赫得蔚格	hè dé wèi gé
+赫恩	hè ēn
+赫爾妲	hè ěr dá
+赫爾洛克變奏曲	hè ěr luò kè biàn zòu qǔ
+赫爾曼	hè ěr màn
+鶴觀	hè guān
+鶴徑折旋之所	hè jìng zhé xuán zhī suǒ
+赫里沙夫	hè lǐ shā fū
+赫魯塔廖夫	hè lǔ tǎ liào fū
+赫曼努比斯	hè màn nǔ bǐ sī
+鶴鳴餘音	hè míng yú yīn
+赫姆斯	hè mǔ sī
+赫諾夫	hè nuò fū
+赫斯珀利德斯之館	hè sī pò lì dé sī zhī guǎn
+赫斯塔爾	hè sī tǎ ěr
+赫塔	hè tǎ
+赫烏莉亞	hè wū lì yà
+黑斑貓之章	hēi bān māo zhī zhāng
+黑蛋	hēi dàn
+黑劍	hēi jiàn
+黑晶號角	hēi jīng hào jiǎo
+黑錢領主	hēi qián lǐng zhǔ
+黑日	hēi rì
+黑蛇騎士	hēi shé qí shì
+黑蛇騎士·摧巖之鉞	hēi shé qí shì cuī yán zhī yuè
+黑蛇騎士·斬風之劍	hēi shé qí shì zhǎn fēng zhī jiàn
+黑蛇眾	hēi shé zhòng
+黑蝕	hēi shí
+黑石湮落白石下	hēi shí yān luò bái shí xià
+黑田	hēi tián
+黑銅號角	hēi tóng hào jiǎo
+黑王	hēi wáng
+黑巖長劍	hēi yán cháng jiàn
+黑巖廠	hēi yán chǎng
+黑巖刺槍	hēi yán cì qiāng
+黑巖緋玉	hēi yán fēi yù
+黑巖斬刀	hēi yán zhǎn dāo
+黑巖戰弓	hēi yán zhàn gōng
+黑巖之困	hēi yán zhī kùn
+黑曜秘典	hēi yào mì diǎn
+黑曜石奶奶	hēi yào shí nǎi nǎi
+黑纓槍	hēi yīng qiāng
+黑災	hēi zāi
+黑澤京之介	hēi zé jīng zhī jiè
+很高興見到你	hěn gāo xìng jiàn dào nǐ
+恨繁囿兮作土	hèn fán yòu xī zuò tǔ
+恆常機關陣列	héng cháng jī guān zhèn liè
+恆常機關之芯	héng cháng jī guān zhī xīn
+恆動械畫	héng dòng xiè huà
+恆動械畫·七聖之篇	héng dòng xiè huà qī shèng zhī piān
+橫山	héng shān
+恆素果	héng sù guǒ
+橫行霸者的利齒	héng xíng bà zhě de lì chǐ
+恒月	héng yuè
+恆月女神	héng yuè nǚ shén
+恆月印磐	héng yuè yìn pán
+衡準大廳	héng zhǔn dà tīng
+橫蠻勇士·衝撞手	hèng mán yǒng shì chōng zhuàng shǒu
+橫蠻勇士·摔跤客	hèng mán yǒng shì shuāi jiāo kè
+橫蠻勇士·抓撲人	hèng mán yǒng shì zhuā pū rén
+轟轟火花	hōng hōng huǒ huā
+轟隆轟隆繽紛火力	hōng lōng hōng lōng bīn fēn huǒ lì
+轟隆隆的大危機	hōng lōng lóng de dà wēi jī
+弘辯的溢神效應	hóng biàn de yì shén xiào yìng
+虹彩華章	hóng cǎi huá zhāng
+虹彩薔薇	hóng cǎi qiáng wēi
+虹彩史萊姆	hóng cǎi shǐ lái mǔ
+紅菜湯	hóng cài tāng
+宏達	hóng dá
+虹的行跡	hóng de xíng jì
+虹滴晶	hóng dī jīng
+紅冠雀	hóng guān què
+紅果果菇	hóng guǒ guǒ gū
+紅燴瘦肉	hóng huì shòu ròu
+紅蓮的真劍試合	hóng lián de zhēn jiàn shì hé
+紅蓮蛾	hóng lián é
+虹靈的淨土	hóng líng de jìng tǔ
+紅爐一點雪	hóng lú yì diǎn xuě
+虹旅藏金·朔望流輝	hóng lǚ cáng jīn shuò wàng liú huī
+紅色染料	hóng sè rǎn liào
+虹色巡迴	hóng sè xún huí
+虹蛇的雨弦	hóng shé de yǔ xián
+紅甜菜	hóng tián cài
+紅尾鼬	hóng wěi yòu
+宏一	hóng yī
+虹雨的祭祀庭	hóng yǔ de jì sì tíng
+虹月	hóng yuè
+侯章	hóu zhāng
+吼吼小狐巡天記	hǒu hǒu xiǎo hú xún tiān jì
+厚羽圍脖雉	hòu yǔ wéi bó zhì
+厚雲朵鬆餅	hòu yún duǒ sōng bǐng
+候召的廳堂	hòu zhào de tīng táng
+呼呼飛車	hū hū fēi chē
+呼呼丘	hū hū qiū
+呼嘯社	hū xiào shè
+湖光鈴蘭	hú guāng líng lán
+胡里約	hú lǐ yuē
+葫蘆	hú lú
+胡妮	hú nī
+湖畔邊的雪鵠	hú pàn biān de xuě gǔ
+湖畔的尼尼安涅	hú pàn de ní ní ān niè
+湖畔的維維安涅	hú pàn de wéi wéi ān niè
+胡塞尼	hú sāi ní
+槲梭餌	hú suō ěr
+胡桃	hú táo
+狐妖	hú yāo
+胡伊魯	hú yī lǔ
+狐齋宮	hú zhāi gōng
+湖中垂柳	hú zhōng chuí liǔ
+琥牢山	hǔ láo shān
+護法夜叉	hù fǎ yè chā
+護摩之杖	hù mó zhī zhàng
+護世森	hù shì sēn
+戶田	hù tián
+瓠真人	hù zhēn rén
+花車搖曳	huā chē yáo yè
+花初	huā chū
+花果草糖	huā guǒ cǎo táng
+花果三重奏	huā guǒ sān chóng zòu
+花海	huā hǎi
+花海甘露之光	huā hǎi gān lù zhī guāng
+花鱂	huā jiāng
+花角玉將	huā jiǎo yù jiāng
+花開之時	huā kāi zhī shí
+花靈	huā líng
+椛染之庭	huā rǎn zhī tíng
+花散裡	huā sàn lǐ
+花神	huā shén
+花神之舞	huā shén zhī wǔ
+花時來信	huā shí lái xìn
+花纓水母	huā yīng shuǐ mǔ
+花影瑤庭	huā yǐng yáo tíng
+花語	huā yǔ
+花洲有客棧	huā zhōu yǒu kè zhàn
+華池巖岫	huá chí yán xiù
+華館夢醒形骸記	huá guǎn mèng xǐng xíng hái jì
+華光林	huá guāng lín
+華麗的寶箱	huá lì de bǎo xiāng
+華清歸藏密宮	huá qīng guī cáng mì gōng
+化城郭	huà chéng guō
+畫家漂流記	huà jiā piāo liú jì
+樺木	huà mù
+樺木蒸肋排	huà mù zhēng lē pái
+話事處	huà shì chù
+畫外旅照	huà wài lǚ zhào
+畫外旅照·浮露之章	huà wài lǚ zhào fú lù zhī zhāng
+畫外旅照·青植之篇	huà wài lǚ zhào qīng zhí zhī piān
+化種匣	huà zhǒng xiá
+淮安	huái ān
+懷寶應自珍	huái bǎo yìng zì zhēn
+懷爾德	huái ěr dé
+歡呼激流	huān hū jī liú
+歡聚總在尋覓後	huān jù zǒng zài xún mì hòu
+歡騰浮島	huān téng fú dǎo
+歡騰之火	huān téng zhī huǒ
+歡興禮券	huān xīng lǐ quàn
+䴉穿之喙	huán chuān zhī huì
+還魂詩	huán hún shī
+桓摩達	huán mó dá
+桓那	huán nà
+桓那蘭那	huán nà lán nà
+桓那蘭那的夢之樹	huán nà lán nà de mèng zhī shù
+桓斯彌利底	huán sī mí lì dǐ
+䴉巷物語	huán xiàng wù yǔ
+幻光奇技實錄	huàn guāng qí jì shí lù
+幻境海螺	huàn jìng hǎi luó
+喚雷者的頭冠	huàn léi zhě de tóu guān
+幻禮·星兆	huàn lǐ xīng zhào
+幻夢之門	huàn mèng zhī mén
+幻夢之種	huàn mèng zhī zhǒng
+幻蛇之宮	huàn shé zhī gōng
+幻聲留形	huàn shēng liú xíng
+幻想虛境劇演	huàn xiǎng xū jìng jù yǎn
+幻想真境劇詩	huàn xiǎng zhēn jìng jù shī
+幻寫靈	huàn xiě líng
+幻形花鼠·水	huàn xíng huā shǔ shuǐ
+幻形豕獸·水	huàn xíng shǐ shòu shuǐ
+幻形蟹·水	huàn xíng xiè shuǐ
+幻形遊禽·水	huàn xíng yóu qín shuǐ
+幻影心流	huàn yǐng xīn liú
+幻友綺旅	huàn yǒu qǐ lǚ
+換羽時節	huàn yǔ shí jié
+幻造晶鱗石	huàn zào jīng lín shí
+幻造裂晶	huàn zào liè jīng
+幻造螢屑	huàn zào yíng xiè
+荒廢砌造塢	huāng fèi qì zào wù
+荒谷	huāng gǔ
+荒海	huāng hǎi
+荒瀧極上盛世豪鼓大祭典	huāng lóng jí shàng shèng shì háo gǔ dà jì diǎn
+荒瀧極意堂堂鬥蟲大試合	huāng lóng jí yì táng táng dòu chóng dà shì hé
+荒瀧派	huāng lóng pài
+荒瀧生命搖滾虹色大巡迴	huāng lóng shēng mìng yáo gǔn hóng sè dà xún huí
+荒瀧·盛世豪鼓	huāng lóng shèng shì háo gǔ
+荒瀧天下第一斗	huāng lóng tiān xià dì yī dòu
+荒瀧一斗	huāng lóng yī dòu
+荒石蒼漠	huāng shí cāng mò
+荒性能量塊	huāng xìng néng liàng kuài
+荒野狂狩士	huāng yě kuáng shòu shì
+荒野幽徒	huāng yě yōu tú
+荒墜的聖跡	huāng zhuì de shèng jì
+皇家軍事學院	huáng jiā jūn shì xué yuàn
+黃金劇團	huáng jīn jù tuán
+黃金流星	huáng jīn liú xīng
+黃金夢鄉	huáng jīn mèng xiāng
+黃金王獸	huáng jīn wáng shòu
+黃金屋	huáng jīn wū
+黃金蟹	huáng jīn xiè
+黃金豬犬號	huáng jīn zhū quǎn hào
+黃色染料	huáng sè rǎn liào
+黄衫	huáng shān
+黃油雞	huáng yóu jī
+黃油煎魚	huáng yóu jiān yú
+奶油松茸	huáng yóu sōng rōng
+黃油蟹蟹	huáng yóu xiè xiè
+輝電·霜夜靈嗣	huī diàn shuāng yè líng sì
+輝光稜晶	huī guāng léng jīng
+灰河	huī hé
+灰河渡手	huī hé dù shǒu
+灰河街鬥士	huī hé jiē dòu shì
+灰灰樓林木	huī huī lóu lín mù
+灰燼之心	huī jìn zhī xīn
+灰頸鸛	huī jǐng guàn
+輝木	huī mù
+輝山廳	huī shān tīng
+輝少	huī shǎo
+灰餘晶	huī yú jīng
+灰鬱香	huī yù xiāng
+輝子	huī zi
+回火	huí huǒ
+回火之路	huí huǒ zhī lù
+回聲輕敘	huí shēng qīng xù
+回聲之林夜話	huí shēng zhī lín yè huà
+回望湮滅的月光	huí wàng yān miè de yuè guāng
+迴響淵底的安魂曲	huí xiǎng yuān dǐ de ān hún qǔ
+回忆捕手留影机	huí yì bǔ shǒu liú yǐng jī
+回憶終章	huí yì zhōng zhāng
+毀滅預兆與最後的通牒	huǐ miè yù zhào yǔ zuì hòu de tōng dié
+毀損機軸	huǐ sǔn jī zhóu
+晦暗刻像	huì àn kè xiàng
+慧心	huì xīn
+繪星	huì xīng
+昏識塔	hūn shí tǎ
+魂夢殘影	hún mèng cán yǐng
+混沌迴路	hùn dùn huí lù
+混沌機關	hùn dùn jī guān
+混沌爐心	hùn dùn lú xīn
+混沌錨栓	hùn dùn máo shuān
+混沌模塊	hùn dùn mó kuài
+混沌容器	hùn dùn róng qì
+混沌樞紐	hùn dùn shū niǔ
+混沌真眼	hùn dùn zhēn yǎn
+混沌裝置	hùn dùn zhuāng zhì
+混濁稜晶	hùn zhuó léng jīng
+活動機關·艾利法斯光束	huó dòng jī guān ài lì fǎ sī guāng shù
+活動機關·軌道組合	huó dòng jī guān guǐ dào zǔ hé
+活動機關·升降柱	huó dòng jī guān shēng jiàng zhù
+活動機關·彈性閥	huó dòng jī guān tán xìng fá
+活動機關·調節閥	huó dòng jī guān tiáo jié fá
+活化的星蕈	huó huà de xīng xùn
+活化狀態	huó huà zhuàng tài
+活力喵飯	huó lì miāo fàn
+活力之家	huó lì zhī jiā
+夥伴冒險大戰記	huǒ bàn mào xiǎn dà zhàn jì
+夥伴偵察妙法	huǒ bàn zhēn chá miào fǎ
+火斧丘丘暴徒	huǒ fǔ qiū qiū bào tú
+火火肉醬面	huǒ huǒ ròu jiàng miàn
+火箭丘丘人	huǒ jiàn qiū qiū rén
+火晶蝶	huǒ jīng dié
+火力遙援突撃戰	huǒ lì yáo yuán tū jī zhàn
+火漂浮靈	huǒ piāo fú líng
+火山大王與縫影針	huǒ shān dài wáng yǔ fèng yǐng zhēn
+火深淵法師	huǒ shēn yuān fǎ shī
+火神	huǒ shén
+火神瞳共鳴石	huǒ shén tóng gòng míng shí
+火史萊姆	huǒ shǐ lái mǔ
+火鼠大將	huǒ shǔ dà jiàng
+火水	huǒ shuǐ
+火焰燉肉	huǒ yàn dùn ròu
+火一	huǒ yī
+火鸚之塔	huǒ yīng zhī tǎ
+火之尋寶羅盤	huǒ zhī xún bǎo luó pán
+火之印	huǒ zhī yìn
+火中取夢的故事	huǒ zhōng qǔ mèng de gù shì
+貨比兩價	huò bǐ liǎng jià
+霍爾莫戈羅夫	huò ěr mò gē luó fū
+霍夫曼·施密特	huò fū màn shī mì tè
+惑光的闊葉	huò guāng de kuò yè
+禍津御建鳴神命	huò jīn yù jiàn míng shén mìng
+霍肯	huò kěn
+霍普特曼	huò pǔ tè màn
+禍神之禊淚	huò shén zhī xì lèi
+惑飼灘	huò sì tān
+貨物失竊引發的騷亂	huò wù shī qiè yǐn fā de sāo luàn
+霍香	huò xiāng
+I·伊萬諾夫娜·N	i yī wàn nuò fū nà n
+基班古	jī bān gǔ
+基礎增殖生命體	jī chǔ zēng zhí shēng mìng tǐ
+雞豆花	jī dòu huā
+機符遁藏之城	jī fú dùn cáng zhī chéng
+稽古·惡王亭	jī gǔ è wáng tíng
+稽古·礪伏之巢床	jī gǔ lì fú zhī cháo chuáng
+稽古·千扉繪卷	jī gǔ qiān fēi huì juǎn
+稽古·御館繪卷	jī gǔ yù guǎn huì juǎn
+稽古·御前府邸	jī gǔ yù qián fǔ dǐ
+機關·地質勘探型	jī guān dì zhì kān tàn xíng
+機關·靈活採集型	jī guān líng huó cǎi jí xíng
+機關破謎典範	jī guān pò mí fàn shì
+機關棋譚	jī guān qí tán
+機關棋譚·靈妙之局	jī guān qí tán líng miào zhī jú
+機關棋譚·巧策之局	jī guān qí tán qiǎo cè zhī jú
+機關·區域警戒型	jī guān qū yù jǐng jiè xíng
+機關·水下勘測型	jī guān shuǐ xià kān cè xíng
+機關·水下巡遊型	jī guān shuǐ xià xún yóu xíng
+機關·算力增幅器	jī guān suàn lì zēng fú qì
+機關·偵察記錄型	jī guān zhēn chá jì lù xíng
+機關正齒輪	jī guān zhèng chǐ lún
+激化	jī huà
+激活器件	jī huó qì jiàn
+基里亞	jī lǐ yà
+激烈的開端理論	jī liè de kāi duān lǐ lùn
+激流精油	jī liú jīng yóu
+基末爾	jī mò ěr
+基莫西	jī mò xī
+機謀變策戰記	jī móu biàn cè zhàn jì
+積木衛兵	jī mù wèi bīng
+基尼奇	jī ní qí
+機樞巧物前哨戰	jī shū qiǎo wù qián shào zhàn
+機械螃蟹	jī xiè páng xiè
+基揚戈茲	jī yáng gē zī
+基耶霍	jī yé huò
+基耶塔	jī yé tǎ
+極地熊	jí dì xióng
+集電石	jí diàn shí
+急凍樹	jí dòng shù
+極惡騎	jí è qí
+吉恩布	jí ēn bù
+吉法師	jí fǎ shī
+急風狙擊	jí fēng jū jī
+吉蓋克斯	jí gài kè sī
+棘冠鱷	jí guān è
+吉光蟲	jí guāng chóng
+集光擷彩	jí guāng xié cǎi
+極寒之核	jí hán zhī hé
+吉洪	jí hóng
+吉麗安娜	jí lì ān nà
+笈名海濱	jí míng hǎi bīn
+集群意識	jí qún yì shí
+極速前進	jí sù qián jìn
+吉沃尼	jí wò ní
+極限驅策法	jí xiàn qū cè fǎ
+吉祥具書	jí xiáng jù shū
+極星輝域	jí xīng huī yù
+極星舞劇集	jí xīng wǔ jù jí
+疾迅勇士·盪風斥候	jí xùn yǒng shì dàng fēng chì hòu
+疾迅勇士·引索客	jí xùn yǒng shì yǐn suǒ kè
+疾迅勇士·重刃訊使	jí xùn yǒng shì zhòng rèn xùn shǐ
+疾葉·大靈顯化身	jí yè dà líng xiǎn huà shēn
+極夜真夢	jí yè zhēn mèng
+極致一釣	jí zhì yī diào
+戟	jǐ
+嵴鋒龍	jǐ fēng lóng
+嵴鋒龍武士·破巖銳刃	jǐ fēng lóng wǔ shì pò yán ruì rèn
+嵴鋒龍武士·碎晶打者	jǐ fēng lóng wǔ shì suì jīng dǎ zhě
+戟冠鳥	jǐ guān niǎo
+祭冰禮冠	jì bīng lǐ guān
+祭冰之人	jì bīng zhī rén
+繼電石	jì diàn shí
+紀芳	jì fāng
+祭火禮冠	jì huǒ lǐ guān
+祭火之人	jì huǒ zhī rén
+寂靜園	jì jìng yuán
+寂靜圓滿期	jì jìng yuán mǎn qī
+寂靜之塔下的風向	jì jìng zhī tǎ xià de fēng xiàng
+祭雷禮冠	jì léi lǐ guān
+祭雷之人	jì léi zhī rén
+祭禮殘章	jì lǐ cán zhāng
+祭禮大劍	jì lǐ dà jiàn
+祭禮弓	jì lǐ gōng
+祭禮劍	jì lǐ jiàn
+季諾維婭	jì nuò wéi yà
+寄騎武士	jì qí wǔ shì
+祭水之人	jì shuǐ zhī rén
+祭水之儀	jì shuǐ zhī yí
+寄想者劇場	jì xiǎng zhě jù chǎng
+紀行	jì xíng
+加奧凱	jiā ào kǎi
+加爾恰	jiā ěr qià
+加爾恰的讚歌	jiā ěr qià de zàn gē
+加爾恰的讚歌·關鍵物品	jiā ěr qià de zàn gē guān jiàn wù pǐn
+加爾恰的讚歌·適配性贈禮	jiā ěr qià de zàn gē shì pèi xìng zèng lǐ
+加爾恰的讚歌·替代物	jiā ěr qià de zàn gē tì dài wù
+加固機軸	jiā gù jī zhóu
+嘉莱娜	jiā lái nà
+加莉娜	jiā lì nà
+加廖波	jiā liào bō
+加林娜	jiā lín nà
+嘉瑪	jiā mǎ
+嘉明	jiā míng
+加普依	jiā pǔ yī
+加斯帕德	jiā sī pà dé
+迦陀迦	jiā tuó jiā
+嘉瑋	jiā wěi
+嘉烏蘭妮	jiā wū lán nī
+加希	jiā xī
+加希菈	jiā xī lā
+家鄉之味	jiā xiāng zhī wèi
+夾心土豆泥	jiā xīn tǔ dòu ní
+家主大人	jiā zhǔ dà rén
+賈爾賈	jiǎ ěr jiǎ
+甲級寶珏	jiǎ jí bǎo jué
+賈拉康	jiǎ lā kāng
+假日果釀	jià rì guǒ niàng
+堅定之巖	jiān dìng zhī yán
+堅盾重甲蟹	jiān dùn zhòng jiǎ xiè
+尖峰	jiān fēng
+堅果與螺釘	jiān guǒ yǔ luó dīng
+堅牢黃玉	jiān láo huáng yù
+堅牢黃玉斷片	jiān láo huáng yù duàn piàn
+堅牢黃玉塊	jiān láo huáng yù kuài
+堅牢黃玉碎屑	jiān láo huáng yù suì xiè
+殲滅特化型機關	jiān miè tè huà xíng jī guān
+菅名卡帕奇莉	jiān míng kǎ pà qí lì
+菅名山	jiān míng shān
+緘默之殿	jiān mò zhī diàn
+堅銅羅盤	jiān tóng luó pán
+堅巖隘谷	jiān yán ài gǔ
+間章	jiān zhāng
+檢律庭	jiǎn lǜ tíng
+減七琶音	jiǎn qī pá yīn
+剪影輯幀	jiǎn yǐng jí zhēn
+健康之家	jiàn kāng zhī jiā
+鑒秋	jiàn qiū
+箭術示範	jiàn shù shì fàn
+健忘大王歷險記	jiàn wàng dà wáng lì xiǎn jì
+鍵紋	jiàn wén
+劍魚二番隊	jiàn yú èr fān duì
+建造特化型機關	jiàn zào tè huà xíng jī guān
+鑑真人	jiàn zhēn rén
+江村一玄齋	jiāng cūn yī xuán zhāi
+江村中彌	jiāng cūn zhōng mí
+江湖百味	jiāng hú bǎi wèi
+將行之路	jiāng xíng zhī lù
+江雪	jiāng xuě
+將夜晚放還於夜晚	jiāng yè wǎn fàng huán yú yè wǎn
+降雷的凶兆	jiàng léi de xiōng zhào
+降雷之法	jiàng léi zhī fǎ
+降臨者	jiàng lín zhě
+降臨之劍	jiàng lín zhī jiàn
+降臨之翼	jiàng lín zhī yì
+降魔大聖	jiàng mó dà shèng
+將帥兜鍪	jiàng shuài dōu móu
+降諸魔山	jiàng zhū mó shān
+交友之法	jiāo yǒu zhī fǎ
+礁與浪的相逢	jiāo yǔ làng de xiāng féng
+交織之護	jiāo zhī zhī hù
+焦灼的魔女帽子	jiāo zhuó de mó nǚ mào zi
+矯論團	jiǎo lùn tuán
+狡兔之章	jiǎo tù zhī zhāng
+皎月渺渺	jiǎo yuè miǎo miǎo
+教官	jiào guān
+教官的茶杯	jiào guān de chá bēi
+教官的懷錶	jiào guān de huái biǎo
+教官的帽子	jiào guān de mào zi
+教官的胸花	jiào guān de xiōng huā
+教官的羽飾	jiào guān de yǔ shì
+教令官	jiào lìng guān
+教令院	jiào lìng yuàn
+接笏	jiē hù
+結實的骨片	jiē shí de gǔ piàn
+揭示之書	jiē shì zhī shū
+劫波蓮	jié bō lián
+婕德	jié dé
+結晶	jié jīng
+潔淨與健康	jié jìng yǔ jiàn kāng
+捷勅	jié lēi
+傑里	jié lǐ
+捷列布佐夫	jié liè bù zuǒ fū
+婕魯諾娃	jié lǔ nuò wá
+傑洛尼	jié luò ní
+節拍撞球·梅茲特利篇	jié pāi zhuàng qiú méi zī tè lì piān
+捷丘娜	jié qiū nà
+捷什菈娃	jié shén lā wá
+捷悟	jié wù
+孑遺的留跡	jié yí de liú jì
+結羽勇士·騰空士	jié yǔ yǒng shì téng kōng shì
+結羽勇士·削羽人	jié yǔ yǒng shì xuē yǔ rén
+結羽勇士·馭空客	jié yǔ yǒng shì yù kōng kè
+竭澤	jié zé
+解翠行	jiě cuì xíng
+解悶泡泡糖	jiě mèn pào pào táng
+借動式鼓風裝置	jiè dòng shì gǔ fēng zhuāng zhì
+借景之館	jiè jǐng zhī guǎn
+界限的法則	jiè xiàn de fǎ zé
+金貝樂棚	jīn bèi lè péng
+金赤假龍	jīn chì jiǎ lóng
+金翅鵬王之章	jīn chì péng wáng zhī zhāng
+金琮天行之翼	jīn cóng tiān xíng zhī yì
+金閣	jīn gé
+今谷三郎	jīn gǔ sān láng
+金井	jīn jǐng
+金蕨	jīn jué
+金狼之章	jīn láng zhī zhāng
+金流監督	jīn liú jiān dū
+金礞·霜夜靈嗣	jīn méng shuāng yè líng sì
+金目乘黃月駒	jīn mù chéng huáng yuè jū
+津年科	jīn nián kē
+金牌健康餐	jīn pái jiàn kāng cān
+金鵬	jīn péng
+金蘋果群島	jīn píng guǒ qún dǎo
+金槍魚壽司	jīn qiāng yú shòu sī
+今日收穫	jīn rì shōu huò
+金色旋律的斷章	jīn sè xuán lǜ de duàn zhāng
+金砂之旅	jīn shā zhī lǚ
+金絲蝦球	jīn sī xiā qiú
+金銅時晷	jīn tóng shí guǐ
+金屋	jīn wū
+今昔劇畫之惡尉	jīn xī jù huà zhī è wèi
+今昔劇畫之鬼人	jīn xī jù huà zhī guǐ rén
+今昔劇畫之虎齧	jīn xī jù huà zhī hǔ niè
+今昔劇畫之一角	jīn xī jù huà zhī yī jiǎo
+金焰絨翼龍暴君	jīn yàn róng yì lóng bào jūn
+金魚草	jīn yú cǎo
+堇瓜	jǐn guā
+菫䴉	jǐn huán
+緊急修理	jǐn jí xiū lǐ
+堇葵	jǐn kuí
+錦落庭	jǐn luò tíng
+堇染之國	jǐn rǎn zhī guó
+菫色之庭	jǐn sè zhī tíng
+堇庭華彩	jǐn tíng huá cǎi
+瑾武	jǐn wǔ
+錦織之章	jǐn zhī zhī zhāng
+謹遵醫囑	jǐn zūn yī zhǔ
+禁閉室	jìn bì shì
+燼城勇者繪卷	jìn chéng yǒng zhě huì juǎn
+燼火熾燃所	jìn huǒ chì rán suǒ
+燼寂海	jìn jì hǎi
+禁界擬想陣地戰	jìn jiè nǐ xiǎng zhèn dì zhàn
+覲山古道	jìn shān gǔ dào
+覲山之路	jìn shān zhī lù
+燼芯花	jìn xīn huā
+禁咒繪卷	jìn zhòu huì juǎn
+晶蝶	jīng dié
+晶蝶誘捕裝置	jīng dié yòu bǔ zhuāng zhì
+精鍛用良礦	jīng duàn yòng liáng kuàng
+精鍛用魔礦	jīng duàn yòng mó kuàng
+精鍛用雜礦	jīng duàn yòng zá kuàng
+荊夫港	jīng fū gǎng
+晶核	jīng hé
+荊和	jīng hé
+晶化骨髓	jīng huà gǔ suǐ
+荊棘與勳冠	jīng jí yǔ xūn guān
+鯨井椛	jīng jǐng huā
+鯨井小弟	jīng jǐng xiǎo dì
+晶礦蟲	jīng kuàng chóng
+驚雷精油	jīng léi jīng yóu
+精煉材料	jīng liàn cái liào
+精煉等階	jīng liàn děng jiē
+晶螺糕	jīng luó gāo
+精密型月矩力衝鴨模具	jīng mì xíng yuè jǔ lì chōng yā mú jù
+晶凝之華	jīng níng zhī huá
+精石銅城	jīng shí tóng chéng
+鯨天之章	jīng tiān zhī zhāng
+精通秘境	jīng tōng mì jìng
+精通移湧	jīng tōng yí yǒng
+精英	jīng yīng
+驚蟄	jīng zhé
+精緻的寶箱	jīng zhì de bǎo xiāng
+精緻的執憑	jīng zhì de zhí píng
+精製機軸	jīng zhì jī zhóu
+警備隊	jǐng bèi duì
+井上	jǐng shàng
+警衛機關	jǐng wèi jī guān
+淨光翎	jìng guāng líng
+鏡花聽世	jìng huā tīng shì
+鏡花之琴	jìng huā zhī qín
+淨化之炎	jìng huà zhī yán
+淨覺湖	jìng jué hú
+淨覺花	jìng jué huā
+淨煉火之章	jìng liàn huǒ zhī zhāng
+淨琉璃工坊	jìng liú lí gōng fāng
+靜謐之曲	jìng mì zhī qū
+淨善宮	jìng shàn gōng
+靖世九柱	jìng shì jiǔ zhù
+靜水流湧之輝	jìng shuǐ liú yǒng zhī huī
+淨水之心	jìng shuǐ zhī xīn
+靜態風景	jìng tài fēng jǐng
+靜暇雅宴	jìng xiá yǎ yàn
+靖妖儺舞	jìng yāo nuó wǔ
+鏡與謎煙的彼方	jìng yǔ mí yān de bǐ fāng
+淨罪之井	jìng zuì zhī jǐng
+糾纏之緣	jiū chán zhī yuán
+究古考察	jiū gǔ kǎo chá
+究極霸王超級魔劍	jiū jí bà wáng chāo jí mó jiàn
+九果甘露飲	jiǔ guǒ gān lù yǐn
+九老師	jiǔ lǎo shī
+久利須	jiǔ lì xū
+久利由賣	jiǔ lì yóu mài
+久呂由命	jiǔ lǚ yóu mìng
+久岐忍	jiǔ qí rěn
+九十九物	jiǔ shí jiǔ wù
+九條鐮治	jiǔ tiáo lián zhì
+九條裟羅	jiǔ tiáo shā luó
+九條陣屋	jiǔ tiáo zhèn wū
+久雨蓮	jiǔ yǔ lián
+酒莊大掃除	jiǔ zhuāng dà sǎo chú
+酒漬船帽	jiǔ zì chuán mào
+舊都夢夜奇譚	jiù dū mèng yè qí tán
+舊貴族	jiù guì zú
+救苦渡厄真君	jiù kǔ dù è zhēn jūn
+舊日的統律之心	jiù rì de tǒng lǜ zhī xīn
+舊日之海	jiù rì zhī hǎi
+舊識與新知	jiù shí yǔ xīn zhī
+舊世遺音	jiù shì yí yīn
+救世者的守靈	jiù shì zhě de shǒu líng
+救贖之斬	jiù shú zhī zhǎn
+舊味難尋	jiù wèi nán xún
+舊語新知	jiù yǔ xīn zhī
+居爾城	jū ěr chéng
+居爾城墟·赤王神殿	jū ěr chéng xū chì wáng shén diàn
+居簡	jū jiǎn
+居勒什	jū lēi shén
+居民請求	jū mín qǐng qiú
+居於門戸之石	jū yú mén hù zhī shí
+桔桔薄餅	jú jú báo bǐng
+橘貓子姐	jú māo zi jiě
+桔香鴨胸肉	jú xiāng yā xiōng ròu
+巨大的貝殼	jù dà de bèi ké
+據點防衛總動員	jù diǎn fáng wèi zǒng dòng yuán
+颶風之種	jù fēng zhī zhǒng
+聚火祭驗所	jù huǒ jì yàn suǒ
+聚聚鼓	jù jù gǔ
+俱利般地	jù lì bān dì
+俱利鼓	jù lì gǔ
+聚流映燈	jù liú yìng dēng
+巨龍與自由之歌	jù lóng yǔ zì yóu zhī gē
+炬木	jù mù
+聚燃的命種	jù rán de mìng zhǒng
+聚燃的石塊	jù rán de shí kuài
+聚燃的遊像眼	jù rán de yóu xiàng yǎn
+巨人峽谷	jù rén xiá gǔ
+聚砂廳	jù shā tīng
+巨蛇巖洞	jù shé yán dòng
+踞石山	jù shí shān
+聚所·魔女的花園	jù suǒ mó nǚ de huā yuán
+具現機關	jù xiàn jī guān
+聚香海岸	jù xiāng hǎi àn
+巨型帽子水母	jù xíng mào zi shuǐ mǔ
+巨淵的饋贈	jù yuān de kuì zèng
+巨淵之口	jù yuān zhī kǒu
+巨淵主礦區	jù yuān zhǔ kuàng qū
+鐫識者的鴉翎	juān shí zhě de yā líng
+倦意之屋	juàn yì zhī wū
+決鬥代理人	jué dòu dài lǐ rén
+角鬥士的歸宿	jué dòu shì de guī sù
+角鬥士的酣醉	jué dòu shì de hān zuì
+角鬥士的凱旋	jué dòu shì de kǎi xuán
+角鬥士的留戀	jué dòu shì de liú liàn
+角鬥士的希冀	jué dòu shì de xī jì
+角鬥士的終幕禮	jué dòu shì de zhōng mù lǐ
+決鬥之魂	jué dòu zhī hún
+決鬥之槍	jué dòu zhī qiāng
+絕對不是下酒菜	jué duì bú shì xià jiǔ cài
+掘金之鍬	jué jīn zhī qiāo
+絕境求生烤魚	jué jìng qiú shēng kǎo yú
+訣籙陰陽寮	jué lù yīn yáng liáo
+角色牌	jué sè pái
+覺樹之堂	jué shù zhī táng
+覺王之殿	jué wáng zhī diàn
+覺王之樹	jué wáng zhī shù
+絕弦	jué xián
+絕緣藥劑	jué yuán yào jì
+絕緣之旗印	jué yuán zhī qí yìn
+絕雲鍋巴	jué yún guō bā
+絕雲間	jué yún jiān
+絕雲椒椒	jué yún jiāo jiāo
+均衡態	jūn héng tài
+君特	jūn tè
+君王之殿	jūn wáng zhī diàn
+君子白日闖	jūn zǐ bái rì chuǎng
+咖啡豆	kā fēi dòu
+咔庫庫	kā kù kù
+喀萬驛	kā wàn yì
+卡布狄斯堡遺蹟	kǎ bù dí sī bǎo yí jì
+卡布裡埃商會	kǎ bù lǐ āi shāng huì
+卡布林	kǎ bù lín
+卡爾波夫	kǎ ěr bō fū
+卡爾·英戈德	kǎ ěr yīng gē dé
+卡胡魯	kǎ hú lǔ
+卡胡那	kǎ hú nà
+卡嘉	kǎ jiā
+卡卡媽媽	kǎ kǎ mā mā
+卡卡塔	kǎ kǎ tǎ
+卡拉穆魯	kǎ lā mù lǔ
+卡雷斯	kǎ léi sī
+卡雷斯線	kǎ léi sī xiàn
+卡利貝爾	kǎ lì bèi ěr
+卡利貝爾·亞爾伯裡奇	kǎ lì bèi ěr yà ěr bó lǐ qí
+卡莉露	kǎ lì lù
+卡莉珀絲	kǎ lì pò sī
+卡列林	kǎ liè lín
+卡列瓦	kǎ liè wǎ
+卡隆	kǎ lóng
+卡蘿蕾	kǎ luó lěi
+卡梅諾夫	kǎ méi nuò fū
+卡納卡	kǎ nà kǎ
+卡內	kǎ nèi
+卡儂	kǎ nóng
+卡帕奇莉	kǎ pà qí lì
+卡佩	kǎ pèi
+卡琵莉亞	kǎ pí lì yà
+卡皮塔諾	kǎ pí tǎ nuò
+卡皮託林山	kǎ pí tuō lín shān
+卡齊娜	kǎ qí nà
+卡薩扎萊宮	kǎ sà zhā lái gōng
+卡塞留斯	kǎ sāi liú sī
+卡斯蒂廖內	kǎ sī dì liào nèi
+卡塔琳娜	kǎ tǎ lín nà
+卡塔揚	kǎ tǎ yáng
+卡特皮拉	kǎ tè pí lā
+卡特·謝爾比烏斯	kǎ tè xiè ěr bǐ wū sī
+卡緹婭	kǎ tí yà
+卡瓦賈	kǎ wǎ jiǎ
+卡維	kǎ wéi
+卡烏胡	kǎ wū hú
+卡烏魯	kǎ wū lǔ
+卡烏洛	kǎ wū luò
+卡西奧多	kǎ xī ào duō
+卡西夫	kǎ xī fū
+卡夏	kǎ xià
+卡謝伊	kǎ xiè yī
+卡欣妲	kǎ xīn dá
+卡茲加	kǎ zī jiā
+凱雷絲之翼	kǎi léi sī zhī yì
+凱撒	kǎi sā
+凱瑟琳	kǎi sè lín
+凱塔	kǎi tǎ
+凱亞·亞爾伯裡奇	kǎi yà yà ěr bó lǐ qí
+勘定奉行	kān dìng fèng xíng
+勘探鑽機	kān tàn zuàn jī
+坎蒂絲	kǎn dì sī
+坎瑞亞	kǎn ruì yà
+坎塔魯	kǎn tǎ lǔ
+坎托爾	kǎn tuō ěr
+康加瑪託	kāng jiā mǎ tuō
+康納	kāng nà
+烤吃虎魚	kǎo chī hǔ yú
+烤蘑菇披薩	kǎo mó gū pī sà
+烤肉卷	kǎo ròu juǎn
+烤肉排	kǎo ròu pái
+烤肉香香香卷	kǎo ròu xiāng xiāng xiāng juǎn
+考斯奇	kǎo sī qí
+考特里亞	kǎo tè lǐ yà
+考威爾	kǎo wēi ěr
+科奧勞	kē ào láo
+科德	kē dé
+科爾霍寧	kē ěr huò níng
+柯爾薩科夫	kē ěr sà kē fū
+科菲策	kē fēi cè
+科赫	kē hè
+科科龐	kē kē páng
+柯萊	kē lái
+柯里安巴	kē lǐ ān bā
+顆粒果	kē lì guǒ
+科羅德	kē luó dé
+科洛德納婭	kē luò dé nà yà
+科洛列夫茨基劇院	kē luò liè fū cí jī jù yuàn
+科米娜	kē mǐ nà
+科莫奎	kē mò kuí
+科潘	kē pān
+科培琉司	kē péi liú sī
+科培琉司的劫罰	kē péi liú sī de jié fá
+柯奇妲	kē qí dá
+柯莎	kē shā
+柯莎瑪	kē shā mǎ
+科斯特利茨基	kē sī tè lì cí jī
+柯婭	kē yà
+研究的動力	kē yán de dòng lì
+科優爾	kē yōu ěr
+科約帕	kē yuē pà
+科扎特利	kē zhā tè lì
+殼之寶石	ké zhī bǎo shí
+可莉	kě lì
+渴水的廢都	kě shuǐ de fèi dōu
+客從遠方來	kè cóng yuǎn fāng lái
+刻拉蒂之眼	kè lā dì zhī yǎn
+克萊門特	kè lái mén tè
+克萊門汀線	kè lái mén tīng xiàn
+刻萊諾	kè lái nuò
+克雷廖夫	kè léi liào fū
+克雷薇	kè léi wēi
+克里洛·楚德米洛維奇·菲林斯	kè lǐ luò chǔ dé mǐ luò wéi qí fēi lín sī
+克里托夫	kè lǐ tuō fū
+克利姆	kè lì mǔ
+克林索爾	kè lín suǒ ěr
+克魯切	kè lǔ qiè
+克羅麗絲	kè luó lì sī
+克洛達爾·亞爾伯裡奇	kè luò dá ěr yà ěr bó lǐ qí
+克洛琳德	kè luò lín dé
+克尼亞澤夫	kè ní yà zé fū
+客卿	kè qīng
+刻晴	kè qíng
+克什尼克的爐心	kè shén ní kè de lú xīn
+克什尼克晶礦	kè shén ní kè jīng kuàng
+克什尼克之炬	kè shén ní kè zhī jù
+克維庫	kè wéi kù
+克謝尼婭	kè xiè ní yà
+空	kōng
+空杯與空白都要用故事來填滿	kōng bēi yǔ kòng bái dōu yào yòng gù shì lái tián mǎn
+空寂走廊	kōng jì zǒu láng
+空竭的月鐵	kōng jié de yuè tiě
+空夢的起始	kōng mèng de qǐ shǐ
+空想俱樂部	kōng xiǎng jù lè bù
+空想俱樂部·熱能催眠	kōng xiǎng jù lè bù rè néng cuī mián
+空行的虛鈴	kōng xíng de xū líng
+空羽蛾	kōng yǔ é
+空月祝福	kōng yuè zhù fú
+空之杯	kōng zhī bēi
+空之神殿	kōng zhī shén diàn
+空之執政	kōng zhī zhí zhèng
+孔雀木	kǒng què mù
+孔雀羽之章	kǒng què yǔ zhī zhāng
+口袋餅	kǒu dài bǐng
+口袋錨點	kǒu dài máo diǎn
+口袋魔導書	kǒu dài mó dǎo shū
+扣三絲	kòu sān sī
+枯焦的星蕈	kū jiāo de xīng xùn
+枯焦狀態	kū jiāo zhuàng tài
+枯井無法映星月	kū jǐng wú fǎ yìng xīng yuè
+窟巖·大靈顯化身	kū yán dà líng xiǎn huà shēn
+枯葉紫英	kū yè zǐ yīng
+苦壑崖	kǔ hè yá
+苦苦羊	kǔ kǔ yáng
+苦離果	kǔ lí guǒ
+苦惱的莉安	kǔ nǎo de lì ān
+苦炮魨	kǔ pào tún
+苦舍桓	kǔ shě huán
+苦水	kǔ shuǐ
+苦種	kǔ zhǒng
+庫阿勒	kù ā lēi
+庫胡勒阿喬	kù hú lēi ā qiáo
+庫濟米奇	kù jì mǐ qí
+庫嘉維娜	kù jiā wéi nà
+庫庫爾坎	kù kù ěr kǎn
+庫萊金娜	kù lái jīn nà
+庫蕾瑪娜	kù lěi mǎ nà
+庫里什	kù lǐ shén
+庫莉艾卡	kù lì ài kǎ
+庫納克	kù nà kè
+庫珀·努伊	kù pò nǔ yī
+庫齊婭	kù qí yà
+庫塞拉	kù sāi lā
+庫斯可	kù sī kě
+庫塔爾	kù tǎ ěr
+庫伊米	kù yī mǐ
+庫約尼	kù yuē ní
+庫茲米奇	kù zī mǐ qí
+庫茲米切夫	kù zī mǐ qiè fū
+誇恩因	kuā ēn yīn
+跨野尋蹤	kuà yě xún zōng
+快刀陳	kuài dāo chén
+快腿羅斯	kuài tuǐ luó sī
+哐哐噹噹雀雀球	kuāng kuāng dāng dāng què què qiú
+狂風精油	kuáng fēng jīng yóu
+狂風之核	kuáng fēng zhī hé
+狂獵	kuáng liè
+狂蔓隙境原體	kuáng màn xì jìng yuán tǐ
+狂人的約束	kuáng rén de yuē shù
+葵	kuí
+葵可	kuí kě
+葵婭烏赫奎扎爾	kuí yà wū hè kuí zhā ěr
+奎伊露和烏庫庫的故事	kuí yī lù hé wū kù kù de gù shì
+傀儡的懸絲	kuǐ lěi de xuán sī
+昆恩	kūn ēn
+昆鈞	kūn jūn
+昆納鳥	kūn nà niǎo
+昆圖爾的故事	kūn tú ěr de gù shì
+擴散	kuò sàn
+拉達	lā dá
+拉蒂米爾	lā dì mǐ ěr
+拉杜什勞	lā dù shén láo
+拉多米爾	lā duō mǐ ěr
+拉赫曼	lā hè màn
+拉季米爾	lā jì mǐ ěr
+拉金	lā jīn
+拉克季奧諾夫	lā kè jì ào nuò fū
+拉馬奈	lā mǎ nài
+拉曼	lā màn
+拉密薩納	lā mì sà nà
+拉姆齊	lā mǔ qí
+拉娜	lā nà
+拉撒抹培	lā sā mǒ péi
+拉瑟蘭	lā sè lán
+拉沙魯	lā shā lǔ
+拉斯科爾尼科夫	lā sī kē ěr ní kē fū
+拉特金	lā tè jīn
+拉瓦特	lā wǎ tè
+拉威亞	lā wēi yà
+拉沃夏	lā wò xià
+菈烏瑪	lā wū mǎ
+拉祖莫夫斯基	lā zǔ mò fū sī jī
+辣肉窩窩頭	là ròu wō wō tóu
+辣味時蔬燴肉	là wèi shí shū huì ròu
+萊奧妮	lái ào nī
+萊夫赫姆	lái fū hè mǔ
+萊艮芬德家族	lái gěn fēn dé jiā zú
+萊赫妲爾	lái hè dá ěr
+來來菜	lái lái cài
+萊萊可	lái lái kě
+萊里	lái lǐ
+萊納斯	lái nà sī
+萊歐斯利	lái ōu sī lì
+萊帕娜	lái pà nà
+萊茜汀娜	lái qiàn tīng nà
+萊舒的發條工坊	lái shū de fā tiáo gōng fāng
+萊斯格·勞倫斯	lái sī gé láo lún sī
+萊斯科·德斯特雷	lái sī kē dé sī tè léi
+萊斯托克	lái sī tuō kè
+萊提西婭	lái tí xī yà
+萊維	lái wéi
+莱沃蒂	lái wò dì
+來歆餘響	lái xīn yú xiǎng
+萊依拉	lái yī lā
+萊茵多特	lái yīn duō tè
+來自八重堂的禮物	lái zì bā chóng táng de lǐ wù
+來自何處的待放之花	lái zì hé chù de dài fàng zhī huā
+來自火花騎士的邀請	lái zì huǒ huā qí shì de yāo qǐng
+來自漫畫同好的驚喜	lái zì màn huà tóng hào de jīng xǐ
+來自秘聞館的委託	lái zì mì wén guǎn de wěi tuō
+來自騎士團的慰問	lái zì qí shì tuán de wèi wèn
+蘭阿帕斯	lán ā pà sī
+蘭巴德酒館	lán bā dé jiǔ guǎn
+蘭百梨迦	lán bǎi lí jiā
+蘭般度	lán bān dù
+蘭闡荼	lán chǎn tú
+藍川丞	lán chuān chéng
+蘭帝裟	lán dì shā
+蘭非拉	lán fēi lā
+蘭伽盧	lán gā lú
+蘭貢迪	lán gòng dí
+蘭赫瑪	lán hè mǎ
+蘭迦拉梨	lán jiā lā lí
+蘭迦魯	lán jiā lǔ
+嵐姐	lán jiě
+藍君明	lán jūn míng
+蘭拉迦	lán lā jiā
+蘭拉娜	lán lā nà
+蘭利遮	lán lì zhē
+蘭羅摩	lán luó mó
+蘭羅希陀	lán luó xī tuó
+蘭彌那離	lán mí nà lí
+蘭穆護昆達	lán mù hù kūn dá
+蘭納迦	lán nà jiā
+蘭納迦的回憶	lán nà jiā de huí yì
+蘭那庫拉	lán nà kù lā
+蘭那羅	lán nà luó
+蘭納真	lán nà zhēn
+蘭帕卡提	lán pà kǎ tí
+藍珀湖	lán pò hú
+蘭耆都	lán qí dōu
+藍染花鱂	lán rǎn huā jiāng
+蘭薩卡	lán sà kǎ
+藍色染料	lán sè rǎn liào
+蘭沙恭	lán shā gōng
+蘭塔寧	lán tǎ níng
+蘭陀娑	lán tuó suō
+藍硯	lán yàn
+藍穎	lán yǐng
+藍輿	lán yú
+狼的末路	láng de mò lù
+狼的武功歌	láng de wǔ gōng gē
+琅玕	láng gān
+狼牙	láng yá
+浪船	làng chuán
+浪船錨點	làng chuán máo diǎn
+浪船修理箱	làng chuán xiū lǐ xiāng
+浪底的低語	làng dǐ de dī yǔ
+浪花騎士	làng huā qí shì
+浪浪灣	làng làng wān
+浪沫羽鰓	làng mò yǔ sāi
+浪沫之章	làng mò zhī zhāng
+浪影闊劍	làng yǐng kuò jiàn
+牢固的箭簇	láo gù de jiàn cù
+勞倫斯	láo lún sī
+勞倫斯家族	láo lún sī jiā zú
+勞姆希爾妲	láo mǔ xī ěr dá
+勞維克	láo wéi kè
+劳乌里	láo wū lǐ
+老芬奇	lǎo fēn qí
+老舊的詩琴	lǎo jiù de shī qín
+老練的堅齒	lǎo liàn de jiān chǐ
+老劉伯	lǎo liú bó
+老石	lǎo shí
+老實一點菇	lǎo shí yì diǎn gū
+老太婆	lǎo tài pó
+老庭院餐廳	lǎo tíng yuàn cān tīng
+老庭院燻腸	lǎo tíng yuàn xūn cháng
+老章	lǎo zhāng
+老周叔	lǎo zhōu shū
+酪烤菇菇串	lào kǎo gū gū chuàn
+酪香蟹蟹鍋	lào xiāng xiè xiè guō
+樂平波琳	lè píng bō lín
+樂斯	lè sī
+樂園遺落之花	lè yuán yí luò zhī huā
+勒庇依嬸嬸	lēi bì yī shěn shěn
+勒波特鐘錶店	lēi bō tè zhōng biǎo diàn
+勒拉	lēi lā
+勒莫迪埃	lēi mò dí āi
+勒塞克	lēi sāi kè
+雷承之鑑	léi chéng zhī jiàn
+雷彈丘丘人	léi dàn qiū qiū rén
+雷德·米勒	léi dé mǐ lēi
+雷德·米勒十三世	léi dé mǐ lēi shí sān shì
+雷電將軍	léi diàn jiāng jūn
+雷電五傳	léi diàn wǔ chuán
+雷斧丘丘暴徒	léi fǔ qiū qiū bào tú
+雷格巴	léi gé bā
+雷光稜鏡	léi guāng léng jìng
+雷禍	léi huò
+雷極	léi jí
+雷箭丘丘人	léi jiàn qiū qiū rén
+雷晶蝶	léi jīng dié
+雷科	léi kē
+雷利爾	léi lì ěr
+雷靈	léi líng
+雷蒙德	léi méng dé
+雷鳴仙	léi míng xiān
+雷穆利亞	léi mù lì yà
+雷穆利亞衰亡史	léi mù lì yà shuāi wáng shǐ
+雷內·德·佩特莉可	léi nèi dé pèi tè lì kě
+雷鳥	léi niǎo
+雷鳥的憐憫	léi niǎo de lián mǐn
+雷諾德	léi nuò dé
+雷漂浮靈	léi piāo fú líng
+雷丘丘薩滿	léi qiū qiū sà mǎn
+雷深淵法師	léi shēn yuān fǎ shī
+雷神	léi shén
+雷神瞳共鳴石	léi shén tóng gòng míng shí
+雷石	léi shí
+雷史萊姆	léi shǐ lái mǔ
+雷騰雲奔之翼	léi téng yún bēn zhī yì
+雷霆的時計	léi tíng de shí jì
+雷霆數珠	léi tíng shù zhū
+雷霆探針	léi tíng tàn zhēn
+雷霆引爆計劃	léi tíng yǐn bào jì huà
+雷图礁	léi tú jiāo
+雷野險蹤	léi yě xiǎn zōng
+雷音權現	léi yīn quán xiàn
+雷櫻之枝	léi yīng zhī zhī
+雷螢	léi yíng
+雷螢術士	léi yíng shù shì
+雷雲之籠	léi yún zhī lóng
+雷災的孑遺	léi zāi de jié yí
+雷澤	léi zé
+雷之三重巴	léi zhī sān chóng bā
+雷之尋寶羅盤	léi zhī xún bǎo luó pán
+雷之印	léi zhī yìn
+雷種子	léi zhǒng zi
+蕾歐妮	lěi ōu nī
+蕾莎	lěi shā
+蕾托娃	lěi tuō wá
+蕾瓦妮	lěi wǎ nī
+稜光的斷尾	léng guāng de duàn wěi
+冷冰冰的大麻煩	lěng bīng bīng de dà má fán
+冷花幽露	lěng huā yōu lù
+冷寂迸音	lěng jì bèng yīn
+冷冽巨斧魚	lěng liè jù fǔ yú
+冷裂殼塊	lěng liè ké kuài
+冷卻時間	lěng què shí jiān
+冷刃	lěng rèn
+冷肉拼盤	lěng ròu pīn pán
+冷鮮肉	lěng xiān ròu
+冷薪與重燃之地	lěng xīn yǔ zhòng rán zhī dì
+璃彩	lí cǎi
+璃菜	lí cài
+離島	lí dǎo
+離島之路	lí dǎo zhī lù
+離渡谷	lí dù gǔ
+離渡之儀	lí dù zhī yí
+黎翡區	lí fěi qū
+離垢者肅心旅宴	lí gòu zhě sù xīn lǚ yàn
+梨繪	lí huì
+黎明破曉之史	lí míng pò xiǎo zhī shǐ
+黎明神劍	lí míng shén jiàn
+璃沙郊	lí shā jiāo
+梨香	lí xiāng
+璃月	lí yuè
+璃月地靈龕之鑰	lí yuè dì líng kān zhī yào
+璃月港	lí yuè gǎng
+璃月港平靜的一天	lí yuè gǎng píng jìng de yī tiān
+璃月七星	lí yuè qī xīng
+裡法特	lǐ fǎ tè
+禮貉出逃記	lǐ háo chū táo jì
+理水疊山真君	lǐ shuǐ dié shān zhēn jūn
+理水叔叔	lǐ shuǐ shū shū
+理之冠	lǐ zhī guān
+莉安的苦惱	lì ān de kǔ nǎo
+莉安歌	lì ān gē
+莉奧波汀	lì ào bō tīng
+利奧奈區	lì ào nài qū
+立本	lì běn
+利別科	lì bié kē
+利弗	lì fú
+粒果杯	lì guǒ bēi
+粒果裹裹	lì guǒ guǒ guǒ
+粒果膨膨棒	lì guǒ péng péng bàng
+粒果肉湯	lì guǒ ròu tāng
+莉潔卡	lì jié kǎ
+歷經風雪的思念	lì jīng fēng xuě de sī niàn
+莉萊	lì lái
+莉莉安	lì lì ān
+莉利絲	lì lì sī
+莉莉烏	lì lì wū
+莉莉希	lì lì xī
+慄慄羊	lì lì yáng
+慄慄羊·冰冰薄荷	lì lì yáng bīng bīng bò hé
+慄慄羊·莓莓果醬	lì lì yáng méi méi guǒ jiàng
+莉蓮	lì lián
+歷練的獵弓	lì liàn de liè gōng
+莉琉	lì liú
+利露帕爾	lì lù pà ěr
+靂木	lì mù
+莉娜夏	lì nà xià
+莉奈婭	lì nài yà
+利鳥芭	lì niǎo bā
+莉諾爾	lì nuò ěr
+莉諾蕾婭	lì nuò lěi yà
+莉普哈特	lì pǔ hā tè
+麗切婭	lì qiè yà
+麗莎·敏茲	lì shā mǐn zī
+莉瓦	lì wǎ
+利文斯通博士	lì wén sī tōng bó shì
+利文斯通博士的貨運請求	lì wén sī tōng bó shì de huò yùn qǐng qiú
+莉伊妲	lì yī dá
+歷戰的箭簇	lì zhàn de jiàn cù
+力爭上游	lì zhēng shàng yóu
+蓮花酥	lián huā sū
+連心面	lián xīn miàn
+蓮子禽蛋羹	lián zi qín dàn gēng
+煉武秘境	liàn wǔ mì jìng
+涼拌薄荷	liáng bàn bò hé
+良藥難求	liáng yào nán qiú
+涼子	liáng zi
+兩個銃槍手	liǎng gè chòng qiāng shǒu
+聊聊棒	liáo liáo bàng
+療養院舊址	liáo yǎng yuàn jiù zhǐ
+列昂尼德	liè áng ní dé
+獵兵祭刀	liè bīng jì dāo
+列車總站	liè chē zǒng zhàn
+獵刀鰩	liè dāo yáo
+裂斷的劍柄	liè duàn de jiàn bǐng
+列夫	liè fū
+獵弓	liè gōng
+烈火精油	liè huǒ jīng yóu
+烈火騰燎之翼	liè huǒ téng liáo zhī yì
+獵獲	liè huò
+列科塔諾夫	liè kē tǎ nuò fū
+獵龍者的犒賞	liè lóng zhě de kào shǎng
+獵鹿人	liè lù rén
+獵魔演練	liè mó yǎn liàn
+獵人青翠的箭羽	liè rén qīng cuì de jiàn yǔ
+獵人之徑	liè rén zhī jìng
+烈日威權的殘響	liè rì wēi quán de cán xiǎng
+烈日威權的舊日	liè rì wēi quán de jiù rì
+烈日威權的夢想	liè rì wēi quán de mèng xiǎng
+烈日威權的餘光	liè rì wēi quán de yú guāng
+獵手	liè shǒu
+列斯諾娃	liè sī nuò wá
+烈焰花	liè yàn huā
+烈焰花花蕊	liè yàn huā huā ruǐ
+烈陽之嗣	liè yáng zhī sì
+獵月人	liè yuè rén
+烈綻放	liè zhàn fàng
+列柱沙原	liè zhù shā yuán
+列茲伯格	liè zī bó gé
+琳	lín
+林布	lín bù
+林場雪原	lín chǎng xuě yuán
+林德曼	lín dé màn
+琳的苦惱	lín de kǔ nǎo
+林間低語	lín jiān dī yǔ
+林居狂語期	lín jū kuáng yǔ qī
+琳琅	lín láng
+霖鈴	lín líng
+琳妮特	lín nī tè
+林尼	lín ní
+臨瀑之城	lín pù zhī chéng
+臨時主礦道	lín shí zhǔ kuàng dào
+臨危受命	lín wēi shòu mìng
+磷星之章	lín xīng zhī zhāng
+林之夢	lín zhī mèng
+林中小書	lín zhōng xiǎo shū
+凜冬冰釀	lǐn dōng bīng niàng
+凜風奔狼的斷牙	lǐn fēng bēn láng de duàn yá
+凜風奔狼的懷鄉	lǐn fēng bēn láng de huái xiāng
+凜風奔狼的裂齒	lǐn fēng bēn láng de liè chǐ
+凜風奔狼的始齔	lǐn fēng bēn láng de shǐ hé
+凜角鹿	lǐn jiǎo lù
+凜冽·大靈顯化身	lǐn liè dà líng xiǎn huà shēn
+凜雪帝皇的悲恤	lǐn xuě dì huáng de bēi xù
+凜雪帝皇的辭決	lǐn xuě dì huáng de cí jué
+凜雪帝皇的復生	lǐn xuě dì huáng de fù shēng
+凜雪帝皇的慶儀	lǐn xuě dì huáng de qìng yí
+靈寶鐸	líng bǎo duó
+靈酚香	líng fēn xiāng
+鈴風王國	líng fēng wáng guó
+靈感噴激	líng gǎn pēn jī
+靈谷木	líng gǔ mù
+靈光	líng guāng
+靈光百種	líng guāng bǎi zhǒng
+靈光碑	líng guāng bēi
+靈光壁障	líng guāng bì zhàng
+靈光絕唱	líng guāng jué chàng
+靈光遊蜉	líng guāng yóu fú
+凌晶·霜夜靈嗣	líng jīng shuāng yè líng sì
+靈矩關	líng jǔ guān
+靈矩有寶予何人	líng jǔ yǒu bǎo yǔ hé rén
+靈覺髄石	líng jué suǐ shí
+靈覺隱修的迷者	líng jué yǐn xiū de mí zhě
+靈覺勇士·控念師	líng jué yǒng shì kòng niàn shī
+靈覺勇士·冥思者	líng jué yǒng shì míng sī zhě
+靈覺勇士·執意師	líng jué yǒng shì zhí yì shī
+玲瓏油豆腐	líng lóng yóu dòu fǔ
+零落丘墟	líng luò qiū xū
+靈濛山	líng méng shān
+靈濛山夜話	líng méng shān yè huà
+靈生空根	líng shēng kōng gēn
+零時召喚	líng shí zhào huàn
+靈樞庭	líng shū tíng
+靈芯	líng xīn
+靈蕈旅記	líng xùn lǚ jì
+靈蕈棋陣	líng xùn qí zhèn
+聆雨聽竹	líng yǔ tīng zhú
+靈淵	líng yuān
+領域守護者	lǐng yù shǒu hù zhě
+另有他職	lìng yǒu tā zhí
+琉背古彩龜	liú bèi gǔ cǎi guī
+流彩的蹤跡	liú cǎi de zōng jì
+流放者	liú fàng zhě
+流放者懷錶	liú fàng zhě huái biǎo
+流放者頭冠	liú fàng zhě tóu guān
+流放者之杯	liú fàng zhě zhī bēi
+流放者之花	liú fàng zhě zhī huā
+流放者之羽	liú fàng zhě zhī yǔ
+流灰之國的迷旅人	liú huī zhī guó de mí lǚ rén
+流灰之街	liú huī zhī jiē
+鎏金殿堂	liú jīn diàn táng
+鎏金之鱗	liú jīn zhī lín
+琉金之章	liú jīn zhī zhāng
+硫晶支脈	liú jīng zhī mài
+流浪大地的樂團	liú làng dà dì de yuè tuán
+流浪的晚星	liú làng de wǎn xīng
+流浪樂章	liú làng yuè zhāng
+流浪者	liú làng zhě
+流浪者的經驗	liú làng zhě de jīng yàn
+琉璃百合	liú lí bǎi hé
+琉璃袋	liú lí dài
+琉璃峰	liú lí fēng
+琉璃花鱂	liú lí huā jiāng
+琉璃晶砂	liú lí jīng shā
+琉璃亭	liú lí tíng
+琉鱗石	liú lín shí
+流明晶石	liú míng jīng shí
+流明石觸媒	liú míng shí chù méi
+流明石原礦	liú míng shí yuán kuàng
+流泉所歸之處	liú quán suǒ guī zhī chù
+流刃勇士·鋸脂者	liú rèn yǒng shì jù zhī zhě
+流刃勇士·遊擊人	liú rèn yǒng shì yóu jī rén
+流刃勇士·擲叉獵手	liú rèn yǒng shì zhì chā liè shǒu
+流沙鰻鰻	liú shā mán mán
+流沙之葬	liú shā zhī zàng
+流淌著色彩的回憶	liú tǎng zhuó sè cǎi de huí yì
+流紋茶蝶魚	liú wén chá dié yú
+流紋褐蝶魚	liú wén hè dié yú
+流紋京紫蝶魚	liú wén jīng zǐ dié yú
+琉形蜃境	liú xíng shèn jìng
+留影機	liú yǐng jī
+流悅晶石	liú yuè jīng shí
+流月針	liú yuè zhēn
+留雲阿姨	liú yún ā yí
+留雲借風真君	liú yún jiè fēng zhēn jūn
+柳芭娃	liǔ bā wá
+柳比莫娃	liǔ bǐ mò wá
+柳別爾齊	liǔ bié ěr qí
+柳博芙	liǔ bó fú
+柳達希卡·雪奈茨芙娜	liǔ dá xī kǎ xuě nài cí fú nà
+柳德米拉	liǔ dé mǐ lā
+柳佳	liǔ jiā
+柳廖娜	liǔ liào nà
+六大賢者	liù dà xián zhě
+六大學派	liù dà xué pài
+六指喬瑟	liù zhǐ qiáo sè
+龍的歸巢	lóng de guī cháo
+籠釣瓶一心	lóng diào píng yī xīn
+龍二	lóng èr
+龍共雲飛	lóng gòng yún fēi
+龍骨花	lóng gǔ huā
+龍骨花凝珠	lóng gǔ huā níng zhū
+龍冠武士的金哨	lóng guān wǔ shì de jīn shào
+龍脊長槍	lóng jí cháng qiāng
+龍脊雪山	lóng jí xuě shān
+隆崛坡	lóng jué pō
+龍龍餅乾	lóng lóng bǐng gān
+龍龍餅乾·嵴鋒	lóng lóng bǐng gān jǐ fēng
+龍龍餅乾·暝視	lóng lóng bǐng gān míng shì
+龍龍餅乾·匿葉	lóng lóng bǐng gān nì yè
+龍龍餅乾·鰭遊	lóng lóng bǐng gān qí yóu
+龍龍餅乾·絨翼	lóng lóng bǐng gān róng yì
+龍龍餅乾·突角	lóng lóng bǐng gān tū jiǎo
+龍龍同遊	lóng lóng tóng yóu
+龍龍尋寶	lóng lóng xún bǎo
+龍蛇藏歸輯錄	lóng shé cáng guī jí lù
+龍蛇洞宮試煉記	lóng shé dòng gōng shì liàn jì
+龍嗣偽鰭	lóng sì wěi qí
+龍王	lóng wáng
+龍王之冕	lóng wáng zhī miǎn
+龍蜥研究所	lóng xī yán jiū suǒ
+龍像的無智核	lóng xiàng de wú zhì hé
+龍鬚麵	lóng xū miàn
+龍選者的旅跡	lóng xuǎn zhě de lǚ jì
+龍醫生的困境	lóng yī shēng de kùn jìng
+龍遺物研究協會	lóng yí wù yán jiū xié huì
+龍與山	lóng yǔ shān
+龍之魂附	lóng zhī hún fù
+鏤金的寶箱	lòu jīn de bǎo xiāng
+爐灰區	lú huī qū
+爐火的往跡	lú huǒ de wǎng jì
+爐火融煉之心	lú huǒ róng liàn zhī xīn
+盧季潔娜	lú jì jié nà
+盧季揚娜	lú jì yáng nà
+盧卡	lú kǎ
+爐殼山鼬	lú ké shān yòu
+路克	lú kè
+盧皮卡	lú pí kǎ
+盧普欣	lú pǔ xīn
+盧施	lú shī
+盧翁	lú wēng
+盧西恩	lú xī ēn
+盧香香	lú xiāng xiāng
+爐心機造	lú xīn jī zào
+魯多夫	lǔ duō fū
+魯哈維	lǔ hā wéi
+魯梅拉	lǔ méi lā
+魯什涅	lǔ shén niè
+魯斯坦	lǔ sī tǎn
+魯西德	lǔ xī dé
+陸	lù
+淥華池	lù huá chí
+淥華景畫	lù huá jǐng huà
+露景泉	lù jǐng quán
+露米	lù mǐ
+陸上飛沫	lù shàng fēi mò
+路通	lù tōng
+陸行水本真蕈	lù xíng shuǐ běn zhēn xùn
+陸行巖本真蕈	lù xíng yán běn zhēn xùn
+麓陽書院	lù yáng shū yuàn
+路爺	lù yé
+鹿野奈奈	lù yě nài nài
+鹿野院平藏	lù yě yuàn píng zàng
+露澤咖啡廳	lù zé kā fēi tīng
+倫波島	lún bō dǎo
+輪迴	lún huí
+倫圖	lún tú
+羅伯特	luó bó tè
+蘿蔔時蔬湯	luó bo shí shū tāng
+羅迪翁	luó dí wēng
+羅捷丹斯基	luó jié dān sī jī
+螺卷大將	luó juǎn dà jiàng
+羅蘭	luó lán
+羅洛	luó luò
+蘿茜金娜	luó qiàn jīn nà
+羅莎莉亞	luó shā lì yà
+羅莎琳·克魯茲希卡·洛厄法特	luó shā lín kè lǔ zī xī kǎ luò è fǎ tè
+羅叔	luó shū
+羅斯季斯拉夫	luó sī jì sī lā fū
+蘿絲瑪麗	luó sī mǎ lì
+羅絲薇莎	luó sī wēi shā
+羅網勾針	luó wǎng gōu zhēn
+羅韋雷·佩里恰	luó wéi léi pèi lǐ qià
+羅澤爾	luó zé ěr
+洛蒂婭	luò dì yà
+洛恩	luò ēn
+洛伽	luò gā
+洛朗	luò lǎng
+洛倫佐	luò lún zuǒ
+落落莓	luò luò méi
+駱駱馱獸	luò luò tuó shòu
+洛梅	luò méi
+洛浦希娜	luò pǔ xī nà
+洛森莎爾	luò sēn shā ěr
+洛薇	luò wēi
+落霞	luò xiá
+洛耶茨	luò yé cí
+落葉歸風	luò yè guī fēng
+洛茲卡婭	luò zī kǎ yà
+旅時者	lǚ shí zhě
+旅途拾光集	lǚ tú shí guāng jí
+旅行劍	lǚ xíng jiàn
+旅行者	lǚ xíng zhě
+旅者環形山	lǚ zhě huán xíng shān
+律償混能	lǜ cháng hùn néng
+綠果果菇	lǜ guǒ guǒ gū
+綠松石	lǜ sōng shí
+綠汁脆球	lǜ zhī cuì qiú
+綠洲花園的哀思	lǜ zhōu huā yuán de āi sī
+綠洲花園的恩惠	lǜ zhōu huā yuán de ēn huì
+綠洲花園的真諦	lǜ zhōu huā yuán de zhēn dì
+綠洲花園的追憶	lǜ zhōu huā yuán de zhuī yì
+綠洲之心	lǜ zhōu zhī xīn
+掠草行動	lüè cǎo xíng dòng
+掠食性增殖生命體	lüè shí xìng zēng zhí shēng mìng tǐ
+略顯身手	lüè xiǎn shēn shǒu
+瑪阿威與幻寫靈	mǎ ā wēi yǔ huàn xiě líng
+馬察科	mǎ chá kē
+馬爾法	mǎ ěr fǎ
+馬爾托斯	mǎ ěr tuō sī
+馬範	mǎ fàn
+瑪歌	mǎ gē
+瑪格麗特	mǎ gé lì tè
+瑪哈桓那蘭那薜那	mǎ hā huán nà lán nà bì nà
+瑪海菈的水色	mǎ hǎi lā de shuǐ sè
+馬坎尼	mǎ kǎn ní
+馬科拉	mǎ kē lā
+馬科修斯	mǎ kē xiū sī
+馬克利	mǎ kè lì
+馬夸胡伊特爾	mǎ kuā hú yī tè ěr
+瑪拉	mǎ lā
+瑪拉妮	mǎ lā nī
+馬拉特	mǎ lā tè
+瑪麗安	mǎ lì ān
+瑪麗安的故事	mǎ lì ān de gù shì
+瑪麗安·吉約丹	mǎ lì ān jí yuē dān
+馬力卜	mǎ lì bo
+馬列維奇	mǎ liè wéi qí
+瑪琳妮娜	mǎ lín nī nà
+瑪柳莎	mǎ liǔ shā
+瑪魯特	mǎ lǔ tè
+瑪瑪拉	mǎ mǎ lā
+瑪梅赫	mǎ méi hè
+馬蒙托夫	mǎ méng tuō fū
+馬尼菲科	mǎ ní fēi kē
+馬涅茨	mǎ niè cí
+玛茜菈	mǎ qiàn lā
+瑪喬麗	mǎ qiáo lì
+馬薩拉芝士球	mǎ sà lā zhī shì qiú
+馬薩歐斯	mǎ sà ōu sī
+馬塞拉	mǎ sāi lā
+瑪塞勒	mǎ sāi lēi
+馬斯克礁	mǎ sī kè jiāo
+馬索	mǎ suǒ
+馬塔伽	mǎ tǎ gā
+馬特蘭	mǎ tè lán
+馬特維	mǎ tè wéi
+馬騰斯萬能護養劑	mǎ téng sī wàn néng hù yǎng jì
+瑪薇卡	mǎ wēi kǎ
+瑪文	mǎ wén
+馬西娜·努伊	mǎ xī nà nǔ yī
+瑪伊佳	mǎ yī jiā
+馬尾	mǎ yǐ
+瑪因	mǎ yīn
+瑪茲嘉	mǎ zī jiā
+馬茲拉	mǎ zī lā
+賣唱的	mài chàng de
+邁爾斯	mài ěr sī
+麥克	mài kè
+邁勒斯	mài lēi sī
+邁斯卡婭	mài sī kǎ yà
+鰻肉茶泡飯	mán ròu chá pào fàn
+滿	mǎn
+滿命	mǎn mìng
+滿目	mǎn mù
+滿足沙拉	mǎn zú shā lā
+蔓草收藏家	màn cǎo shōu cáng jiā
+曼恩	màn ēn
+漫光的輝角	màn guāng de huī jiǎo
+蔓激化	màn jī huà
+蔓結·霜夜靈嗣	màn jié shuāng yè líng sì
+曼尼科夫	màn ní kē fū
+曼薩	màn sà
+蔓生彈	màn shēng dàn
+蔓生靈心	màn shēng líng xīn
+蔓生溪谷	màn shēng xī gǔ
+蔓生之草	màn shēng zhī cǎo
+漫水的古蹟	màn shuǐ de gǔ jì
+曼陀草	màn tuó cǎo
+漫曛谷	màn xūn gǔ
+曼尤雅	màn yóu yǎ
+漫遊者的盛放之花	màn yóu zhě de shèng fàng zhī huā
+鋩鋒錦間裁	máng fēng jǐn jiān cái
+芒荒儲物箱	máng huāng chǔ wù xiāng
+芒荒彈雨響應法	máng huāng dàn yǔ xiǎng yīng fǎ
+芒荒能量塊	máng huāng néng liàng kuài
+芒荒強效增幅器	máng huāng qiáng xiào zēng fú qì
+芒荒中繼樁	máng huāng zhōng jì zhuāng
+芒脊守宮	máng jí shǒu gōng
+芒索斯山東麓	máng suǒ sī shān dōng lù
+芒性能量塊	máng xìng néng liàng kuài
+貓草豆蔻	māo cǎo dòu kòu
+貓咪事務所	māo mī shì wù suǒ
+貓尾酒館	māo wěi jiǔ guǎn
+貓箱急件	māo xiāng jí jiàn
+貓之跡	māo zhī jì
+犛犛馱獸	máo máo tuó shòu
+卯師傅	mǎo shī fù
+冒失的帕拉德	mào shī de pà lā dé
+冒險等階	mào xiǎn děng jiē
+冒險家	mào xiǎn jiā
+冒險家測驗·冒險訣竅	mào xiǎn jiā cè yàn mào xiǎn jué qiào
+冒險家測驗·起飛方式	mào xiǎn jiā cè yàn qǐ fēi fāng shì
+冒險家測驗·作戰方式	mào xiǎn jiā cè yàn zuò zhàn fāng shì
+冒險家蛋堡	mào xiǎn jiā dàn bǎo
+冒險家的煩惱	mào xiǎn jiā de fán nǎo
+冒險家的經驗	mào xiǎn jiā de jīng yàn
+冒險家該干嘛	mào xiǎn jiā gāi gàn má
+冒險家試煉	mào xiǎn jiā shì liàn
+冒險家試煉·進階篇	mào xiǎn jiā shì liàn jìn jiē piān
+冒險家試煉·蛻變篇	mào xiǎn jiā shì liàn tuì biàn piān
+冒險家協會	mào xiǎn jiā xié huì
+冒險家協會的諸多事宜	mào xiǎn jiā xié huì de zhū duō shì yí
+冒險就要朝著遠方	mào xiǎn jiù yào cháo zhe yuǎn fāng
+茂知祭場	mào zhī jì chǎng
+茂知之殼	mào zhī zhī ké
+帽子水母	mào zi shuǐ mǔ
+梅蒂	méi dì
+梅赫拉克	méi hè lā kè
+梅金采夫	méi jīn cǎi fū
+梅康頓	méi kāng dùn
+梅拉	méi lā
+梅蘭塔	méi lán tǎ
+梅里愛	méi lǐ ài
+玫莉莎	méi lì shā
+梅洛彼得堡	méi luò bǐ dé bǎo
+梅落雪間醉	méi luò xuě jiān zuì
+梅娜卡里商鋪	méi nà kǎ lǐ shāng pù
+梅內婭	méi nèi yà
+梅涅托	méi niè tuō
+梅日娜婭	méi rì nà yà
+梅薇絲	méi wēi sī
+玫熙	méi xī
+梅謝斯卡婭	méi xiè sī kǎ yà
+梅雅德	méi yǎ dé
+沒有未來菜	méi yǒu wèi lái cài
+梅茲卡拉	méi zī kǎ lā
+美露莘	měi lù xīn
+美夢	měi mèng
+美夢帕伊提提	měi mèng pà yī tí tí
+每日委託	měi rì wěi tuō
+美味的〇〇	měi wèi de líng líng
+門扉前的弈局	mén fēi qián de yì jú
+門戶清理	mén hù qīng lǐ
+門羅	mén luó
+蒙德	méng dé
+蒙德百货	méng dé bǎi huò
+蒙德高塔	méng dé gāo tǎ
+蒙德烤魚	méng dé kǎo yú
+蒙德人	méng dé rén
+蒙德土豆餅	méng dé tǔ dòu bǐng
+蒙德往事	méng dé wǎng shì
+蒙呂松	méng lǚ sōng
+萌櫱的竹筍	méng niè de zhú sǔn
+盟誓金爵	méng shì jīn jué
+蒙塔納	méng tǎ nà
+矇雲神社	méng yún shén shè
+曚雲之月	méng yún zhī yuè
+猛犬管理規範	měng quǎn guǎn lǐ guī fàn
+夢見木	mèng jiàn mù
+夢見月瑞希	mèng jiàn yuè ruì xī
+夢景林莽	mèng jǐng lín mǎng
+夢裡生花	mèng lǐ shēng huā
+夢魔	mèng mó
+孟尼力克	mèng ní lì kè
+夢想樂土之歿	mèng xiǎng lè tǔ zhī mò
+夢想一心	mèng xiǎng yī xīn
+夢與現實的映射	mèng yǔ xiàn shí de yìng shè
+夢與赭黃色的漸變	mèng yǔ zhě huáng sè de jiàn biàn
+迷城戰線	mí chéng zhàn xiàn
+迷城戰線·光界篇	mí chéng zhàn xiàn guāng jiè piān
+迷城戰線·沙域篇	mí chéng zhàn xiàn shā yù piān
+迷城戰線·水境篇	mí chéng zhàn xiàn shuǐ jìng piān
+迷錯幻渺之境	mí cuò huàn miǎo zhī jìng
+迷光的蜷葉之心	mí guāng de quán yè zhī xīn
+彌堅骨	mí jiān gǔ
+謎鏡	mí jìng
+謎境懸兵	mí jìng xuán bīng
+迷路孩童的訴說	mí lù hái tóng de sù shuō
+迷夢與空幻與欺騙	mí mèng yǔ kōng huàn yǔ qī piàn
+迷你仙靈·薄紅	mí nǐ xiān líng báo hóng
+迷你仙靈·露草	mí nǐ xiān líng lù cǎo
+迷你仙靈·鬱金	mí nǐ xiān líng yù jīn
+迷你仙靈·紫苑	mí nǐ xiān líng zǐ yuàn
+彌怒	mí nù
+彌生漆器	mí shēng qī qì
+彌生七月	mí shēng qī yuè
+迷途靈性的搜覓	mí tú líng xìng de sōu mì
+謎土的護符	mí tǔ de hù fú
+謎土祭祀場	mí tǔ jì sì chǎng
+迷蹤幣	mí zōng bì
+米飯布丁	mǐ fàn bù dīng
+米哈伊爾	mǐ hā yī ěr
+米卡·施密特	mǐ kǎ shī mì tè
+米科	mǐ kē
+米萊	mǐ lái
+米盧·努伊	mǐ lú nǔ yī
+米羅斯拉娃	mǐ luó sī lā wá
+米洛諾娃	mǐ luò nuò wá
+米齊卡	mǐ qí kǎ
+米沙勒	mǐ shā lēi
+米提亞	mǐ tí yà
+米窩窩	mǐ wō wō
+米希爾	mǐ xī ěr
+米圓塔	mǐ yuán tǎ
+秘寶迷蹤	mì bǎo mí zōng
+蜜蟲之寶	mì chóng zhī bǎo
+秘典之盒	mì diǎn zhī hé
+密固的橫脊	mì gù de héng jí
+秘誨揭示之書	mì huì jiē shì zhī shū
+蜜醬胡蘿蔔煎肉	mì jiàng hú luó bo jiān ròu
+秘境	mì jìng
+蜜酒小子	mì jiǔ xiǎo zi
+秘烤肋排	mì kǎo lē pái
+秘刻金紋的源核	mì kè jīn wén de yuán hé
+謐林涓露的金符	mì lín juān lù de jīn fú
+謐林涓露的鐵符	mì lín juān lù de tiě fú
+謐林涓露的銅符	mì lín juān lù de tóng fú
+謐林涓露的銀符	mì lín juān lù de yín fú
+蜜麥梅斯	mì mài méi sī
+秘謎書屋	mì mí shū wū
+蜜琪莉	mì qí lì
+覓取月暉	mì qǔ yuè huī
+秘聞館	mì wén guǎn
+秘儀聖殿	mì yí shèng diàn
+秘儀臺座	mì yí tái zuò
+謐音吹哨	mì yīn chuī shào
+秘源機兵·構型械	mì yuán jī bīng gòu xíng xiè
+秘源機兵·統御械	mì yuán jī bīng tǒng yù xiè
+秘源機兵·尋捕械	mì yuán jī bīng xún bǔ xiè
+秘源機關·巡戒使	mì yuán jī guān xún jiè shǐ
+秘源積氣喉	mì yuán jī qì hóu
+秘源機鞘	mì yuán jī qiào
+秘源龍僕	mì yuán lóng pū
+秘源龍像	mì yuán lóng xiàng
+秘源真芯	mì yuán zhēn xīn
+秘源軸	mì yuán zhóu
+蜜汁叉燒	mì zhī chā shāo
+蜜汁醃魚	mì zhī yān yú
+眠龍谷	mián lóng gǔ
+眠龍之章	mián lóng zhī zhāng
+綿馱獸	mián tuó shòu
+綿馱獸警長	mián tuó shòu jǐng zhǎng
+免疫	miǎn yì
+麵粉	miàn fěn
+面具鼬	miàn jù yòu
+麵團大王	miàn tuán dà wáng
+妙妙瓊脂	miào miào qióng zhī
+廟前的叩問	miào qián de kòu wèn
+妙骰戰法	miào tóu zhàn fǎ
+妙影名篇	miào yǐng míng piān
+妙影在手	miào yǐng zài shǒu
+滅諍草蔓	miè zhèng cǎo màn
+珉光蟲	mín guāng chóng
+珉林	mín lín
+暝彩鳥	míng cǎi niǎo
+鳴草	míng cǎo
+名刀鐔	míng dāo xín
+明冠山地	míng guān shān dì
+明冠峽	míng guān xiá
+鳴海棲霞真君	míng hǎi qī xiá zhēn jūn
+銘記之谷	míng jì zhī gǔ
+明目之油膏	míng mù zhī yóu gāo
+明妮	míng nī
+明燃的稜狀殼	míng rán de léng zhuàng ké
+鳴神大社	míng shén dà shè
+鳴神島	míng shén dǎo
+鳴神島·天守	míng shén dǎo tiān shǒu
+鳴神尋蹤	míng shén xún zōng
+鳴神御靈的歡喜	míng shén yù líng de huān xǐ
+鳴神御靈的明惠	míng shén yù líng de míng huì
+鳴神御靈的親愛	míng shén yù líng de qīn ài
+鳴神御靈的勇武	míng shén yù líng de yǒng wǔ
+明石燈	míng shí dēng
+暝視龍	míng shì lóng
+暝視龍武士·冰晶炮手	míng shì lóng wǔ shì bīng jīng pào shǒu
+暝視龍武士·寒湧持者	míng shì lóng wǔ shì hán yǒng chí zhě
+暝視尋靈織卷	míng shì xún líng zhī juǎn
+銘隨流鏡	míng suí liú jìng
+名為夜的孤島	míng wèi yè de gū dǎo
+鳴霞浮生石	míng xiá fú shēng shí
+明霄燈	míng xiāo dēng
+明星聚畫	míng xīng jù huà
+明星齋	míng xīng zhāi
+冥魚	míng yú
+暝垣山	míng yuán shān
+明月蛋	míng yuè dàn
+明芸花	míng yún huā
+明蘊舊影	míng yùn jiù yǐng
+明蘊鎮	míng yùn zhèn
+名椎灘	míng zhuī tān
+命定將焚的虹光	mìng dìng jiāng fén de hóng guāng
+命定值	mìng dìng zhí
+命軌爻錯之翼	mìng guǐ yáo cuò zhī yì
+命運的織機	mìng yùn de zhī jī
+命之座	mìng zhī zuò
+摹本	mó běn
+魔導緒論	mó dǎo xù lùn
+魔法肉醬面	mó fǎ ròu jiàng miàn
+蘑菇	mó gū
+摩訶婆蘇提婆耶弗太子	mó hē pó sū tí pó yé fú tài zi
+摩訶善法大吉祥智慧主	mó hē shàn fǎ dà jí xiáng zhì huì zhǔ
+魔花	mó huā
+蘑幻之菇	mó huàn zhī gū
+魔晶塊	mó jīng kuài
+蘑境菌奇	mó jìng jūn qí
+摩可	mó kě
+摩拉	mó lā
+摩拉急速來	mó lā jí sù lái
+摩拉克斯	mó lā kè sī
+摩拉肉	mó lā ròu
+魔鱗病	mó lín bìng
+魔女常燃之羽	mó nǚ cháng rán zhī yǔ
+魔女的茶會	mó nǚ de chá huì
+魔女的課業	mó nǚ de kè yè
+魔女的小屋	mó nǚ de xiǎo wū
+魔女的心之火	mó nǚ de xīn zhī huǒ
+魔女的炎之花	mó nǚ de yán zhī huā
+魔女會	mó nǚ huì
+魔女破滅之時	mó nǚ pò miè zhī shí
+魔偶機芯	mó ǒu jī xīn
+魔偶劍鬼	mó ǒu jiàn guǐ
+魔球嘟嘟堡	mó qiú dū dū bǎo
+魔山	mó shān
+魔神	mó shén
+魔神任務	mó shén rèn wù
+魔神戰爭	mó shén zhàn zhēng
+魔術口袋	mó shù kǒu dài
+魔術特調	mó shù tè diào
+魔水	mó shuǐ
+磨損	mó sǔn
+磨損的執憑	mó sǔn de zhí píng
+蘑瓦塔裡	mó wǎ tǎ lǐ
+魔王武裝	mó wáng wǔ zhuāng
+魔王之刃·殘片	mó wáng zhī rèn cán piàn
+魔像督軍	mó xiàng dū jūn
+魔像禁衛	mó xiàng jìn wèi
+魔藥研析	mó yào yán xī
+摩耶之殿	mó yé zhī diàn
+摹忆因子	mó yì yīn zi
+抹金折戟	mǒ jīn zhé jǐ
+莫	mò
+莫德斯特	mò dé sī tè
+莫爾泰區	mò ěr tài qū
+末光之劍	mò guāng zhī jiàn
+莫基	mò jī
+莫季佳	mò jì jiā
+茉潔草	mò jié cǎo
+茉潔站	mò jié zhàn
+莫雷谷的夥伴們	mò léi gǔ de huǒ bàn men
+莫里茨	mò lǐ cí
+莫里斯	mò lǐ sī
+莫里茲提爾	mò lǐ zī tí ěr
+莫羅医生	mò luó yī shēng
+沫芒宮	mò máng gōng
+莫妮卡	mò nī kǎ
+墨田	mò tián
+墨忘	mò wàng
+莫烏	mò wū
+貘枕之章	mò zhěn zhī zhāng
+謀識者的面影	móu shí zhě de miàn yǐng
+木盾丘丘暴徒	mù dùn qiū qiū bào tú
+木盾丘丘人	mù dùn qiū qiū rén
+穆爾科	mù ěr kē
+慕風蘑菇	mù fēng mó gū
+幕府	mù fǔ
+沐光之臺	mù guāng zhī tái
+穆胡魯寶石鋪	mù hú lǔ bǎo shí pù
+木簧笛	mù huáng dí
+穆基	mù jī
+木漏茶室	mù lòu chá shì
+木棉之環	mù mián zhī huán
+暮暮羊	mù mù yáng
+穆納塔	mù nà tǎ
+穆納伊	mù nà yī
+木南料亭	mù nán liào tíng
+木南杏奈	mù nán xìng nài
+沐寧	mù níng
+木偶	mù ǒu
+幕前二三言	mù qián èr sān yán
+睦疏之匣	mù shū zhī xiá
+穆托莉娜	mù tuō lì nà
+穆託塔	mù tuō tǎ
+穆托瓦	mù tuō wǎ
+穆溫達	mù wēn dá
+穆欣娜	mù xīn nà
+幕形態黑體物質籠實驗室	mù xíng tài hēi tǐ wù zhì lóng shí yàn shì
+沐浴龍血的劍	mù yù lóng xuè de jiàn
+納貝里士	nà bèi lǐ shì
+娜比雅	nà bǐ yǎ
+納博爾	nà bó ěr
+納博內番茄盅	nà bó nèi fān qié zhōng
+納博內區	nà bó nèi qū
+娜布·瑪莉卡塔	nà bù mǎ lì kǎ tǎ
+娜蒂亞	nà dì yà
+納蒂亞	nà dì yà
+納菲斯	nà fēi sī
+納費多夫	nà fèi duō fū
+那伽朱那團	nà gā zhū nà tuán
+納華欽之躍	nà huá qīn zhī yuè
+那菈	nà lā
+娜瑪卡	nà mǎ kǎ
+納納卡	nà nà kǎ
+娜娜絲	nà nà sī
+娜娜絲梨餅	nà nà sī lí bǐng
+納尼娜	nà ní nà
+娜帕	nà pà
+納齊森科魯茲	nà qí sēn kē lǔ zī
+娜斯佳	nà sī jiā
+納塔	nà tǎ
+娜塔芭	nà tǎ bā
+納瓦特拉利	nà wǎ tè lā lì
+那維萊特	nà wéi lái tè
+那維萊特大人	nà wéi lái tè dà rén
+娜維婭	nà wéi yà
+娜維婭線	nà wéi yà xiàn
+納西妲	nà xī dá
+納西索斯	nà xī suǒ sī
+那夏鎮	nà xià zhèn
+那先朱那	nà xiān zhū nà
+那些我們所留駐的	nà xiē wǒ men suǒ liú zhù de
+那些我們所失去的	nà xiē wǒ men suǒ shī qù de
+娜贊	nà zàn
+娜扎法琳	nà zhā fǎ lín
+奶醬鮮魚	nǎi jiàng xiān yú
+奶香菌菇脆塔	nǎi xiāng jūn gū cuì tǎ
+奶油燉雞	nǎi yóu dùn jī
+奶油蘑菇湯	nǎi yóu mó gū tāng
+奈芙爾	nài fú ěr
+耐寒藥劑	nài hán yào jì
+耐熱藥劑	nài rè yào jì
+南風之獅的廟宇	nán fēng zhī shī de miào yǔ
+南港	nán gǎng
+南娜	nán nà
+南十字船隊	nán shí zì chuán duì
+南十字武鬥會	nán shí zì wǔ dòu huì
+楠塔克	nán tǎ kè
+南天門	nán tiān mén
+南天門之謎	nán tiān mén zhī mí
+男子漢傑克	nán zi hàn jié kè
+鬧鬼的海盜船殘骸	nào guǐ de hǎi dào chuán cán hái
+內燃奔進	nèi rán bēn jìn
+內田幸太郎	nèi tián xìng tài láng
+能量提取裝置	néng liàng tí qǔ zhuāng zhì
+妮赫佳	nī hè jiā
+妮露	nī lù
+妮內特	nī nèi tè
+妮佩卡	nī pèi kǎ
+妮扎婭	nī zhā yà
+尼伯龍根	ní bó lóng gēn
+霓裳花	ní cháng huā
+尼古拉·帕克汗·伊茲梅洛	ní gǔ lā pà kè hàn yī zī méi luò
+尼基塔	ní jī tǎ
+霓裾翩躚	ní jū piān xiān
+尼可·萊恩	ní kě lái ēn
+尼西里塔	ní xī lǐ tǎ
+尼婭	ní yà
+尼澤爾	ní zé ěr
+你存在的時空	nǐ cún zài de shí kōng
+擬構基石	nǐ gòu jī shí
+擬似燃素獨角魚	nǐ shì rán sù dú jiǎo yú
+擬星的臺座	nǐ xīng de tái zuò
+擬造陽華	nǐ zào yáng huá
+逆飛的流星	nì fēi de liú xīng
+逆位之塔	nì wèi zhī tǎ
+逆懸的冰河	nì xuán de bīng hé
+匿葉龍	nì yè lóng
+匿葉龍武士·流火鳴空	nì yè lóng wǔ shì liú huǒ míng kōng
+匿葉龍武士·旋鋸飛葉	nì yè lóng wǔ shì xuán jù fēi yè
+鳥蛋燒	niǎo dàn shāo
+鳥蛋壽司	niǎo dàn shòu sī
+鳥髄孑燈	niǎo suǐ jié dēng
+涅朵奇卡	niè duǒ qí kǎ
+齧合齒輪	niè hé chǐ lún
+涅克拉索夫	niè kè lā suǒ fū
+涅蘭	niè lán
+涅日達諾夫	niè rì dá nuò fū
+涅斯捷洛娃	niè sī jié luò wá
+涅韋多姆斯卡婭	niè wéi duō mǔ sī kǎ yà
+凝冰祕法師	níng bīng mì fǎ shī
+凝冰戍衛	níng bīng shù wèi
+凝成泥土	níng chéng ní tǔ
+凝光	níng guāng
+凝恆的脂蠟	níng héng de zhī là
+寧錄	níng lù
+凝露鎮	níng lù zhèn
+寧寧	níng níng
+寧希姬婭	níng xī jī yà
+凝雲鱗甲	níng yún lín jiǎ
+牛奶	niú nǎi
+扭曲的枯枝	niǔ qū de kū zhī
+扭曲幽域	niǔ qū yōu yù
+農民的寶藏	nóng mín de bǎo zàng
+濃縮樹脂	nóng suō shù zhī
+努昂諾塔	nǔ áng nuò tǎ
+努爾	nǔ ěr
+努爾寂石陣列	nǔ ěr jì shí zhèn liè
+努斯妲	nǔ sī dá
+努烏	nǔ wū
+暖意	nuǎn yì
+挪德卡萊	nuó dé kǎ lái
+挪德卡萊熱狗	nuó dé kǎ lái rè gǒu
+諾艾爾	nuò ài ěr
+諾瑪	nuò mǎ
+諾奇特	nuò qí tè
+諾思託伊區	nuò sī tuō yī qū
+諾伊	nuò yī
+女皇的新畫像	nǚ huáng de xīn huà xiàng
+歐庇克萊歌劇院	ōu bì kè lái gē jù yuàn
+歐蒂菈	ōu dì lā
+歐菲妮	ōu fēi nī
+歐芙	ōu fú
+歐科塔維亞	ōu kē tǎ wéi yà
+歐庫夏	ōu kù xià
+歐洛倫	ōu luò lún
+歐蜜涅	ōu mì niè
+歐莎薇	ōu shā wēi
+歐維	ōu wéi
+偶現之委託	ǒu xiàn zhī wěi tuō
+帕蒂沙蘭	pà dì shā lán
+帕蒂沙蘭布丁	pà dì shā lán bù dīng
+帕芙琳娜	pà fú lín nà
+帕哈島	pà hā dǎo
+帕華婭	pà huá yà
+帕霍	pà huò
+帕加爾	pà jiā ěr
+帕卡·努伊	pà kǎ nǔ yī
+帕拉德的困境	pà lā dé de kùn jìng
+帕蘭	pà lán
+帕朗	pà lǎng
+帕帕	pà pà
+帕沙	pà shā
+帕斯里	pà sī lǐ
+帕特里克	pà tè lǐ kè
+帕特里西亞	pà tè lǐ xī yà
+帕托利切夫	pà tuō lì qiè fū
+帕維爾	pà wéi ěr
+帕維茲拉萬	pà wéi zī lā wàn
+帕伊沃	pà yī wò
+拍賣會的邀請函	pāi mài huì de yāo qǐng hán
+排異之露	pái yì zhī lù
+派蒙	pài méng
+派蒙的留影機	pài méng de liú yǐng jī
+攀高危險	pān gāo wēi xiǎn
+潘塔羅涅	pān tǎ luó niè
+磐鍵	pán jiàn
+磐石精油	pán shí jīng yóu
+磐陀裂生之花	pán tuó liè shēng zhī huā
+磐巖結綠	pán yán jié lǜ
+判測勝券本徵	pàn cè shèng quàn běn zhēng
+判官兒	pàn guān ér
+龐塞	páng sāi
+螃蟹	páng xiè
+胖胖果	pàng pàng guǒ
+泡泡桔	pào pào jú
+泡泡舒芙蕾	pào pào shū fú lěi
+泡泡雄海馬	pào pào xióng hǎi mǎ
+炮魨	pào tún
+醅蜜	pēi mì
+醅幽蜜庫	pēi yōu mì kù
+裴倫埃裡	péi lún āi lǐ
+佩爾曼雅	pèi ěr màn yǎ
+佩夫佐娃	pèi fū zuǒ wá
+佩拉格婭	pèi lā gé yà
+佩蕾·努伊	pèi lěi nǔ yī
+佩露薇利	pèi lù wēi lì
+帔髦獾	pèi máo huān
+佩佩	pèi pèi
+佩切爾斯卡婭	pèi qiè ěr sī kǎ yà
+佩特莉可	pèi tè lì kě
+佩伊	pèi yī
+砰砰魔球總動員	pēng pēng mó qiú zǒng dòng yuán
+膨膨冰淇淋	péng péng bīng qí lín
+蓬蓬果	péng péng guǒ
+膨膨泡芙	péng péng pào fú
+膨膨獸	péng péng shòu
+蓬普	péng pǔ
+劈哩啪啦守衛團	pī lǐ pā la shǒu wèi tuán
+霹靂收藏家	pī lì shōu cáng jiā
+毗波耶	pí bō yé
+皮拉米達城	pí lā mǐ dá chéng
+皮托	pí tuō
+皮希加	pí xī jiā
+皮耶羅	pí yé luó
+偏光稜鏡	piān guāng léng jìng
+片劑深研	piàn jì shēn yán
+騙騙花	piàn piàn huā
+騙騙花蜜	piàn piàn huā mì
+漂浮靈	piāo fú líng
+飄浮秘靈	piāo fú mì líng
+縹雨一滴	piāo yǔ yī dī
+平八	píng bā
+蘋果	píng guǒ
+蘋果捲捲	píng guǒ juàn juàn
+蘋果釀	píng guǒ niàng
+平海砦	píng hǎi zhài
+萍姥姥	píng lǎo lao
+平雷之冠	píng léi zhī guān
+平雷之刻	píng léi zhī kè
+平雷之器	píng léi zhī qì
+平雷之心	píng léi zhī xīn
+平雷之羽	píng léi zhī yǔ
+萍溪	píng xī
+平息鳴雷的尊者	píng xī míng léi de zūn zhě
+平野	píng yě
+婆娑一舞	pó suō yī wǔ
+破冰踏雪的迴音	pò bīng tà xuě de huí yīn
+破壞的增殖生命體	pò huài de zēng zhí shēng mìng tǐ
+迫近的客星	pò jìn de kè xīng
+破舊的刀鐔	pò jiù de dāo xín
+破爛骨頭商店	pò làn gǔ tou shāng diàn
+破魔之弓	pò mó zhī gōng
+破破島	pò pò dǎo
+破缺稜晶	pò quē léng jīng
+破碎舊錄之規復	pò suì jiù lù zhī guī fù
+破碎之海	pò suì zhī hǎi
+破損的面具	pò sǔn de miàn jù
+珀西芙	pò xī fú
+蒲公英酒	pú gōng yīng jiǔ
+蒲公英籽	pú gōng yīng zǐ
+僕人	pú rén
+蒲燒鰻肉	pú shāo mán ròu
+普爾比魯尼之誡	pǔ ěr bǐ lǔ ní zhī jiè
+普爾希娜光釘	pǔ ěr xī nà guāng dīng
+普克萊	pǔ kè lái
+普隆尼亞	pǔ lóng ní yà
+普瑪	pǔ mǎ
+普普通通球	pǔ pǔ tōng tōng qiú
+普契涅拉	pǔ qì niè lā
+普茹斯蒂司	pǔ rú sī dì sī
+普薩科	pǔ sà kē
+普斯帕咖啡館	pǔ sī pà kā fēi guǎn
+普通的寶箱	pǔ tōng de bǎo xiāng
+普威則	pǔ wēi zé
+戚定	qī dìng
+七國之印	qī guó zhī yìn
+漆黑的災難	qī hēi de zāi nàn
+漆黑隕鐵的一角	qī hēi yǔn tiě de yī jiǎo
+漆黑隕鐵的一塊	qī hēi yǔn tiě de yī kuài
+漆黑隕鐵的一粒	qī hēi yǔn tiě de yī lì
+漆黑隕鐵的一片	qī hēi yǔn tiě de yī piàn
+棲木	qī mù
+榿木	qī mù
+棲木普	qī mù pǔ
+七七	qī qī
+七色悠悠像	qī sè yōu yōu xiàng
+七聖召喚	qī shèng zhào huàn
+七嗣之蟲	qī sì zhī chóng
+七天神像	qī tiān shén xiàng
+七葉寂照秘密主	qī yè jì zhào mì mì zhǔ
+七夜由美	qī yè yóu měi
+奇策	qí cè
+奇策競馳	qí cè jìng chí
+奇鼓跳跳菇	qí gǔ tiào tiào gū
+奇怪的〇〇	qí guài de líng líng
+奇怪的丘丘人	qí guài de qiū qiū rén
+奇瑰之湯	qí guī zhī tāng
+琪花星燭	qí huā xīng zhú
+奇蹟	qí jì
+旗艦	qí jiàn
+奇境謎丘探幽行	qí jìng mí qiū tàn yōu xíng
+奇科婭	qí kē yà
+奇饋寶箱	qí kuì bǎo xiāng
+齊良諾夫	qí liáng nuò fū
+麒麟	qí lín
+奇馬利	qí mǎ lì
+奇梅	qí méi
+齊娜伊達	qí nà yī dá
+齊諾維奇	qí nuò wéi qí
+奇皮茨	qí pí cí
+奇普	qí pǔ
+琪琪科娃	qí qí kē wá
+齊齊整整	qí qí zhěng zhěng
+奇巧秘器的殘件	qí qiǎo mì qì de cán jiàn
+奇巧秘器的繼業	qí qiǎo mì qì de jì yè
+奇巧秘器的模本	qí qiǎo mì qì de mó běn
+奇巧秘器的真願	qí qiǎo mì qì de zhēn yuàn
+崎嶇石廳	qí qū shí tīng
+奇石歷險記	qí shí lì xiǎn jì
+騎士的劍影	qí shì de jiàn yǐng
+騎士染血之時	qí shì rǎn xuè zhī shí
+騎士團手冊問答	qí shì tuán shǒu cè wèn dá
+奇斯佳科夫	qí sī jiā kē fū
+齊索斯琳娜	qí suǒ sī lín nà
+奇特的零件	qí tè de líng jiàn
+奇特的羽毛	qí tè de yǔ máo
+祈望之心	qí wàng zhī xīn
+奇械發條備件·歌裴莉婭	qí xiè fā tiáo bèi jiàn gē péi lì yà
+奇械發條備件·科培琉司	qí xiè fā tiáo bèi jiàn kē péi liú sī
+奇械公	qí xiè gōng
+奇械機芯齒輪	qí xiè jī xīn chǐ lún
+奇逸角技隆隆擂臺	qí yì jiǎo jì lóng lóng lèi tái
+鰭游龍	qí yóu lóng
+鰭游龍武士·穿浪之梭	qí yóu lóng wǔ shì chuān làng zhī suō
+鰭游龍武士·裂礁之濤	qí yóu lóng wǔ shì liè jiāo zhī tāo
+鰭游龍小玩偶	qí yóu lóng xiǎo wán ǒu
+祈願	qí yuàn
+岐之試煉	qí zhī shì liàn
+棋子	qí zi
+綺燦而神秘的贈禮	qǐ càn ér shén mì de zèng lǐ
+啟封的羊皮卷	qǐ fēng de yáng pí juǎn
+綺繪的蹤緒	qǐ huì de zōng xù
+綺良良	qǐ liáng liáng
+綺命	qǐ mìng
+啟聖之塵	qǐ shèng zhī chén
+綺筵之鼓	qǐ yán zhī gǔ
+啟喻鳥之章	qǐ yù niǎo zhī zhāng
+起源綠洲的守望者	qǐ yuán lǜ zhōu de shǒu wàng zhě
+契科塔	qì kē tǎ
+氣泡酸莓汁	qì pào suān méi zhī
+契約	qì yuē
+恰金娜	qià jīn nà
+恰斯卡	qià sī kǎ
+恰伊卡	qià yī kǎ
+千步攔射角分間	qiān bù lán shè jiǎo fēn jiān
+千層蜂蜜糕	qiān céng fēng mì gāo
+千層酥酥	qiān céng sū sū
+千朵玫瑰帶來的黎明	qiān duǒ méi guī dài lái de lí míng
+千風佳釀	qiān fēng jiā niàng
+千風神殿	qiān fēng shén diàn
+千壑沙地	qiān hè shā dì
+千來神祠	qiān lái shén cí
+千籟至音·繆繞	qiān lài zhì yīn móu rào
+千籟至音·颻揚	qiān lài zhì yīn yáo yáng
+千里之信	qiān lǐ zhī xìn
+千靈慕斯	qiān líng mù sī
+千門虛舟	qiān mén xū zhōu
+千年珍珠駿麟	qiān nián zhēn zhū jùn lín
+千奇核心	qiān qí hé xīn
+千世	qiān shì
+千手百眼神像	qiān shǒu bǎi yǎn shén xiàng
+千岩長槍	qiān yán cháng qiāng
+千岩古劍	qiān yán gǔ jiàn
+千岩軍	qiān yán jūn
+千巖牢固	qiān yán láo gù
+千巖團	qiān yán tuán
+千葉	qiān yè
+千夜浮夢	qiān yè fú mèng
+千夜故事集	qiān yè gù shì jí
+千音雅集	qiān yīn yǎ jí
+千織	qiān zhī
+千織屋	qiān zhī wū
+千柱的花園	qiān zhù de huā yuán
+前進測繪員	qián jìn cè huì yuán
+乾坤摩拉肉	qián kūn mó lā ròu
+前哨龍跡	qián shào lóng jì
+錢湯饅頭	qián tāng mán tou
+錢眼兒	qián yǎn er
+乾子	qián zi
+淺瀨神社	qiǎn lài shén shè
+嵌合角熊	qiàn hé jiǎo xióng
+嵌合鍪甲獸	qiàn hé móu jiǎ shòu
+嵌合梭地獸	qiàn hé suō dì shòu
+嵌合翼駿獅	qiàn hé yì jùn shī
+嵌合翼象獸	qiàn hé yì xiàng shòu
+嵌合種	qiàn hé zhǒng
+茜涅特	qiàn niè tè
+茜斯柯	qiàn sī kē
+茜特菈莉	qiàn tè lā lì
+倩影遊俠	qiàn yǐng yóu xiá
+槍彈與絲線的合圍	qiāng dàn yǔ sī xiàn de hé wéi
+錆假龍	qiāng jiǎ lóng
+強風猛進之述演	qiáng fēng měng jìn zhī shù yǎn
+強能之雷	qiáng néng zhī léi
+薔薇奶糊	qiáng wēi nǎi hú
+薔薇與銃槍	qiáng wēi yǔ chòng qiāng
+薔薇再開時	qiáng wēi zài kāi shí
+強者之道	qiáng zhě zhī dào
+熗炒肉片	qiàng chǎo ròu piàn
+喬爾	qiáo ěr
+喬甘	qiáo gān
+蕎麥麵	qiáo mài miàn
+橋橋	qiáo qiáo
+喬瑟夫	qiáo sè fū
+喬瑟夫斯	qiáo sè fū sī
+喬姨	qiáo yí
+巧克力	qiǎo kè lì
+巧瞞七星解磐鍵	qiǎo mán qī xīng jiě pán jiàn
+巧像摹刻	qiǎo xiàng mó kè
+巧像入幀	qiǎo xiàng rù zhēn
+翹英莊	qiào yīng zhuāng
+翹枝崖	qiào zhī yá
+切片轄域·陶	qiē piàn xiá yù táo
+切片轄域尋寶羅盤	qiē piàn xiá yù xún bǎo luó pán
+且住亭御咄	qiě zhù tíng yù duō
+切爾托娃	qiè ěr tuō wá
+竊火者密島	qiè huǒ zhě mì dǎo
+切落之羽	qiè luò zhī yǔ
+切瑟爾	qiè sè ěr
+鍥紋的橫脊	qiè wén de héng jí
+切夏斯卡婭	qiè xià sī kǎ yà
+侵蝕	qīn shí
+欽特利	qīn tè lì
+秦夫人	qín fū rén
+琴·古恩希爾德	qín gǔ ēn xī ěr dé
+秦克胡	qín kè hú
+秦庫馬	qín kù mǎ
+禽肉	qín ròu
+琴師的箭羽	qín shī de jiàn yǔ
+擒霞客	qín xiá kè
+寢正月初晴	qǐn zhēng yuè chū qíng
+寢子	qǐn zi
+寢子是隻貓	qǐn zi shì zhǐ māo
+清白餌	qīng bái ěr
+輕策家常菜	qīng cè jiā cháng cài
+輕策農家菜	qīng cè nóng jiā cài
+輕策莊	qīng cè zhuāng
+清炒蝦仁	qīng chǎo xiā rén
+清幻劑	qīng huàn jì
+青頸長翎䴉	qīng jǐng zhǎng líng huán
+清籟島	qīng lài dǎo
+清籟舊寶	qīng lài jiù bǎo
+清籟舊憶	qīng lài jiù yì
+清籟逐雷記	qīng lài zhú léi jì
+青浪翻車魨	qīng làng fān chē tún
+青雷鼬	qīng léi yòu
+青蓮	qīng lián
+清露泡沫	qīng lù pào mò
+傾落伽藍	qīng luò qié lán
+青蜜莓	qīng mì méi
+輕飄飄的花與芙蘿拉	qīng piāo piāo de huā yǔ fú luó lā
+清泉鎮	qīng quán zhèn
+清水玉	qīng shuǐ yù
+傾聽木簧笛的八音曲	qīng tīng mù huáng dí de bā yīn qū
+青霆	qīng tíng
+清心	qīng xīn
+清心花餅	qīng xīn huā bǐng
+青墟浦	qīng xū pǔ
+清晝	qīng zhòu
+情報交易	qíng bào jiāo yì
+感情支持	qíng gǎn zhī chí
+晴雨的經緯	qíng yǔ de jīng wěi
+請仙	qǐng xiān
+慶次郎	qìng cì láng
+磬弦奏華夜	qìng xián zòu huá yè
+慶雲頂	qìng yún dǐng
+瓊璣野	qióng jī yě
+穹境示現之夜	qióng jìng shì xiàn zhī yè
+窮寇猛追	qióng kòu měng zhuī
+琼斯	qióng sī
+瓊玉果湯	qióng yù guǒ tāng
+丘爾德里克	qiū ěr dé lǐ kè
+丘爾卡圖林	qiū ěr kǎ tú lín
+秋分山	qiū fēn shān
+秋分山東側	qiū fēn shān dōng cè
+秋分山西側	qiū fēn shān xī cè
+秋津森夜試膽會	qiū jīn sēn yè shì dǎn huì
+秋津羽球二重夢	qiū jīn yǔ qiú èr chóng mèng
+丘林	qiū lín
+秋暮之炎	qiū mù zhī yán
+丘丘暴徒	qiū qiū bào tú
+丘丘風行遊俠	qiū qiū fēng xíng yóu xiá
+丘丘雷兜王	qiū qiū léi dōu wáng
+丘丘人	qiū qiū rén
+丘丘人的一小步	qiū qiū rén de yī xiǎo bù
+丘丘薩滿	qiū qiū sà mǎn
+丘丘霜鎧王	qiū qiū shuāng kǎi wáng
+丘丘水行遊俠	qiū qiū shuǐ xíng yóu xiá
+丘丘王	qiū qiū wáng
+丘丘巖盔王	qiū qiū yán kuī wáng
+丘丘遊俠	qiū qiū yóu xiá
+丘丘語詩歌試作	qiū qiū yǔ shī gē shì zuò
+秋絨鴨	qiū róng yā
+秋沙錢湯	qiū shā qián tāng
+秋特切娃	qiū tè qiè wá
+秋野防災記	qiū yě fáng zāi jì
+秋月	qiū yuè
+球球	qiú qiú
+球球章魚	qiú qiú zhāng yú
+求學漫漫路	qiú xué màn màn lù
+曲徑通幽之處	qū jìng tōng yōu zhī chù
+麴生酌微夢	qū shēng zhuó wēi mèng
+管道聯絡人	qú dào lián luò rén
+拳力鬥技	quán lì dòu jì
+拳力鬥技場	quán lì dòu jì chǎng
+權能	quán néng
+全能美食隊	quán néng měi shí duì
+全能美食隊·吃飽的重要性	quán néng měi shí duì chī bǎo de zhòng yào xìng
+全能美食隊·廚道的極意	quán néng měi shí duì chú dào de jí yì
+全能美食隊·美食小問答	quán néng měi shí duì měi shí xiǎo wèn dá
+全能美食隊·烹飪對決	quán néng měi shí duì pēng rèn duì jué
+全能美食隊·收束	quán néng měi shí duì shōu shù
+全能美食隊·尋食之旅	quán néng měi shí duì xún shí zhī lǚ
+全能美食隊·職責之內	quán néng měi shí duì zhí zé zhī nèi
+泉有重噴日	quán yǒu zhòng pēn rì
+權杖廳	quán zhàng tīng
+泉之境	quán zhī jìng
+卻砂木	què shā mù
+卻之	què zhī
+群山的影子	qún shān de yǐng zi
+群玉閣	qún yù gé
+燃爆木	rán bào mù
+燃燒	rán shāo
+燃素	rán sù
+燃素開採研究所	rán sù kāi cǎi yán jiū suǒ
+燃素蜜蟲	rán sù mì chóng
+燃願瑪瑙	rán yuàn mǎ nǎo
+燃願瑪瑙斷片	rán yuàn mǎ nǎo duàn piàn
+燃願瑪瑙塊	rán yuàn mǎ nǎo kuài
+燃願瑪瑙碎屑	rán yuàn mǎ nǎo suì xiè
+染境	rǎn jìng
+染血的黑之羽	rǎn xuè de hēi zhī yǔ
+染血的騎士道	rǎn xuè de qí shì dào
+染血的騎士之杯	rǎn xuè de qí shì zhī bēi
+染血的鐵假面	rǎn xuè de tiě jiǎ miàn
+染血的鐵之心	rǎn xuè de tiě zhī xīn
+穰穰瑞雪糕	ráng ráng ruì xuě gāo
+若陀龍王	rě tuó lóng wáng
+熱誠之火	rè chéng zhī huǒ
+熱鬥模式	rè dòu mó shì
+熱乎乎的鰭遊	rè hū hū de qí yóu
+熱舞樂臺	rè wǔ lè tái
+熱源	rè yuán
+人間百態	rén jiān bǎi tài
+人生的波峰與波谷	rén shēng de bō fēng yǔ bō gǔ
+忍冬之果	rěn dōng zhī guǒ
+忍冬之樹	rěn dōng zhī shù
+刃連島	rèn lián dǎo
+日輪與菅名山	rì lún yǔ jiān míng shān
+日落鯛魚燒	rì luò diāo yú shāo
+日落果	rì luò guǒ
+日落莓莓茶	rì luò méi méi chá
+日月前事	rì yuè qián shì
+茸茸城堡大喵險	rōng rōng chéng bǎo dà miāo xiǎn
+茸茸獾	rōng rōng huān
+茸蕈窟	rōng xùn kū
+榮光之風	róng guāng zhī fēng
+榮花競捷之爭	róng huā jìng jié zhī zhēng
+榮花演武	róng huā yǎn wǔ
+榮花與炎日之途	róng huā yǔ yán rì zhī tú
+融化	róng huà
+熔燬之刻	róng huǐ zhī kè
+絨絨大王花	róng róng dà wáng huā
+溶水域	róng shuǐ yù
+熔鐵的孤塞	róng tiě de gū sāi
+熔岩輝龍像	róng yán huī lóng xiàng
+熔岩遊像·流燃體	róng yán yóu xiàng liú rán tǐ
+熔岩遊像·蝕土者	róng yán yóu xiàng shí tǔ zhě
+絨翼龍	róng yì lóng
+絨翼龍武士·長空明焰	róng yì lóng wǔ shì cháng kōng míng yàn
+絨翼龍武士·膛星之錘	róng yì lóng wǔ shì táng xīng zhī chuí
+榮譽騎士	róng yù qí shì
+榮譽騎士哥哥	róng yù qí shì gē gē
+榮譽騎士姐姐	róng yù qí shì jiě jiě
+柔燈港	róu dēng gǎng
+柔燈鈴	róu dēng líng
+柔燈輓歌	róu dēng wǎn gē
+柔柔小章	róu róu xiǎo zhāng
+柔柔羊	róu róu yáng
+肉醬千層麵	ròu jiàng qiān céng miàn
+肉龍掌	ròu lóng zhǎng
+肉滿滿壽司	ròu mǎn mǎn shòu sī
+肉末釀豆腐	ròu mò niàng dòu fǔ
+肉肉烤蘑菇披薩	ròu ròu kǎo mó gū pī sà
+肉肉盛宴餐	ròu ròu shèng yàn cān
+肉餡黑麥包	ròu xiàn hēi mài bāo
+如伴雷電	rú bàn léi diàn
+蠕蟲假餌	rú chóng jiǎ ěr
+如逢露水	rú féng lù shuǐ
+茹果食補大調查	rú guǒ shí bǔ dà diào yán
+如見泡影	rú jiàn pào yǐng
+茹拉廖夫	rú lā liào fū
+如雷的盛怒	rú léi de shèng nù
+如迷宮囚禁她的奴僕	rú mí gōng qiú jìn tā de nú pú
+如入幻夢	rú rù huàn mèng
+如汐歌幽訴之地	rú xī gē yōu sù zhī dì
+如意鬥彩	rú yì dòu cǎi
+如意祝柬	rú yì zhù jiǎn
+軟蝟獸	ruǎn wèi shòu
+瑞安維爾	ruì ān wéi ěr
+銳利的箭簇	ruì lì de jiàn cù
+瑞獸歡躍	ruì shòu huān yuè
+若雷結界	ruò léi jié jiè
+若雷石	ruò léi shí
+若娜瓦	ruò nà wǎ
+若你遺忘夢的入口	ruò nǐ yí wàng mèng de rù kǒu
+若水	ruò shuǐ
+若我們再次相見	ruò wǒ men zài cì xiāng jiàn
+若心	ruò xīn
+若竹煮	ruò zhú zhǔ
+若紫	ruò zǐ
+撒亞贊鐸	sā yà zàn duó
+薩巴桑炸角	sà bā sāng zhà jiǎo
+薩博蘭	sà bó lán
+薩爾特科夫	sà ěr tè kē fū
+薩爾沃夫	sà ěr wò fū
+薩法諾夫	sà fǎ nuò fū
+薩夫羅夫	sà fū luó fū
+薩赫哈蒂	sà hè hā dì
+薩基	sà jī
+薩林	sà lín
+薩瑪琳娜	sà mǎ lín nà
+薩梅爾	sà méi ěr
+薩米爾	sà mǐ ěr
+薩米爾卡	sà mǐ ěr kǎ
+薩齊因	sà qí yīn
+薩莎	sà shā
+薩塔賈卡	sà tǎ jiǎ kǎ
+薩瓦	sà wǎ
+薩維利	sà wéi lì
+薩維特	sà wéi tè
+薩伊德	sà yì dé
+塞德娜	sāi dé nà
+塞雷達	sāi léi dá
+塞琉斯	sāi liú sī
+塞洛海原	sāi luò hǎi yuán
+塞薩爾	sāi sà ěr
+塞塔蕾	sāi tǎ lěi
+塞西莉亞花	sāi xī lì yà huā
+塞西莉亞苗圃	sāi xī lì yà miáo pǔ
+賽巴斯	sài bā sī
+賽達菲	sài dá fēi
+賽路吉	sài lù jí
+賽諾	sài nuò
+賽索斯	sài suǒ sī
+三彩糰子	sān cǎi tuán zi
+三乘種子	sān chéng zhǒng zi
+三川花祭	sān chuān huā jì
+三川遊藝綺夢譚	sān chuān yóu yì qǐ mèng tán
+三奉行	sān fèng xíng
+三河茜	sān hé qiàn
+三界路饗祭	sān jiè lù xiǎng jì
+叄零式·便攜營養袋	sān líng shì biàn xié yíng yǎng dài
+三色檔案	sān sè dàng àn
+三十人團	sān shí rén tuán
+三田	sān tián
+三碗不過港	sān wǎn bù guò gǎng
+三相眾物	sān xiāng zhòng wù
+三眼五顯仙人	sān yǎn wǔ xiǎn xiān rén
+三隅道大演武	sān yú dào dà yǎn wǔ
+三月女神	sān yuè nǚ shén
+散兵	sǎn bīng
+傘蓋的廕庇	sǎn gài de yīn bì
+傘雀	sǎn què
+散失的草神瞳	sàn shī de cǎo shén tóng
+散失的風神瞳	sàn shī de fēng shén tóng
+散失的火神瞳	sàn shī de huǒ shén tóng
+散失的雷神瞳	sàn shī de léi shén tóng
+散失的水神瞳	sàn shī de shuǐ shén tóng
+散失的岩神瞳	sàn shī de yán shén tóng
+散失的月神瞳	sàn shī de yuè shén tóng
+散於晨霧的月芒	sàn yú chén wù de yuè máng
+桑多涅	sāng duō niè
+桑哈傑	sāng hā jié
+桑哈傑·康波雷	sāng hā jié kāng bō léi
+桑娜妲	sāng nà dá
+桑尼	sāng ní
+瑟雷恩	sè léi ēn
+瑟米安	sè mǐ ān
+瑟琪	sè qí
+森林書	sēn lín shū
+森林王器	sēn lín wáng qì
+森鬱花繁之翼	sēn yù huā fán zhī yì
+莎邦之息	shā bāng zhī xī
+沙蟲	shā chóng
+沙蟲隧道	shā chóng suì dào
+莎茨卡婭	shā cí kǎ yà
+沙爾·芬德尼爾	shā ěr fēn dé ní ěr
+莎凡娜	shā fán nà
+莎戈娃	shā gē wá
+莎赫斯卡婭	shā hè sī kǎ yà
+沙基爾	shā jī ěr
+莎拉	shā lā
+莎萊卡	shā lái kǎ
+莎蘭樹	shā lán shù
+砂流之庭	shā liú zhī tíng
+沙龍成員	shā lóng chéng yuán
+沙漏之章	shā lòu zhī zhāng
+莎洛娃	shā luò wá
+沙漠子民	shā mò zi mín
+杉木	shā mù
+莎尼科娃	shā ní kē wá
+莎普林娜	shā pǔ lín nà
+莎莎	shā shā
+鯊鯊衝浪板	shā shā chōng làng bǎn
+沙上花	shā shàng huā
+砂上樓閣	shā shàng lóu gé
+沙上樓閣史話	shā shàng lóu gé shǐ huà
+砂糖	shā táng
+沙扎曼·呼瑪伊	shā zhā màn hū mǎ yī
+沙之眼	shā zhī yǎn
+沙脂蛹	shā zhī yǒng
+沙中故里	shā zhōng gù lǐ
+沙中花	shā zhōng huā
+沙中偉賢的對答	shā zhōng wěi xián de duì dá
+紗中幽蘭	shā zhōng yōu lán
+山城健太	shān chéng jiàn tài
+山風的荊冕	shān fēng de jīng miǎn
+山海八所巡禮	shān hǎi bā suǒ xún lǐ
+珊瑚	shān hú
+珊瑚蝶	shān hú dié
+珊瑚宮	shān hú gōng
+珊瑚宮記	shān hú gōng jì
+珊瑚宮心海	shān hú gōng xīn hǎi
+珊瑚真珠	shān hú zhēn zhū
+山脊守望	shān jí shǒu wàng
+山家燒	shān jiā shāo
+山藍琵鷺	shān lán pí lù
+山脈的橫裂	shān mài de héng liè
+山上	shān shàng
+山田	shān tián
+山王	shān wáng
+山王長牙	shān wáng zhǎng yá
+山下	shān xià
+山有林豬粗嗅花	shān yǒu lín zhū cū xiù huā
+山珍涼滷麵	shān zhēn liáng lǔ miàn
+山珍熱滷麵	shān zhēn rè lǔ miàn
+山中之物	shān zhōng zhī wù
+閃亮的鬥士們登場	shǎn liàng de dòu shì men dēng cháng
+閃閃禮蛋·飛瀾鯊鯊	shǎn shǎn lǐ dàn fēi lán shā shā
+閃閃禮蛋·菲耶蒂娜	shǎn shǎn lǐ dàn fēi yé dì nà
+閃閃禮蛋·山之血	shǎn shǎn lǐ dàn shān zhī xuè
+閃閃禮蛋·聖龍君臨	shǎn shǎn lǐ dàn shèng lóng jūn lín
+閃閃禮蛋·太陽的轟鳴	shǎn shǎn lǐ dàn tài yáng de hōng míng
+閃閃禮蛋·獻給小酒杯	shǎn shǎn lǐ dàn xiàn gěi xiǎo jiǔ bēi
+閃耀協奏	shǎn yào xié zòu
+善惡的赫瓦雷納	shàn è de hè wǎ léi nà
+善後工作	shàn hòu gōng zuò
+善見地	shàn jiàn dì
+善良促銷	shàn liáng cù xiāo
+膳食均衡餐	shàn shí jūn héng cān
+傷害	shāng hài
+上風蝕地	shàng fēng shí dì
+上杉	shàng shān
+尚未結束的故事	shàng wèi jié shù de gù shì
+梢	shāo
+韶光撫月	sháo guāng fǔ yuè
+少女	shào nǚ
+少女苦短的良辰	shào nǚ kǔ duǎn de liáng chén
+少女連環失蹤案	shào nǚ lián huán shī zōng àn
+少女片刻的閒暇	shào nǚ piàn kè de xián xiá
+少女飄搖的思念	shào nǚ piāo yáo de sī niàn
+少女易逝的芳顏	shào nǚ yì shì de fāng yán
+蛇腸之道	shé cháng zhī dào
+蛇骨礦洞	shé gǔ kuàng dòng
+蛇神之首	shé shén zhī shǒu
+蛇心的叩問	shé xīn de kòu wèn
+蛇心之地	shé xīn zhī dì
+捨身步道	shě shēn bù dào
+捨身陷坑	shě shēn xiàn kēng
+社奉行	shè fèng xíng
+射手丘丘人	shè shǒu qiū qiū rén
+射術反應戰	shè shù fǎn yìng zhàn
+赦罪	shè zuì
+深黯釣客	shēn àn diào kè
+深黯魘語之主	shēn àn yǎn yǔ zhī zhǔ
+深潮的餘響	shēn cháo de yú xiǎng
+深赤之石	shēn chì zhī shí
+深古瞭望所	shēn gǔ liào wàng suǒ
+深谷之劍·柯塔娜	shēn gǔ zhī jiàn kē tǎ nà
+深谷之劍·繆格雷	shēn gǔ zhī jiàn móu gé léi
+深海龍蜥	shēn hǎi lóng xī
+深海龍蜥·齧冰	shēn hǎi lóng xī niè bīng
+深海龍蜥·吞雷	shēn hǎi lóng xī tūn léi
+深海龍蜥·原種	shēn hǎi lóng xī yuán zhǒng
+深海龍蜥之群	shēn hǎi lóng xī zhī qún
+深海舌鮃魚	shēn hǎi shé píng yú
+深海髓礦	shēn hǎi suǐ kuàng
+申鶴	shēn hè
+身後事·歸於山中	shēn hòu shì guī yú shān zhōng
+身後事·銅雀之跡	shēn hòu shì tóng què zhī jì
+身後事·諸事平安	shēn hòu shì zhū shì píng ān
+深境迴廊	shēn jìng huí láng
+深境螺旋	shēn jìng luó xuán
+深廊終曲	shēn láng zhōng qū
+深林的記憶	shēn lín de jì yì
+莘露的贈禮	shēn lù de zèng lǐ
+深秘聖物匣	shēn mì shèng wù xiá
+深秘院	shēn mì yuàn
+深泥奇譚	shēn ní qí tán
+深潛鬥士急流魚	shēn qián dòu shì jí liú yú
+申請加入	shēn qǐng jiā rù
+紳士犬	shēn shì quǎn
+深邃糾纏的凝視	shēn suì jiū chán de níng shì
+深邃摹結株	shēn suì mó jié zhū
+深邃擬覆葉	shēn suì nǐ fù yè
+伸縮風蕈獸	shēn suō fēng xùn shòu
+伸縮火蕈獸	shēn suō huǒ xùn shòu
+伸縮巖蕈獸	shēn suō yán xùn shòu
+深淵法師	shēn yuān fǎ shī
+深淵教團	shēn yuān jiào tuán
+深淵使徒·激流	shēn yuān shǐ tú jī liú
+深淵使徒·霜落	shēn yuān shǐ tú shuāng luò
+深淵詠者·淵火	shēn yuān yǒng zhě yuān huǒ
+深淵詠者·紫電	shēn yuān yǒng zhě zǐ diàn
+深罪浸禮者	shēn zuì jìn lǐ zhě
+神工天巧	shén gōng tiān qiǎo
+神工天巧·寶錄之章	shén gōng tiān qiǎo bǎo lù zhī zhāng
+神合秘煙的啟示	shén hé mì yān de qǐ shì
+神合秘煙的思緒	shén hé mì yān de sī xù
+神合秘煙的預感	shén hé mì yān de yù gǎn
+神合秘煙的徵兆	shén hé mì yān de zhēng zhào
+神樂之真意	shén lè zhī zhēn yì
+神里家	shén lǐ jiā
+神里家家政官	shén lǐ jiā jiā zhèng guān
+神里綾華	shén lǐ líng huá
+神里綾人	shén lǐ líng rén
+神里屋敷	shén lǐ wū fū
+什梅利娃	shén méi lì wá
+神秘的核心	shén mì de hé xīn
+神秘的肉	shén mì de ròu
+神秘的書頁	shén mì de shū yè
+神秘武學的召喚	shén mì wǔ xué de zhào huàn
+神明的視線	shén míng de shì xiàn
+神明罐裝知識	shén míng guàn zhuāng zhī shí
+神女劈觀	shén nǚ pī guān
+神奇的沉浮球	shén qí de chén fú qiú
+神奇的霍普金斯	shén qí de huò pǔ jīn sī
+神棄殿閣	shén qì diàn gé
+神社大掃除	shén shè dà sǎo chú
+神射手之誓	shén shè shǒu zhī shì
+神守柏之章	shén shǒu bǎi zhī zhāng
+神王之遺	shén wáng zhī yí
+神無冢	shén wú zhǒng
+神像的恩澤	shén xiàng de ēn zé
+神櫻	shén yīng
+神櫻大祓	shén yīng dà fú
+神輿之轡	shén yú zhī pèi
+神之心	shén zhī xīn
+神之眼	shén zhī yǎn
+神鑄賦形	shén zhù fù xíng
+審美力批判·美學原理批判	shěn měi lì pī pàn měi xué yuán lǐ pī pàn
+審美力批判·實踐創作批判	shěn měi lì pī pàn shí jiàn chuàng zuò pī pàn
+審美力批判·自我批判	shěn měi lì pī pàn zì wǒ pī pàn
+審判	shěn pàn
+審判的晚宴	shěn pàn de wǎn yàn
+審判火焰菇	shěn pàn huǒ yàn gū
+審議之庭	shěn yì zhī tíng
+蜃景祭場	shèn jǐng jì chǎng
+蜃樓之獲	shèn lóu zhī huò
+生不出的花	shēng bù chū de huā
+生存的方式	shēng cún de fāng shì
+昇華之后	shēng huá zhī hòu
+升空儀式	shēng kōng yí shì
+升煉研巧萬策金	shēng liàn yán qiǎo wàn cè jīn
+生命萬歳	shēng mìng wàn suì
+生命之殿	shēng mìng zhī diàn
+生命之契	shēng mìng zhī qì
+生棲樹沼	shēng qī shù zhǎo
+生日快樂	shēng rì kuài lè
+生肉塔塔	shēng ròu tǎ tǎ
+聲望任務	shēng wàng rèn wù
+升揚樣本·騎士	shēng yáng yàng běn qí shì
+升揚樣本·王族	shēng yáng yàng běn wáng zú
+升揚樣本·戰車	shēng yáng yàng běn zhàn chē
+昇揚之王	shēng yáng zhī wáng
+生長碧翡	shēng zhǎng bì fěi
+生長碧翡斷片	shēng zhǎng bì fěi duàn piàn
+生長碧翡塊	shēng zhǎng bì fěi kuài
+生長碧翡碎屑	shēng zhǎng bì fěi suì xiè
+生長天地之蕨草	shēng zhǎng tiān dì zhī jué cǎo
+生之花	shēng zhī huā
+生之火光	shēng zhī huǒ guāng
+生之執政	shēng zhī zhí zhèng
+生之燭	shēng zhī zhú
+盛典與慧業	shèng diǎn yǔ huì yè
+聖殿的一日春秋	shèng diàn de yī rì chūn qiū
+勝過白銀與精金	shèng guò bái yín yǔ jīng jīn
+聖骸赤鷲	shèng hái chì jiù
+聖骸毒蠍	shèng hái dú xiē
+聖骸飛蛇	shèng hái fēi shé
+聖骸角鱷	shèng hái jiǎo è
+聖骸獸	shèng hái shòu
+聖骸牙獸	shèng hái yá shòu
+聖火競技場	shèng huǒ jìng jì chǎng
+聖火競技場·楚汶市集	shèng huǒ jìng jì chǎng chǔ wèn shì jí
+聖火競技場·帕克斯神廟	shèng huǒ jìng jì chǎng pà kè sī shén miào
+聖潔之花	shèng jié zhī huā
+聖金蟲	shèng jīn chóng
+盛露廳	shèng lù tīng
+盛世太平	shèng shì tài píng
+聖樹	shèng shù
+聖物	shèng wù
+聖顯稜柱	shèng xiǎn léng zhù
+聖顯廳	shèng xiǎn tīng
+聖顯之鑰	shèng xiǎn zhī yào
+聖夜旅織	shèng yè lǚ zhī
+聖遺物	shèng yí wù
+聖章石	shèng zhāng shí
+獅獒護衛	shī áo hù wèi
+失而復得者一同歡喜	shī ér fù de zhě yī tóng huān xǐ
+失光塊骨	shī guāng kuài gǔ
+失活菌核	shī huó jūn hé
+施拉姆	shī lā mǔ
+失落的苗圃	shī luò de miáo pǔ
+失落的月庭	shī luò de yuè tíng
+失夢的國土	shī mèng de guó tǔ
+失夢的苗圃	shī mèng de miáo pǔ
+施芮婭	shī ruì yà
+失色的焰劍	shī sè de yàn jiàn
+獅牙鬥士的枷鎖	shī yá dòu shì de jiā suǒ
+獅牙鬥士的理想	shī yá dòu shì de lǐ xiǎng
+獅牙鬥士的鐐銬	shī yá dòu shì de liào kào
+獅牙鬥士的鐵鏈	shī yá dòu shì de tiě liàn
+獅牙輝影疾鬥	shī yá huī yǐng jí dòu
+獅子奮迅	shī zi fèn xùn
+識藏日	shí cáng rì
+時常於水波之下	shí cháng yú shuǐ bō zhī xià
+石墩兒	shí dūn ér
+石化的骨片	shí huà de gǔ piàn
+拾慧鑄熔	shí huì zhù róng
+石火墜隕處	shí huǒ zhuì yǔn chù
+時間之執政	shí jiān zhī zhí zhèng
+什錦炒麵	shí jǐn chǎo miàn
+食蓮者	shí lián zhě
+石榴	shí liú
+十六倍曼陀草	shí liù bèi màn tuó cǎo
+石門	shí mén
+蝕滅的鱗羽	shí miè de lín yǔ
+蝕滅的靈犀	shí miè de líng xī
+蝕滅的陽焰	shí miè de yáng yàn
+蝕滅的源焰之主	shí miè de yuán yàn zhī zhǔ
+石珀	shí pò
+石頭	shí tou
+時限二十四小時	shí xiàn èr shí sì xiǎo shí
+食巖之罰	shí yán zhī fá
+食鹽之罰	shí yán zhī fá
+實驗性場力發生裝置	shí yàn xìng chǎng lì fā shēng zhuāng zhì
+時與風	shí yǔ fēng
+時與風的故事	shí yǔ fēng de gù shì
+食與學	shí yǔ xué
+時之沙	shí zhī shā
+拾枝者	shí zhī zhě
+識主	shí zhǔ
+時裝秀	shí zhuāng xiù
+十字鈴蘭秘寶	shí zì líng lán mì bǎo
+十字鈴蘭學會	shí zì líng lán xué huì
+史蒂文斯	shǐ dì wén sī
+始基礦	shǐ jī kuàng
+始基力	shǐ jī lì
+史萊姆	shǐ lái mǔ
+史萊姆凝液	shǐ lái mǔ níng yè
+史萊姆清	shǐ lái mǔ qīng
+史萊姆原漿	shǐ lái mǔ yuán jiāng
+矢田幸喜	shǐ tián xìng xǐ
+式大將	shì dà jiàng
+士官的徽記	shì guān de huī jì
+事件牌	shì jiàn pái
+世界等級	shì jiè děng jí
+世界任務	shì jiè rèn wù
+世界式	shì jiè shì
+世界樹	shì jiè shù
+飾金胸花	shì jīn xiōng huā
+飾金之夢	shì jīn zhī mèng
+市井雜煮	shì jǐng zá zhǔ
+嗜雷·獸境獵犬	shì léi shòu jìng liè quǎn
+嗜雷·獸境幼獸	shì léi shòu jìng yòu shòu
+飾貓之法	shì māo zhī fǎ
+勢能球	shì néng qiú
+飾鐵之花	shì tiě zhī huā
+誓言岬	shì yán jiǎ
+嗜巖·獸境獵犬	shì yán shòu jìng liè quǎn
+嗜巖·獸境幼獸	shì yán shòu jìng yòu shòu
+試驗型超燃燈	shì yàn xíng chāo rán dēng
+事猶未了	shì yóu wèi liǎo
+試作澹月	shì zuò dàn yuè
+試作古華	shì zuò gǔ huá
+試作金珀	shì zuò jīn pò
+試作星鐮	shì zuò xīng lián
+試作斬岩	shì zuò zhǎn yán
+守村人	shǒu cūn rén
+手島	shǒu dǎo
+守候之翼	shǒu hòu zhī yì
+守護的增殖生命體	shǒu hù de zēng zhí shēng mìng tǐ
+守護之心	shǒu hù zhī xīn
+守誓者的聖所	shǒu shì zhě de shèng suǒ
+守望者·堕天	shǒu wàng zhě duò tiān
+首席鍊金術士	shǒu xí liàn jīn shù shì
+守獄犬之章	shǒu yù quǎn zhī zhāng
+獸	shòu
+獸骨拉麵	shòu gǔ lā miàn
+獸怪	shòu guài
+獸怪捷掠者	shòu guài jié lüè zhě
+獸怪瞄擊者	shòu guài miáo jī zhě
+獸怪敲打者	shòu guài qiāo dǎ zhě
+獸怪投擲者	shòu guài tóu zhì zhě
+售後服務	shòu hòu fú wù
+獸境的裂隙	shòu jìng de liè xì
+獸境獵犬	shòu jìng liè quǎn
+獸境王器	shòu jìng wáng qì
+獸境幼獸	shòu jìng yòu shòu
+獸境之狼	shòu jìng zhī láng
+狩獵陷阱	shòu liè xiàn jǐng
+獸米香香	shòu mǐ xiāng xiāng
+獸肉	shòu ròu
+獸肉薄荷卷	shòu ròu bò hé juǎn
+獸肉旋風	shòu ròu xuán fēng
+狩野	shòu yě
+狩夜者戰爭	shòu yè zhě zhàn zhēng
+獸有失蹄	shòu yǒu shī tí
+受祝所縛之印	shòu zhù suǒ fù zhī yìn
+蔬菜罐罐湯	shū cài guàn guàn tāng
+舒茨	shū cí
+舒當	shū dāng
+書抵萬金	shū dǐ wàn jīn
+舒金娜	shū jīn nà
+淑女犬	shū nǚ quǎn
+淑女的邀	shū nǚ zhī yāo
+殊形之龍參尋戰記	shū xíng zhī lóng cān xún zhàn jì
+淑之	shū zhī
+熟練度	shú liàn dù
+熟能生巧	shú néng shēng qiǎo
+熟是生非	shú shì shēng fēi
+曙光餐廳	shǔ guāng cān tīng
+曙光車站	shǔ guāng chē zhàn
+曙光的一縷	shǔ guāng de yī lǚ
+曙紅即興詩	shǔ hóng jí xìng shī
+樹莓	shù méi
+樹莓水饅頭	shù méi shuǐ mán tou
+樹王聖體菇	shù wáng shèng tǐ gū
+戍望謠歌	shù wàng yáo gē
+樹下研討會	shù xià yán tǎo huì
+樹妖	shù yāo
+樹蔭下的虹彩	shù yīn xià de hóng cǎi
+漱玉	shù yù
+漱玉工奇鬥蟲大玄境	shù yù gōng qí dòu chóng dà xuán jìng
+恕筠	shù yún
+雙果捲	shuāng guǒ juǎn
+雙果清露	shuāng guǒ qīng lù
+雙輝長翎䴉	shuāng huī zhǎng líng huán
+霜殛寒峰	shuāng jí hán fēng
+雙角的花冠	shuāng jiǎo de huā guān
+霜結的誓金枝	shuāng jié de shì jīn zhī
+霜劫精油	shuāng jié jīng yóu
+霜精	shuāng jīng
+霜精的村落	shuāng jīng de cūn luò
+霜鐫的執憑	shuāng juān de zhí píng
+霜凝的機樞	shuāng níng de jī shū
+霜鰭鯨	shuāng qí jīng
+雙生妖精騎士·安潔莉卡	shuāng shēng yāo jīng qí shì ān jié lì kǎ
+雙生妖精騎士·彌多洛	shuāng shēng yāo jīng qí shì mí duō luò
+雙手劍	shuāng shǒu jiàn
+雙雙島	shuāng shuāng dǎo
+霜仙花	shuāng xiān huā
+霜雪誓約	shuāng xuě shì yuē
+雙葉	shuāng yè
+霜夜的殘照	shuāng yè de cán zhào
+霜夜的煌榮	shuāng yè de huáng róng
+霜夜的柔輝	shuāng yè de róu huī
+霜夜巡天靈主	shuāng yè xún tiān líng zhǔ
+霜役人	shuāng yì rén
+霜月	shuāng yuè
+霜月之坊	shuāng yuè zhī fāng
+霜月之子	shuāng yuè zhī zi
+霜盞花	shuāng zhǎn huā
+水底的日子	shuǐ dǐ de rì zi
+水晶蝶	shuǐ jīng dié
+水晶浮游花	shuǐ jīng fú yóu huā
+水晶浮游平臺	shuǐ jīng fú yóu píng tái
+水晶塊	shuǐ jīng kuài
+水晶稜鏡	shuǐ jīng léng jìng
+水晶蝦	shuǐ jīng xiā
+水晶宴	shuǐ jīng yàn
+水量偵測晶體	shuǐ liàng zhēn cè jīng tǐ
+水炮	shuǐ pào
+水泡陣地	shuǐ pào zhèn dì
+水漂浮靈	shuǐ piāo fú líng
+水丘丘薩滿	shuǐ qiū qiū sà mǎn
+水色潮痕	shuǐ sè cháo hén
+水深淵法師	shuǐ shēn yuān fǎ shī
+水神	shuǐ shén
+水神瞳共鳴石	shuǐ shén tóng gòng míng shí
+水史萊姆	shuǐ shǐ lái mǔ
+水天叢林	shuǐ tiān cóng lín
+水仙的安	shuǐ xiān de ān
+水仙的追跡	shuǐ xiān de zhuī jì
+水仙十字結社	shuǐ xiān shí zì jié shè
+水仙十字院	shuǐ xiān shí zì yuàn
+水仙十字之劍	shuǐ xiān shí zì zhī jiàn
+水仙之夢	shuǐ xiān zhī mèng
+水鄉肉凍	shuǐ xiāng ròu dòng
+水形幻靈	shuǐ xíng huàn líng
+水形幻人	shuǐ xíng huàn rén
+水螢	shuǐ yíng
+水月池	shuǐ yuè chí
+水月俠行記	shuǐ yuè xiá xíng jì
+水之核	shuǐ zhī hé
+水之尋寶羅盤	shuǐ zhī xún bǎo luó pán
+水之印	shuǐ zhī yìn
+水中耐力	shuǐ zhōng nài lì
+水種子	shuǐ zhǒng zi
+水煮黑背鱸	shuǐ zhǔ hēi bèi lú
+睡蓮之章	shuì lián zhī zhāng
+睡前故事	shuì qián gù shì
+順吉	shùn jí
+瞬影旅集	shùn yǐng lǚ jí
+鑠石之丘	shuò shí zhī qiū
+斯巴達克	sī bā dá kè
+斯偑蘭扎	sī fēng lán zhā
+斯嘉莉	sī jiā lì
+斯捷潘	sī jié pān
+斯捷潘尼揚	sī jié pān ní yáng
+斯卡拉姆齊	sī kǎ lā mǔ qí
+斯科爾娜婭	sī kē ěr nà yà
+絲柯克	sī kē kè
+斯克弗努格	sī kè fú nǔ gé
+斯庫拉	sī kù lā
+斯露莎	sī lù shā
+斯露莎大人	sī lù shā dà rén
+斯米爾諾夫	sī mǐ ěr nuò fū
+斯米爾諾娃	sī mǐ ěr nuò wá
+斯彭西安號	sī péng xī ān hào
+絲切鋏之章	sī qiè jiá zhī zhāng
+司頌之章	sī sòng zhī zhāng
+斯塔杜歐	sī tǎ dù ōu
+斯坦利	sī tǎn lì
+斯特里諾夫	sī tè lǐ nuò fū
+斯特魯日娜	sī tè lǔ rì nà
+斯萬	sī wàn
+絲織之羽	sī zhī zhī yǔ
+死魂靈的夜曲	sǐ hún líng de yè qǔ
+死域	sǐ yù
+死域瘤	sǐ yù liú
+死域枝節	sǐ yù zhī jié
+死兆星號	sǐ zhào xīng hào
+死兆星級二號艦	sǐ zhào xīng jí èr hào jiàn
+死之羽	sǐ zhī yǔ
+死之執政	sǐ zhī zhí zhèng
+四處搗亂球	sì chù dǎo luàn qiú
+四方八方之網	sì fāng bā fāng zhī wǎng
+四方和平	sì fāng hé píng
+四風守護	sì fēng shǒu hù
+四風原典	sì fēng yuán diǎn
+四喜圓滿	sì xǐ yuán mǎn
+四葉草之章	sì yè cǎo zhī zhāng
+四葉印	sì yè yìn
+松本	sōng běn
+松川宗全	sōng chuān zōng quán
+松伽塔	sōng gā tǎ
+松果	sōng guǒ
+松籟響起之時	sōng lài xiǎng qǐ zhī shí
+松木	sōng mù
+松潘特利	sōng pān tè lì
+松珀香	sōng pò xiāng
+松茸釀肉卷	sōng rōng niàng ròu juǎn
+松鼠魚	sōng shǔ yú
+送給哥倫比婭的賀卡	sòng gěi gē lún bǐ yà de hè kǎ
+送給孩子們的禮物	sòng gěi hái zi men de lǐ wù
+送仙典儀	sòng xiān diǎn yí
+蘇爾特洛奇	sū ěr tè luò qí
+蘇二娘	sū èr niáng
+蘇法什	sū fǎ shén
+蘇赫拉布	sū hè lā bù
+蘇霍維赫	sū huò wéi hè
+蘇里科夫	sū lǐ kē fū
+蘇里奎	sū lǐ kuí
+蘇瑪克	sū mǎ kè
+蘇珊	sū shān
+蘇生之轡	sū shēng zhī pèi
+酥酥羊角包	sū sū yáng jiǎo bāo
+蘇圖拉	sū tú lā
+蘇西	sū xī
+素鮑魚	sù bào yú
+溯火而歸的終局	sù huǒ ér guī de zhōng jú
+溯流·大靈顯化身	sù liú dà líng xiǎn huà shēn
+溯流的變奏曲	sù liú de biàn zòu qǔ
+肅清邪物反擊戰	sù qīng xié wù fǎn jī zhàn
+速攝快鏡	sù shè kuài jìng
+素素凶凶鯊	sù sù xiōng xiōng shā
+宿雪桃紅	sù xuě táo hóng
+酸桔餌	suān jú ěr
+酸汁醃魚	suān zhī yān yú
+蒜香麵包棍	suàn xiāng miàn bāo gùn
+隨水而來的煩惱	suí shuǐ ér lái de fán nǎo
+碎鏈	suì liàn
+碎裂的積木礦窟	suì liè de jī mù kuàng kū
+碎石隙境原體	suì shí xì jìng yuán tǐ
+歲時之晷	suì shí zhī guǐ
+歲夜歡譁	suì yè huān huā
+索貝克	suǒ bèi kè
+索博列夫	suǒ bó liè fū
+索布列娃	suǒ bù liè wá
+索爾頓	suǒ ěr dùn
+索菲亞	suǒ fēi yà
+鎖國令	suǒ guó lìng
+索凱爾	suǒ kǎi ěr
+索拉雅	suǒ lā yǎ
+索林	suǒ lín
+索琳蒂絲	suǒ lín dì sī
+索洛維	suǒ luò wéi
+索鳥娜	suǒ niǎo nà
+索希	suǒ xī
+索西	suǒ xī
+她的宮殿正坍塌向風雪	tā de gōng diàn zhèng tān tā xiàng fēng xuě
+她的過去	tā de guò qù
+他們的童年	tā men de tóng nián
+他們的童年·好時光	tā men de tóng nián hǎo shí guāng
+他們的童年·某一篇章	tā men de tóng nián mǒu yī piān zhāng
+他們的童年·時光不等人	tā men de tóng nián shí guāng bù děng rén
+他們的童年·遊城記	tā men de tóng nián yóu chéng jì
+塔德菈	tǎ dé lā
+塔爾科	tǎ ěr kē
+塔爾諾	tǎ ěr nuò
+塔拉利欣	tǎ lā lì xīn
+塔拉內	tǎ lā nèi
+塔拉塔海谷	tǎ lā tǎ hǎi gǔ
+獺懶羊	tǎ lǎn yáng
+塔勒特	tǎ lēi tè
+塔里婭	tǎ lǐ yà
+塔利雅	tǎ lì yǎ
+塔列辛	tǎ liè xīn
+塔盧加	tǎ lú jiā
+塔羅夫	tǎ luó fū
+塔莫蕾	tǎ mò lěi
+塔尼特部族	tǎ ní tè bù zú
+塔尼特露營地	tǎ ní tè lù yíng dì
+塔佩茲尼科夫	tǎ pèi zī ní kē fū
+塔塞斯雜燴	tǎ sāi sī zá huì
+塔詩佳	tǎ shī jiā
+塔塔可	tǎ tǎ kě
+塔西婭	tǎ xī yà
+塔伊希婭	tǎ yī xī yà
+踏鞴砂	tà bèi shā
+踏鞴物語	tà bèi wù yǔ
+踏破礦賊結新緣	tà pò kuàng zéi jié xīn yuán
+苔骨荒原	tái gǔ huāng yuán
+臺上臺下	tái shàng tái xià
+太郎丸	tài láng wán
+太山府	tài shān fǔ
+太田太郎	tài tián tài láng
+太威儀盤	tài wēi yí pán
+太陽	tài yáng
+太陽蟹	tài yáng xiè
+太陽之子	tài yáng zhī zi
+貪食匿葉龍山王	tān shí nì yè lóng shān wáng
+探索度	tàn suǒ dù
+探索劍冢封印	tàn suǒ jiàn zhǒng fēng yìn
+探索派遣	tàn suǒ pài qiǎn
+探險家傑克的困境	tàn xiǎn jiā jié kè de kùn jìng
+探尋靈感	tàn xún líng gǎn
+探長	tàn zhǎng
+湯雯	tāng wén
+湯義剛	tāng yì gāng
+糖雕·愛諾	táng diāo ài nuò
+糖雕·菲林斯	táng diāo fēi lín sī
+糖雕·哥倫比婭	táng diāo gē lún bǐ yà
+糖雕·海崖鸚	táng diāo hǎi yá yīng
+糖雕·菈烏瑪	táng diāo lā wū mǎ
+糖雕·莉奈婭	táng diāo lì nài yà
+糖雕·凜角鹿	táng diāo lǐn jiǎo lù
+糖雕·奈芙爾	táng diāo nài fú ěr
+糖雕·帔髦獾	táng diāo pèi máo huān
+糖雕·雙輝長翎䴉	táng diāo shuāng huī zhǎng líng huán
+糖雕·霜鰭鯨	táng diāo shuāng qí jīng
+糖雕·雅珂達	táng diāo yǎ kē dá
+糖雕·葉洛亞	táng diāo yè luò yà
+糖雕·伊涅芙	táng diāo yī niè fú
+糖雕·月靈	táng diāo yuè líng
+唐杜爾烤雞	táng dù ěr kǎo jī
+唐娜	táng nà
+桃都	táo dōu
+桃椰子木	táo yē zi mù
+桃源逗留記	táo yuán dòu liú jì
+討伐懸賞	tǎo fá xuán shǎng
+討龍英傑譚	tǎo lóng yīng jié tán
+特阿墨	tè ā mò
+特別的御神籤	tè bié de yù shén qiān
+特定的道路	tè dìng de dào lù
+特爾克西	tè ěr kè xī
+特爾克西的奇幻歷險	tè ěr kè xī de qí huàn lì xiǎn
+特工祭刀	tè gōng jì dāo
+特拉波	tè lā bō
+特拉佐莉	tè lā zuǒ lì
+特雷斯	tè léi sī
+特立尼達	tè lì ní dá
+特魯寧	tè lǔ níng
+特羅皮娜	tè luó pí nà
+特馬喬	tè mǎ qiáo
+特納	tè nà
+特鳥茲特利	tè niǎo zī tè lì
+特諾奇茲托克	tè nuò qí zī tuō kè
+特諾切	tè nuò qiè
+特帕爾	tè pà ěr
+特殊分析變焦鏡頭	tè shū fēn xī biàn jiāo jìng tóu
+特殊料理	tè shū liào lǐ
+特瓦林	tè wǎ lín
+特轄地研究所	tè xiá dì yán jiū suǒ
+特許券	tè xǔ quàn
+特許食堂	tè xǔ shí táng
+特巡隊	tè xún duì
+特戰隊	tè zhàn duì
+藤兜砦	téng dōu zhài
+藤壺子彈	téng hú zǐ dàn
+藤人	téng rén
+騰蛇太元帥	téng shé tài yuán shuài
+提爾扎德	tí ěr zhā dé
+提克里蒂	tí kè lǐ dì
+緹拉	tí lā
+提米	tí mǐ
+提莫爾	tí mò ěr
+提納勒人	tí nà lēi rén
+提納里	tí nà lǐ
+提納裡師父	tí nà lǐ shī fù
+提神醒腦披薩	tí shén xǐng nǎo pī sà
+提提島	tí tí dǎo
+提提奇遇	tí tí qí yù
+提瓦特	tí wǎ tè
+提瓦特煎蛋	tí wǎ tè jiān dàn
+提瓦特焦蛋	tí wǎ tè jiāo dàn
+提瓦特憶冊	tí wǎ tè yì cè
+提瓦特憶畫	tí wǎ tè yì huà
+提瓦特憶畫·雪幕前事	tí wǎ tè yì huà xuě mù qián shì
+提瓦特遊覽指南	tí wǎ tè yóu lǎn zhǐ nán
+笹百合	tì bǎi hé
+薙草之稻光	tì cǎo zhī dào guāng
+笹野	tì yě
+天臂池	tiān bì chí
+天頂屋	tiān dǐng wū
+天賦	tiān fù
+天工峽	tiān gōng xiá
+天光的紡琴	tiān guāng de fǎng qín
+天衡山	tiān héng shān
+天火之冠	tiān huǒ zhī guān
+天空島	tiān kōng dǎo
+天空紀行	tiān kōng jì xíng
+天空之傲	tiān kōng zhī ào
+天空之脊	tiān kōng zhī jí
+天空之卷	tiān kōng zhī juǎn
+天空之琴	tiān kōng zhī qín
+天空之刃	tiān kōng zhī rèn
+天空之翼	tiān kōng zhī yì
+天狼之章	tiān láng zhī zhāng
+天領奉行	tiān lǐng fèng xíng
+天目鍛冶屋	tiān mù duàn yě wū
+天目流	tiān mù liú
+天目十五	tiān mù shí wǔ
+天目影打刀	tiān mù yǐng dǎ dāo
+天牛之章	tiān niú zhī zhāng
+天遒寶跡	tiān qiú bǎo jì
+天遒谷	tiān qiú gǔ
+天權	tiān quán
+天使的饋贈	tiān shǐ de kuì zèng
+天使海兔	tiān shǐ hǎi tù
+天叔	tiān shū
+天樞	tiān shū
+天樞肉	tiān shū ròu
+天隼之章	tiān sǔn zhī zhāng
+天堂	tiān táng
+天下人之章	tiān xià rén zhī zhāng
+天野	tiān yě
+天雲草實	tiān yún cǎo shí
+天雲峠	tiān yún qiǎ
+天之美賜	tiān zhī měi cì
+甜甜	tián tián
+甜甜花	tián tián huā
+甜甜花鱂	tián tián huā jiāng
+甜甜花釀雞	tián tián huā niàng jī
+田鐵嘴	tián tiě zuǐ
+甜蝦壽司	tián xiā shòu sī
+鐵蜂刺	tiě fēng cì
+鐵甲熔火帝皇	tiě jiǎ róng huǒ dì huáng
+鐵尖槍	tiě jiān qiāng
+鐵塊	tiě kuài
+鐵塊兒	tiě kuài ér
+鐵穆山	tiě mù shān
+鐵皮子爵	tiě pí zi jué
+鐵錢	tiě qián
+鐵鬚	tiě xū
+鐵亦無用	tiě yì wú yòng
+鐵影闊劍	tiě yǐng kuò jiàn
+鐵之助	tiě zhī zhù
+停擺之刻	tíng bǎi zhī kè
+廷區水道樞紐	tíng qū shuǐ dào shū niǔ
+婷婷	tíng tíng
+通路計劃	tōng lù jì huà
+童夢的切片	tóng mèng de qiē piàn
+銅雀	tóng què
+同澤之槍	tóng zé zhī qiāng
+統律之心	tǒng lǜ zhī xīn
+頭暈迴避術·改	tóu yūn huí bì shù gǎi
+投資券	tóu zī quàn
+突角龍	tū jiǎo lóng
+突角龍武士·破空轟動	tū jiǎo lóng wǔ shì pò kōng hōng dòng
+突角龍武士·追緝靈光	tū jiǎo lóng wǔ shì zhuī jī líng guāng
+突破	tū pò
+禿禿豆	tū tū dòu
+圖比昂裝置	tú bǐ áng zhuāng zhì
+圖達瑪	tú dá mǎ
+荼訶	tú hē
+荼訶落谷	tú hē luò gǔ
+荼訶之座	tú hē zhī zuò
+圖加林	tú jiā lín
+圖萊杜拉	tú lái dù lā
+圖萊杜拉的回憶	tú lái dù lā de huí yì
+圖娜卡	tú nà kǎ
+荼泥黑淵	tú ní hēi yuān
+圖尼娜	tú ní nà
+圖帕克	tú pà kè
+圖特	tú tè
+圖瓦哈克	tú wǎ hā kè
+圖形對抗實驗錄	tú xíng duì kàng shí yàn lù
+圖形樣本留影機	tú xíng yàng běn liú yǐng jī
+塗鴉留影機	tú yā liú yǐng jī
+圖伊佳	tú yī jiā
+土豆船	tǔ dòu chuán
+土門	tǔ mén
+兔兔伯爵	tù tù bó jué
+湍流疾行衝鋒賽	tuān liú jí xíng chōng fēng sài
+團結之魔法	tuán jié zhī mó fǎ
+團雀還會最可愛	tuán què hái huì zuì kě ài
+團團	tuán tuán
+團團月桂手牽手	tuán tuán yuè guì shǒu qiān shǒu
+糰子牛奶	tuán zi niú nǎi
+推數機	tuī shù jī
+褪色的劇場	tuì shǎi de jù chǎng
+褪色古堡	tuì shǎi gǔ bǎo
+褪色古堡的崩塌	tuì shǎi gǔ bǎo de bēng tā
+褪色紅綢	tuì shǎi hóng chóu
+吞金和蓄財	tūn jīn hé xù cái
+吞天之鯨·只角	tūn tiān zhī jīng zhǐ jiǎo
+吞星之鯨	tūn xīng zhī jīng
+吞羊巖	tūn yáng yán
+豚獸	tún shòu
+豚獸大王贈與的閃閃禮蛋	tún shòu dà wáng zèng yǔ de shǎn shǎn lǐ dàn
+托爾芬	tuō ěr fēn
+托爾戈夫	tuō ěr gē fū
+托爾特克	tuō ěr tè kè
+托克	tuō kè
+托馬	tuō mǎ
+托明娜	tuō míng nà
+託皮婭	tuō pí yà
+托奇特莉	tuō qí tè lì
+托薩利斯	tuō sà lì sī
+託泰克	tuō tài kè
+託佐茲之島	tuō zuǒ zī zhī dǎo
+陀裟多	tuó shā duō
+馱獸	tuó shòu
+馱獸大王	tuó shòu dà wáng
+瓦阿吉	wǎ ā jí
+瓦蒂姆	wǎ dì mǔ
+瓦格納	wǎ gé nà
+瓦加勞	wǎ jiā láo
+瓦潔絲卡婭	wǎ jié sī kǎ yà
+瓦凱·努伊	wǎ kǎi nǔ yī
+瓦樂瑞娜	wǎ lè ruì nà
+瓦雷莎	wǎ léi shā
+瓦列里	wǎ liè lǐ
+瓦柳希娜	wǎ liǔ xī nà
+瓦納格姆	wǎ nà gé mǔ
+瓦娜娜	wǎ nà nà
+瓦努卡	wǎ nǔ kǎ
+瓦薩克拉胡巴肯	wǎ sà kè lā hú bā kěn
+瓦薩里迴廊	wǎ sà lǐ huí láng
+瓦沙嘉	wǎ shā jiā
+瓦斯卡爾	wǎ sī kǎ ěr
+瓦希德	wǎ xī dé
+瓦謝	wǎ xiè
+瓦伊納	wǎ yī nà
+瓦伊諾	wǎ yī nuò
+外包的保密事項	wài bāo de bǎo mì shì xiàng
+外世突觸	wài shì tū chù
+完美留影	wán měi liú yǐng
+晚風圓號	wǎn fēng yuán hào
+晚霞翻車魨	wǎn xiá fān chē tún
+萬端珊瑚事件簿·合適的身份	wàn duān shān hú shì jiàn bù hé shì de shēn fèn
+萬端珊瑚事件簿·結案時刻	wàn duān shān hú shì jiàn bù jié àn shí kè
+萬端珊瑚事件簿·迷惑行動	wàn duān shān hú shì jiàn bù mí huò xíng dòng
+萬端珊瑚事件簿·犬武者	wàn duān shān hú shì jiàn bù quǎn wǔ zhě
+萬端珊瑚事件簿·搜索工作	wàn duān shān hú shì jiàn bù sōu suǒ gōng zuò
+萬端珊瑚偵探社	wàn duān shān hú zhēn tàn shè
+萬風逐花	wàn fēng zhú huā
+萬國諸海圖譜	wàn guó zhū hǎi tú pǔ
+萬火歸一	wàn huǒ guī yī
+萬火之甌	wàn huǒ zhī ōu
+萬傑魯	wàn jié lǔ
+萬劫之真意	wàn jié zhī zhēn yì
+萬民堂	wàn mín táng
+萬民堂水煮魚	wàn mín táng shuǐ zhǔ yú
+萬能鑰匙	wàn néng yào shi
+萬尼亞	wàn ní yà
+萬世流湧大典	wàn shì liú yǒng dà diǎn
+萬水之源·大楓丹湖	wàn shuǐ zhī yuán dà fēng dān hú
+萬文集舍	wàn wén jí shě
+萬相石	wàn xiāng shí
+萬象風角靈官	wàn xiàng fēng jiǎo líng guān
+萬有涅槃縛境	wàn yǒu niè pán fù jìng
+萬有鋪子	wàn yǒu pù zi
+萬種母樹	wàn zhǒng mǔ shù
+亡國的美奈姬	wáng guó de měi nài jī
+王平安	wáng píng ān
+王山廳	wáng shān tīng
+王樹瑞佑	wáng shù ruì yòu
+王下近侍	wáng xià jìn shì
+亡者狹廊	wáng zhě xiá láng
+往冥府的安魂歌	wǎng míng fǔ de ān hún gē
+往生堂	wǎng shēng táng
+往昔的桓那蘭那	wǎng xī de huán nà lán nà
+忘川之水	wàng chuān zhī shuǐ
+望風角	wàng fēng jiǎo
+望風山地	wàng fēng shān dì
+望瀧村	wàng lóng cūn
+妄念的創痕	wàng niàn de chuāng hén
+忘卻之峽	wàng què zhī xiá
+望舒客棧	wàng shū kè zhàn
+望崖營壁	wàng yá yíng bì
+忘憂燈塔	wàng yōu dēng tǎ
+望月者號	wàng yuè zhě hào
+微暗之火	wēi àn zhī huǒ
+薇恩狄婭	wēi ēn dí yà
+威爾	wēi ěr
+薇爾	wēi ěr
+薇爾妲	wēi ěr dá
+薇爾米娜	wēi ěr mǐ nà
+薇爾琪塔	wēi ěr qí tǎ
+微光花蜜	wēi guāng huā mì
+微光角菌	wēi guāng jiǎo jūn
+危機四伏的楓丹廷	wēi jī sì fú de fēng dān tíng
+威拉格	wēi lā gé
+薇蕾娜妲	wēi lěi nà dá
+薇莉亞娜	wēi lì yà nà
+薇羅妮卡	wēi luó nī kǎ
+薇涅爾	wēi niè ěr
+薇涅茲卡	wēi niè zī kǎ
+薇若妮卡	wēi ruò nī kǎ
+薇斯納	wēi sī nà
+危途疑蹤	wēi tú yí zōng
+危危島	wēi wēi dǎo
+危險運輸現象	wēi xiǎn yùn shū xiàn xiàng
+維查瑪	wéi chá mǎ
+維道塔什	wéi dào tǎ shén
+韋德林	wéi dé lín
+維多利亞	wéi duō lì yà
+維多梅克	wéi duō méi kè
+維恩歌萊號	wéi ēn gē lái hào
+維爾芒	wéi ěr máng
+韋爾納	wéi ěr nà
+韋爾賽	wéi ěr sài
+維赫洛夫	wéi hè luò fū
+維護機關·白金典藏型	wéi hù jī guān bái jīn diǎn cáng xíng
+維護機關·澄金領隊型	wéi hù jī guān chéng jīn lǐng duì xíng
+維護機關·初始能力型	wéi hù jī guān chū shǐ néng lì xíng
+維護機關頻閃誘餌	wéi hù jī guān pín shǎn yòu ěr
+維護機關·態勢控制者	wéi hù jī guān tài shì kòng zhì zhě
+維吉爾	wéi jí ěr
+帷間夜曲	wéi jiān yè qǔ
+維卡拉商棧	wéi kǎ lā shāng zhàn
+維克多	wéi kè duō
+維克拉姆	wéi kè lā mǔ
+維蘭德	wéi lán dé
+維李米爾	wéi lǐ mǐ ěr
+維洛拉	wéi luò lā
+韋呂	wéi lǚ
+維摩莊	wéi mó zhuāng
+維娜	wéi nà
+維納亞克	wéi nà yà kè
+維尼皮	wéi ní pí
+維奇琳	wéi qí lín
+維熱	wéi rè
+維瑟弗尼爾	wéi sè fú ní ěr
+維斯菈娃	wéi sī lā wá
+維特魯威	wéi tè lǔ wēi
+韋西雞	wéi xī jī
+韋謝洛夫	wéi xiè luò fū
+惟耶之實	wéi yé zhī shí
+唯一的真相	wéi yī de zhēn xiàng
+韋茲季娜	wéi zī jì nà
+偉大的心鎖於纖細之鏈	wěi dà de xīn suǒ yú xiān xì zhī liàn
+葦海信標	wěi hǎi xìn biāo
+委託任務	wěi tuō rèn wù
+偽裝鯊鯊獨角魚	wěi zhuāng shā shā dú jiǎo yú
+衛兵犬	wèi bīng quǎn
+味噌湯	wèi cēng tāng
+未吹響的號角	wèi chuī xiǎng de hào jiǎo
+衛從的木哨	wèi cóng de mù shào
+尉官的徽記	wèi guān de huī jì
+未竟的遐思	wèi jìng de xiá sī
+為了龍夥伴	wèi le lóng huǒ bàn
+為了沒有眼淚的明天	wèi le méi yǒu yǎn lèi de míng tiān
+為了納塔	wèi le nà tǎ
+未能達成超越之水	wèi néng dá chéng chāo yuè zhī shuǐ
+未熟之玉	wèi shú zhī yù
+為她所頌輕柔之歌	wèi tā suǒ sòng qīng róu zhī gē
+未熄的劍柄	wèi xī de jiàn bǐng
+未謝幕者	wèi xiè mù zhě
+為尋一塊冰鏡的碎片	wèi xún yī kuài bīng jìng de suì piàn
+溫迪	wēn dí
+溫弗里德	wēn fú lǐ dé
+溫火餌	wēn huǒ ěr
+溫妮莎	wēn nī shā
+溫妮莎傳奇	wēn nī shā chuán qí
+溫暖仙靈	wēn nuǎn xiān líng
+溫泉時光	wēn quán shí guāng
+溫斯洛	wēn sī luò
+文火慢燉醃篤鮮	wén huǒ màn dùn yān dǔ xiān
+聞冀	wén jì
+文心豆腐	wén xīn dòu fǔ
+文尋	wén xún
+文仔	wén zǎi
+問題分類機器人	wèn tí fēn jiǎn jī qì rén
+問題美露莘與答案機器人	wèn tí měi lù shēn yǔ dá àn jī qì rén
+我們終將重逢	wǒ men zhōng jiāng chóng féng
+沃爾格斯卡婭	wò ěr gé sī kǎ yà
+沃爾塔寧	wò ěr tǎ níng
+沃克列先斯基	wò kè liè xiān sī jī
+沃陸果飲	wò lù guǒ yǐn
+沃摩延	wò mó yán
+沃潘斯基	wò pān sī jī
+沃瑟博爾	wò sè bó ěr
+沃特林	wò tè lín
+沃特蒙泰涅	wò tè méng tài niè
+沃雅妮莎	wò yǎ nī shā
+沃伊圖	wò yī tú
+烏冬麵	wū dōng miàn
+烏爾班	wū ěr bān
+烏爾法	wū ěr fǎ
+烏爾麗克	wū ěr lì kè
+烏爾曼	wū ěr màn
+汙穢的面具	wū huì de miàn jù
+汙穢逆位神像	wū huì nì wèi shén xiàng
+烏吉恩圈	wū jí ēn quān
+烏昆博庫	wū kūn bó kù
+烏蘭塔	wū lán tǎ
+烏利亞娜	wū lì yà nà
+烏魯班巴	wū lǔ bān bā
+烏魯索夫	wū lǔ suǒ fū
+烏洛	wū luò
+烏帽子	wū mào zi
+烏娜亞塔	wū nà yà tǎ
+巫婆	wū pó
+汙染菌毯	wū rǎn jūn tǎn
+烏薩	wū sà
+烏瑟勳爵	wū sè xūn jué
+烏沙博蒂	wū shā bó dì
+烏蘇拉	wū sū lā
+烏瓦羅夫	wū wǎ luó fū
+烏威佐	wū wēi zuǒ
+烏烏黑蛋	wū wū hēi dàn
+嗚嗚葡萄	wū wū pú táo
+烏有亭	wū yǒu tíng
+無常之面	wú cháng zhī miàn
+吳船長	wú chuán zhǎng
+無槌敲菇法	wú chuí qiāo gū fǎ
+無法反駁的命題	wú fǎ fǎn bó de mìng tí
+無鋒劍	wú fēng jiàn
+無格律自由詩	wú gé lǜ zì yóu shī
+無工之劍	wú gōng zhī jiàn
+無垢之海的金盃	wú gòu zhī hǎi de jīn bēi
+無垢之海的酒盞	wú gòu zhī hǎi de jiǔ zhǎn
+無垢之海的苦盞	wú gòu zhī hǎi de kǔ zhǎn
+無垢之海的銀盃	wú gòu zhī hǎi de yín bēi
+無垢之花	wú gòu zhī huā
+無光的深都	wú guāng de shēn dōu
+無光絲線	wú guāng sī xiàn
+無光渦眼	wú guāng wō yǎn
+無光質塊	wú guāng zhì kuài
+無穢的月鐵	wú huì de yuè tiě
+無極限超激格鬥賽	wú jí xiàn chāo jī gé dòu sài
+無盡驟戰	wú jìn zhòu zhàn
+無留陀	wú liú tuó
+無留陀的化身	wú liú tuó de huà shēn
+無名	wú míng
+無名冒險家的筆記	wú míng mào xiǎn jiā de bǐ jì
+無名遺蹟	wú míng yí jì
+無明砦	wú míng zhài
+無奇巨斧魚	wú qí jù fǔ yú
+無人的庭園	wú rén de tíng yuán
+無神憐愛的雪國	wú shén lián ài de xuě guó
+無聲劇場	wú shēng jù chǎng
+無頭的科奎塔奧	wú tóu de kē kuí tǎ ào
+無妄坡	wú wàng pō
+無妄童子	wú wàng tóng zi
+無妄引咎密宮	wú wàng yǐn jiù mì gōng
+無相交響詩·離調樂段	wú xiāng jiāo xiǎng shī lí diào lè duàn
+無相之冰	wú xiāng zhī bīng
+無相之草	wú xiāng zhī cǎo
+無相之風	wú xiāng zhī fēng
+無相之火	wú xiāng zhī huǒ
+無相之雷	wú xiāng zhī léi
+無相之水	wú xiāng zhī shuǐ
+無相之岩	wú xiāng zhī yán
+無想的一刀	wú xiǎng de yī dāo
+無想刃狹間	wú xiǎng rèn xiá jiān
+無想之間	wú xiǎng zhī jiān
+無心的淵鏡	wú xīn de yuān jìng
+無信者的使徒	wú xìn zhě de shǐ tú
+無垠蔚藍之歌	wú yín wèi lán zhī gē
+無憂節	wú yōu jié
+無憂無慮大雪仗	wú yōu wú lǜ dà xuě zhàng
+無鬱稠林	wú yù chóu lín
+無鬱夷摩	wú yù yí mó
+無園丁的幼苗	wú yuán dīng de yòu miáo
+無主的命星	wú zhǔ de mìng xīng
+無主的星塵	wú zhǔ de xīng chén
+無主的星輝	wú zhǔ de xīng huī
+五百藏	wǔ bǎi zàng
+五寶醃菜	wǔ bǎo yān cài
+伍德	wǔ dé
+午後閒茶	wǔ hòu xián chá
+伍玖叄式營養餐	wǔ jiǔ sān shì yíng yǎng cān
+武卡	wǔ kǎ
+舞空羽騎士	wǔ kōng yǔ qí shì
+五郎	wǔ láng
+武煉之魂·孤影	wǔ liàn zhī hún gū yǐng
+五綠洲之殿堂	wǔ lǜ zhōu zhī diàn táng
+武人	wǔ rén
+武人的酒杯	wǔ rén de jiǔ bēi
+武人的羽飾	wǔ rén de yǔ shì
+伍式日落果改陸叄號四倍甜版	wǔ shì rì luò guǒ gǎi lù sān hào sì bèi tián bǎn
+武田	wǔ tián
+武者的宿命	wǔ zhě de sù mìng
+物歸原主	wù guī yuán zhǔ
+霧海紀行	wù hǎi jì xíng
+霧海與樹之祭	wù hǎi yǔ shù zhī jì
+霧海雲間的汞丹	wù hǎi yún jiān de gǒng dān
+霧海雲間的金丹	wù hǎi yún jiān de jīn dān
+霧海雲間的鉛丹	wù hǎi yún jiān de qiān dān
+霧海雲間的轉還	wù hǎi yún jiān de zhuǎn hái
+物理	wù lǐ
+霧靈渚	wù líng zhǔ
+霧切之回光	wù qiè zhī huí guāng
+霧凇秋分	wù sōng qiū fēn
+霧虛草囊	wù xū cǎo náng
+霧虛燈芯	wù xū dēng xīn
+霧虛花粉	wù xū huā fěn
+希奧多	xī ào duō
+希巴拉克	xī bā lā kè
+希丁芭	xī dīng bā
+西爾弗	xī ěr fú
+希爾萬	xī ěr wàn
+希菲爾德	xī fēi ěr dé
+西風長槍	xī fēng cháng qiāng
+西風大劍	xī fēng dà jiàn
+西風大教堂	xī fēng dà jiào táng
+西風劍	xī fēng jiàn
+西風教會	xī fēng jiào huì
+西風獵弓	xī fēng liè gōng
+西風秘典	xī fēng mì diǎn
+西風騎士團	xī fēng qí shì tuán
+西風戍壘	xī fēng shù lěi
+西風迅鷹偵戰錄	xī fēng xùn yīng zhēn zhàn lù
+西風之鷹的廟宇	xī fēng zhī yīng de miào yǔ
+西福斯的月光	xī fú sī de yuè guāng
+汐歌洞窟	xī gē dòng kū
+西格德	xī gé dé
+希格雯	xī gé wén
+希古居	xī gǔ jū
+稀光遺骼	xī guāng yí gé
+西口	xī kǒu
+西拉傑	xī lā jié
+西芒	xī máng
+西梅	xī méi
+西蒙·佩奇	xī méng pèi qí
+西摩爾	xī mó ěr
+西摩格	xī mó gé
+希穆蘭卡	xī mù lán kǎ
+希諾寧	xī nuò níng
+西帕克	xī pà kè
+溪泉	xī quán
+昔日宗室之儀	xī rì zōng shì zhī yí
+希什金	xī shén jīn
+希什金娜	xī shén jīn nà
+昔時之歌	xī shí zhī gē
+西斯里	xī sī lǐ
+息燧之笛	xī suì zhī dí
+希特羅夫	xī tè luó fū
+西廷	xī tíng
+希望之壁	xī wàng zhī bì
+希望之路	xī wàng zhī lù
+西西	xī xī
+希汐島	xī xī dǎo
+悉心一作	xī xīn yī zuò
+希亞赫	xī yà hè
+希伊	xī yī
+希伊亞	xī yī yà
+息災	xī zāi
+汐藻	xī zǎo
+溪舟的尾波	xī zhōu de wěi bō
+席尓萬	xí ěr wàn
+喜多院十文字	xǐ duō yuàn shí wén zì
+喜兒	xǐ ér
+洗理嵴鋒	xǐ lǐ jǐ fēng
+洗理嵴鋒·新奇食物	xǐ lǐ jǐ fēng xīn qí shí wù
+洗理嵴鋒·修鋒	xǐ lǐ jǐ fēng xiū fēng
+洗刷恥辱的一戰	xǐ shuā chǐ rǔ de yī zhàn
+隙間之核	xì jiān zhī hé
+隙境原體	xì jìng yuán tǐ
+戲水危險	xì shuǐ wēi xiǎn
+細雨將至	xì yǔ jiāng zhì
+蝦肉濃湯	xiā ròu nóng tāng
+狹間的叩問	xiá jiān de kòu wèn
+狹間之街	xiá jiān zhī jiē
+匣裡龍吟	xiá lǐ lóng yín
+匣裡滅辰	xiá lǐ miè chén
+匣裡日月	xiá lǐ rì yuè
+霞色寶珠	xiá sè bǎo zhū
+峽灣長歌	xiá wān zhǎng gē
+霞蔚徵濤記	xiá wèi zhēng tāo jì
+夏安卡	xià ān kǎ
+下風蝕地	xià fēng shí dì
+夏芙米婭	xià fú mǐ yà
+夏槲蛋糕	xià hú dàn gāo
+夏槲果	xià hú guǒ
+夏祭水玉	xià jì shuǐ yù
+夏祭游魚	xià jì yóu yú
+夏祭之花	xià jì zhī huā
+夏祭之刻	xià jì zhī kè
+夏祭之面	xià jì zhī miàn
+夏祭終末	xià jì zhōng mò
+夏洛蒂	xià luò dì
+下落攻擊	xià luò gōng jī
+夏姆	xià mǔ
+夏諾蒂拉	xià nuò dì lā
+夏溫	xià wēn
+夏沃蕾	xià wò lěi
+先成圖	xiān chéng tú
+仙狐之章	xiān hú zhī zhāng
+仙家符籙	xiān jiā fú lù
+仙力	xiān lì
+仙麟之章	xiān lín zhī zhāng
+仙靈	xiān líng
+仙靈之庭	xiān líng zhī tíng
+仙茗酥	xiān míng sū
+鮮奶油鮭魚湯	xiān nǎi yóu guī yú tāng
+鮮奶珠珠派	xiān nǎi zhū zhū pài
+先驅秘源統轄陣列	xiān qū mì yuán tǒng xiá zhèn liè
+仙人	xiān rén
+仙速瓶	xiān sù píng
+仙跳牆	xiān tiào qiáng
+鮮蝦脆薯盞	xiān xiā cuì shǔ zhǎn
+仙像	xiān xiàng
+鮮魚燉蘿蔔	xiān yú dùn luó bo
+仙祖法蛻	xiān zǔ fǎ tuì
+閒鶴之章	xián hè zhī zhāng
+閒敘邀佳酌	xián xù yāo jiā zhuó
+賢醫的假面	xián yī de jiǎ miàn
+賢醫之羽	xián yī zhī yǔ
+銜勇誠礪之證	xián yǒng chéng lì zhī zhèng
+閒雲	xián yún
+賢者	xián zhě
+銜珠海皇	xián zhū hǎi huáng
+險境征者競鋒大賽	xiǎn jìng zhēng zhě jìng fēng dà sài
+險途勘探	xiǎn tú kān tàn
+獻給某人的薔薇·度過長日的方式	xiàn gěi mǒu rén de qiáng wēi dù guò zhǎng rì de fāng shì
+獻給某人的薔薇·如荊棘一般多刺	xiàn gěi mǒu rén de qiáng wēi rú jīng jí yì bān duō cì
+現人神巫女	xiàn rén shén wū nǚ
+現在不是撒嬌哭泣的時候	xiàn zài bú shì sā jiāo kū qì de shí hòu
+香柏木	xiāng bǎi mù
+鑲邊紅綢	xiāng biān hóng chóu
+香氛瓶之章	xiāng fēn píng zhī zhāng
+香馥繁味	xiāng fù fán wèi
+香糕塔之章	xiāng gāo tǎ zhī zhāng
+香料蜂蜜飲	xiāng liào fēng mì yǐn
+香菱	xiāng líng
+香嫩椒椒雞	xiāng nèn jiāo jiāo jī
+香濃土豆泥	xiāng nóng tǔ dòu ní
+香氣四溢的〇〇	xiāng qì sì yì de líng líng
+香辛果	xiāng xīn guǒ
+香辛料	xiāng xīn liào
+相遇之緣	xiāng yù zhī yuán
+香韻奏者	xiāng yùn zòu zhě
+香炸春捲	xiāng zhà chūn juǎn
+香醉坡	xiāng zuì pō
+祥草楊枝	xiáng cǎo yáng zhī
+翔太	xiáng tài
+向冬日迴歸	xiàng dōng rì huí guī
+向沙中去	xiàng shā zhōng qù
+向深水中的晨星	xiàng shēn shuǐ zhōng de chén xīng
+向星星許願	xiàng xīng xīng xǔ yuàn
+像一個雪球一樣	xiàng yí gè xuě qiú yī yàng
+魈	xiāo
+霄燈	xiāo dēng
+宵宮	xiāo gōng
+銷虹霽雨真君	xiāo hóng jì yǔ zhēn jūn
+銷聲匿跡的懸賞對象	xiāo shēng nì jì de xuán shǎng duì xiàng
+小白	xiǎo bái
+小倉澪	xiǎo cāng líng
+小倉屋	xiǎo cāng wū
+小春	xiǎo chūn
+小燈草	xiǎo dēng cǎo
+小杜林	xiǎo dù lín
+小狐狸的白日夢	xiǎo hú lí de bái rì mèng
+小機器人	xiǎo jī qì rén
+小吉	xiǎo jí
+小吉祥草王	xiǎo jí xiáng cǎo wáng
+小姐	xiǎo jiě
+小可愛	xiǎo kě ài
+小狼	xiǎo láng
+小狼之章	xiǎo láng zhī zhāng
+小林	xiǎo lín
+小六	xiǎo liù
+小露米埃爾	xiǎo lù mǐ āi ěr
+小綠	xiǎo lǜ
+小瑪麗安·吉約丹	xiǎo mǎ lì ān jí yuē dān
+小麥	xiǎo mài
+小茂	xiǎo mào
+小猛	xiǎo měng
+小魔女辭典	xiǎo mó nǚ cí diǎn
+小魔女與不熄滅的火	xiǎo mó nǚ yǔ bù xī miè de huǒ
+小茜	xiǎo qiàn
+小雀兒	xiǎo què ér
+小水珠	xiǎo shuǐ zhū
+小畑	xiǎo tián
+小兔之章	xiǎo tù zhī zhāng
+小威	xiǎo wēi
+小委託	xiǎo wěi tuō
+小嗚斯	xiǎo wū sī
+小小阿夏包	xiǎo xiǎo ā xià bāo
+小小的遠行·常備藥	xiǎo xiǎo de yuǎn xíng cháng bèi yào
+小小的遠行·非應急食物	xiǎo xiǎo de yuǎn xíng fēi yìng jí shí wù
+小小靈蕈	xiǎo xiǎo líng xùn
+小小靈蕈大幻戲	xiǎo xiǎo líng xùn dà huàn xì
+小焔	xiǎo yàn
+小野寺	xiǎo yě sì
+小右	xiǎo yòu
+小羽	xiǎo yǔ
+小雨	xiǎo yǔ
+小月	xiǎo yuè
+篠塚	xiǎo zhǒng
+效能模擬實戰環	xiào néng mó nǐ shí zhàn huán
+肖諾	xiào nuò
+蠍尾鬃獅之章	xiē wěi zōng shī zhī zhāng
+歇息處的入口	xiē xī chù de rù kǒu
+歇止一刻	xiē zhǐ yī kè
+邪惡的擴張	xié è de kuò zhāng
+邪惡的遊蕩	xié è de yóu dàng
+鞋匠的孩子總是光脚	xié jiàng de hái zi zǒng shì guāng jiǎo
+諧律簧管	xié lǜ huáng guǎn
+諧律異想斷章	xié lǜ yì xiǎng duàn zhāng
+諧律院	xié lǜ yuàn
+邪眼	xié yǎn
+謝貝蕾妲小姐	xiè bèi lěi dá xiǎo jiě
+褻瀆的新芽	xiè dú de xīn yá
+謝爾巴托夫	xiè ěr bā tuō fū
+謝赫祖拜爾	xiè hè zǔ bài ěr
+邂逅總在悠閒時	xiè hòu zǒng zài yōu xián shí
+蟹黃豆腐	xiè huáng dòu fǔ
+蟹黃火腿焗時蔬	xiè huáng huǒ tuǐ jú shí shū
+蟹黃殼殼燒	xiè huáng ké ké shāo
+謝列布羅夫	xiè liè bù luó fū
+謝米亞金	xiè mǐ yà jīn
+謝斯芬赫	xiè sī fēn hè
+蟹之主的宮殿	xiè zhī zhǔ de gōng diàn
+新兵的徽記	xīn bīng de huī jì
+辛查	xīn chá
+新楓丹科學院	xīn fēng dān kē xué yuàn
+新六狐傳	xīn liù hú chuán
+辛努海	xīn nǔ hǎi
+新式終端浮葉型	xīn shì zhōng duān fú yè xíng
+新手長槍	xīn shǒu cháng qiāng
+新手盜寶鼬	xīn shǒu dào bǎo yòu
+新型虛空終端	xīn xíng xū kōng zhōng duān
+新芽相助·初探雪原	xīn yá xiāng zhù chū tàn xuě yuán
+辛焱	xīn yàn
+心與月藍色的思念	xīn yǔ yuè lán sè de sī niàn
+心猿大將	xīn yuán dà jiàng
+新月神像	xīn yuè shén xiàng
+新月軒	xīn yuè xuān
+新之丞	xīn zhī chéng
+信風舞姬	xìn fēng wǔ jī
+信盛	xìn shèng
+信使	xìn shǐ
+興邦	xīng bāng
+星超導	xīng chāo dǎo
+星鋒劍	xīng fēng jiàn
+星軌王城	xīng guǐ wáng chéng
+星軌王城的試煉	xīng guǐ wáng chéng de shì liàn
+星輝稜晶	xīng huī léng jīng
+星火	xīng huǒ
+星鷲赤羽	xīng jiù chì yǔ
+星螺	xīng luó
+星羅圭璧之晷	xīng luó guī bì zhī guǐ
+星落湖	xīng luò hú
+星砂灘	xīng shā tān
+星稀	xīng xī
+星蕈	xīng xùn
+星燕	xīng yàn
+星銀礦石	xīng yín kuàng shí
+星熒洞窟	xīng yíng dòng kū
+星與煙帷的夜語	xīng yǔ yān wéi de yè yǔ
+刑部小判	xíng bù xiǎo pàn
+形跡反常的隱士	xíng jì fǎn cháng de yǐn shì
+行秋	xíng qiū
+行於世間的孩子	xíng yú shì jiān de hái zi
+行者之心	xíng zhě zhī xīn
+杏仁	xìng rén
+杏仁豆腐	xìng rén dòu fǔ
+幸雄	xìng xióng
+幸運兒	xìng yùn ér
+幸運牌幣	xìng yùn pái bì
+兇將之手眼	xiōng jiāng zhī shǒu yǎn
+兇魁巨怪覘候錄	xiōng kuí jù guài chān hòu lù
+兇猛動物在哪裡	xiōng měng dòng wù zài nǎ lǐ
+修庫特爾	xiū kù tè ěr
+休眠菌核	xiū mián jūn hé
+鏽舵	xiù duò
+秀華	xiù huá
+嗅嗅鼹鼠	xiù xiù yǎn shǔ
+虛海望	xū hǎi wàng
+虛界暗塔	xū jiè àn tǎ
+虛空	xū kōng
+虛空劫灰往世書	xū kōng jié huī wǎng shì shū
+虛空終端	xū kōng zhōng duān
+須羅蕈	xū luó xùn
+須彌	xū mí
+須彌城	xū mí chéng
+須彌教令院	xū mí jiào lìng yuàn
+須彌薔薇	xū mí qiáng wēi
+須婆達之彥	xū pó dá zhī yàn
+墟散人離之處	xū sàn rén lí zhī chù
+須陀流心	xū tuó liú xīn
+虚影	xū yǐng
+須臾樹脂	xū yú shù zhī
+許伯利翁哀歌	xǔ bó lì wēng āi gē
+旭東	xù dōng
+蓄水階池	xù shuǐ jiē chí
+蓄水噴口	xù shuǐ pēn kǒu
+玄冬林檎	xuán dōng lín qín
+懸壺之章	xuán hú zhī zhāng
+懸練山	xuán liàn shān
+懸鈴木	xuán líng mù
+漩流頌歌	xuán liú sòng gē
+玄鳥仙子	xuán niǎo xiān zi
+玄文獸	xuán wén shòu
+漩渦的餘威	xuán wō de yú wēi
+漩渦之魔神	xuán wō zhī mó shén
+玄巖之塔	xuán yán zhī tǎ
+旋曜玉帛	xuán yào yù bó
+旋翼浮空憩榻	xuán yì fú kōng qì tà
+玄玉瑤芳	xuán yù yáo fāng
+玄月寶箱	xuán yuè bǎo xiāng
+旋轉冰蕈獸	xuán zhuǎn bīng xùn shòu
+旋轉火蕈獸	xuán zhuǎn huǒ xùn shòu
+旋轉雷蕈獸	xuán zhuǎn léi xùn shòu
+炫音爆光	xuàn yīn bào guāng
+削月筑陽真君	xuē yuè zhù yáng zhēn jūn
+靴子鼬	xuē zi yòu
+學士	xué shì
+學士的鏡片	xué shì de jìng piàn
+學士的墨杯	xué shì de mò bēi
+學士的時鐘	xué shì de shí zhōng
+學士的書籤	xué shì de shū qiān
+學士的羽筆	xué shì de yǔ bǐ
+學徒筆記	xué tú bǐ jì
+學院慶典	xué yuàn qìng diǎn
+雪白迷蹤	xuě bái mí zōng
+雪翅雁童話集	xuě chì yàn tóng huà jí
+雪國冷湯	xuě guó lěng tāng
+雪鶴之章	xuě hè zhī zhāng
+雪後曙光	xuě hòu shǔ guāng
+雪狐	xuě hú
+雪界訪客	xuě jiè fǎng kè
+雪精	xuě jīng
+雪浪與蒼林之舞	xuě làng yǔ cāng lín zhī wǔ
+雪琳	xuě lín
+雪奈茨芙娜	xuě nài cí fú nà
+雪奈茨維奇	xuě nài cí wéi qí
+雪球花	xuě qiú huā
+雪山大勘測	xuě shān dà kān cè
+雪山迷蹤	xuě shān mí zōng
+雪山再勘測	xuě shān zài kān cè
+雪駝鹿	xuě tuó lù
+雪隱鼬	xuě yǐn yòu
+雪隱之翼	xuě yǐn zhī yì
+雪原上的獵手	xuě yuán shàng de liè shǒu
+雪原上的雪球花	xuě yuán shàng de xuě qiú huā
+雪葬的星銀	xuě zàng de xīng yín
+雪葬之都·近郊	xuě zàng zhī dōu jìn jiāo
+雪葬之都·舊宮	xuě zàng zhī dōu jiù gōng
+雪中君	xuě zhōng jūn
+雪豬	xuě zhū
+血紅之證	xuè hóng zhī zhèng
+血斛	xuè hú
+血染黑的騎士	xuè rǎn hēi de qí shì
+血染荒城	xuè rǎn huāng chéng
+血玉之枝	xuè yù zhī zhī
+勳績之花	xūn jì zhī huā
+燻禽肉	xūn qín ròu
+尋寶仙靈	xún bǎo xiān líng
+尋寶鴉印	xún bǎo yā yìn
+循察五風	xún chá wǔ fēng
+尋得龍蛇蹤	xún dé lóng shé zōng
+尋瑰納琦真君	xún guī nà qí zhēn jūn
+巡軌船	xún guǐ chuán
+循環式軍用月矩核心	xún huán shì jūn yòng yuè jǔ hé xīn
+尋景覓畫	xún jǐng mì huà
+巡獵者木屋	xún liè zhě mù wū
+巡林官	xún lín guān
+巡林官精選	xún lín guān jīng xuǎn
+巡林小隊	xún lín xiǎo duì
+巡陸艇·尖端火力地效型	xún lù tǐng jiān duān huǒ lì dì xiào xíng
+巡陸艇·尖端全能斥候型	xún lù tǐng jiān duān quán néng chì hòu xíng
+巡陸艇·尖端全能攻堅型	xún lù tǐng jiān duān quán néng gōng jiān xíng
+巡陸艇·近戰斥候型	xún lù tǐng jìn zhàn chì hòu xíng
+巡陸艇·近戰攻堅型	xún lù tǐng jìn zhàn gōng jiān xíng
+巡陸艇·強偵斥候型	xún lù tǐng qiáng zhēn chì hòu xíng
+巡陸艇·強偵地效型	xún lù tǐng qiáng zhēn dì xiào xíng
+巡陸艇·強偵攻堅型	xún lù tǐng qiáng zhēn gōng jiān xíng
+尋溯蜜蟲之寶	xún sù mì chóng zhī bǎo
+循仙蹤兮天遒	xún xiān zōng xī tiān qiú
+尋星之旅	xún xīng zhī lǚ
+巡夜者戰爭	xún yè zhě zhàn zhēng
+迅捷劍之章	xùn jié jiàn zhī zhāng
+迅捷之風	xùn jié zhī fēng
+訓練大劍	xùn liàn dà jiàn
+蕈獸	xùn shòu
+蕈獸孢子	xùn shòu bāo zǐ
+蕈王鉤喙	xùn wáng gōu huì
+蕈之賢主	xùn zhī xián zhǔ
+蕈豬	xùn zhū
+鴉羽弓	yā yǔ gōng
+壓制特化型機關	yā zhì tè huà xíng jī guān
+牙	yá
+牙獸狂徒	yá shòu kuáng tú
+雅朵娃	yǎ duǒ wá
+雅爾科娃	yǎ ěr kē wá
+雅各布·英戈德	yǎ gè bù yīng gē dé
+雅古任斯基	yǎ gǔ rèn sī jī
+雅珂達	yǎ kē dá
+雅蕾希	yǎ lěi xī
+雅里	yǎ lǐ
+雅羅斯拉夫	yǎ luó sī lā fū
+雅洛	yǎ luò
+雅洛維婭	yǎ luò wéi yà
+雅努什	yǎ nǔ shén
+雅努斯之門	yǎ nǔ sī zhī mén
+雅諾夫	yǎ nuò fū
+雅諾斯基	yǎ nuò sī jī
+亞濟科夫	yà jì kē fū
+亞琉	yà liú
+亞洛辛斯基	yà luò xīn sī jī
+亞日娜	yà rì nà
+亞瑟	yà sè
+亞瑟先生	yà sè xiān shēng
+亞因	yà yīn
+醃篤鮮	yān dǔ xiān
+嫣朵拉	yān duǒ lā
+胭兒	yān ér
+煙緋	yān fēi
+煙硌山峰	yān gè shān fēng
+煙海梭巡	yān hǎi suō xún
+殷紅終夜	yān hóng zhōng yè
+煙花試玩計劃	yān huā shì wán jì huà
+煙花筒	yān huā tǒng
+湮滅	yān miè
+煙燻魚排	yān xūn yú pái
+巖盾丘丘暴徒	yán dùn qiū qiū bào tú
+巖盾丘丘人	yán dùn qiū qiū rén
+巖峰巡歌	yán fēng xún gē
+閻迦由瑪	yán jiā yóu mǎ
+巖晶蝶	yán jīng dié
+岩居蟹	yán jū xiè
+巖牢	yán láo
+巖龍蜥	yán lóng xī
+巖漂浮靈	yán piāo fú líng
+巖丘丘薩滿	yán qiū qiū sà mǎn
+岩上茶室	yán shàng chá shì
+岩神	yán shén
+岩神瞳共鳴石	yán shén tóng gòng míng shí
+岩石的重量令人安心	yán shí de zhòng liàng lìng rén ān xīn
+巖史萊姆	yán shǐ lái mǔ
+延塔莎	yán tǎ shā
+岩王帝君	yán wáng dì jūn
+言笑	yán xiào
+炎巖之頌	yán yán zhī sòng
+鹽之魔神	yán zhī mó shén
+巖之尋寶羅盤	yán zhī xún bǎo luó pán
+巖之印	yán zhī yìn
+岩中幽谷	yán zhōng yōu gǔ
+巖種子	yán zhǒng zi
+衍木陣列	yǎn mù zhèn liè
+眼狩令	yǎn shòu lìng
+演武傳心	yǎn wǔ chuán xīn
+魘翼枯骸	yǎn yì kū hái
+彥博	yàn bó
+焰羽谷	yàn yǔ gǔ
+贗月的研究所	yàn yuè de yán jiū suǒ
+焰中不滅花枝	yàn zhōng bù miè huā zhī
+赝作的树脂	yàn zuò de shù zhī
+贗作古典	yàn zuò gǔ diǎn
+央陸單手劍原胚	yāng lù dān shǒu jiàn yuán pēi
+央陸法器原胚	yāng lù fǎ qì yuán pēi
+央陸弓原胚	yāng lù gōng yuán pēi
+央陸雙手劍原胚	yāng lù shuāng shǒu jiàn yuán pēi
+央陸長柄武器原胚	yāng lù zhǎng bǐng wǔ qì yuán pēi
+洋蔥尾巴	yáng cōng wěi ba
+洋紅扇尾鴿	yáng hóng shàn wěi gē
+洋流	yáng liú
+羊雜哈吉斯	yáng zá hā jí sī
+楊軫	yáng zhěn
+養育的增殖生命體	yǎng yù de zēng zhí shēng mìng tǐ
+妖狸	yāo lí
+妖力	yāo lì
+要求特別多的作家	yāo qiú tè bié duō de zuò jiā
+腰痛的痕跡	yāo tòng de hén jì
+邀約任務	yāo yuē rèn wù
+瑤光灘	yáo guāng tān
+搖·滾·雞	yáo gǔn jī
+搖滾團子牛奶	yáo gǔn tuán zi niú nǎi
+搖撼山嶽之龍	yáo hàn shān yuè zhī lóng
+瑤露	yáo lù
+瑤瑤	yáo yáo
+遙遙同旅	yáo yáo tóng lǚ
+餚饌之翼	yáo zhuàn zhī yì
+曜	yào
+藥蝶谷	yào dié gǔ
+藥劑應對法	yào jì yìng duì fǎ
+藥君	yào jūn
+曜石圖騰柱	yào shí tú téng zhù
+要事優先	yào shì yōu xiān
+鑰匙是易丟品	yào shi shì yì diū pǐn
+椰炭餅	yē tàn bǐng
+椰羊	yē yáng
+耶嘉	yé jiā
+野伏·火附番	yě fú huǒ fù fān
+野伏·機巧番	yě fú jī qiǎo fān
+野伏·陣刀番	yě fú zhèn dāo fān
+野伏眾	yě fú zhòng
+野菇雞肉串	yě gū jī ròu chuàn
+野花記憶的綠野	yě huā jì yì de lǜ yě
+野林豬	yě lín zhū
+野林豬與小魔女	yě lín zhū yǔ xiǎo mó nǚ
+野薔薇之章	yě qiáng wēi zhī zhāng
+野豬公主	yě zhū gōng zhǔ
+野蹤氣球	yě zōng qì qiú
+夜叉之願	yè chā zhī yuàn
+葉德	yè dé
+葉爾莫洛夫	yè ěr mò luò fū
+葉芙琳娜	yè fú lín nà
+葉戈爾	yè gē ěr
+業果木	yè guǒ mù
+夜魂	yè hún
+夜魂迸發	yè hún bèng fā
+夜魂傳遞	yè hún chuán dì
+夜魂加持	yè hún jiā chí
+夜魂試煉	yè hún shì liàn
+夜魂值	yè hún zhí
+夜角鴞	yè jiǎo xiāo
+葉卡捷琳娜	yè kǎ jié lín nà
+夜蘭	yè lán
+葉里謝耶夫	yè lǐ xiè yé fū
+葉利扎羅夫	yè lì zhā luó fū
+葉蓮娜	yè lián nà
+葉洛亞	yè luò yà
+夜泊石	yè pō shí
+夜色明眼魚	yè sè míng yǎn yú
+夜神	yè shén
+葉什娜	yè shén nà
+夜神之國	yè shén zhī guó
+謁聖山峽	yè shèng shān xiá
+夜守暖湯	yè shǒu nuǎn tāng
+謁頌幽境	yè sòng yōu jìng
+謁頌主	yè sòng zhǔ
+謁索雷痕	yè suǒ léi hén
+夜梟之章	yè xiāo zhī zhāng
+夜巡的先聲	yè xún de xiān shēng
+葉隱芳名	yè yǐn fāng míng
+業障	yè zhàng
+夜之玉	yè zhī yù
+夜駐月停之翼	yè zhù yuè tíng zhī yì
+伊安珊	yī ān shān
+伊比尼伯龍	yī bǐ ní bó lóng
+伊比尼伯龍之眼	yī bǐ ní bó lóng zhī yǎn
+一邊是宮殿一邊是陵闕	yī biān shì gōng diàn yī biān shì líng quē
+伊波利特	yī bō lì tè
+一場公差	yī cháng gōng chāi
+一場預期內的謊言	yī cháng yù qī nèi de huǎng yán
+伊達	yī dá
+伊達的挑戰狀	yī dá de tiǎo zhàn zhuàng
+伊德里西	yī dé lǐ xī
+伊德明娜	yī dé míng nà
+伊迪婭	yī dí yà
+伊爾基	yī ěr jī
+伊爾潔	yī ěr jié
+伊爾瑪里	yī ěr mǎ lǐ
+伊爾明	yī ěr míng
+伊爾明蘇爾	yī ěr míng sū ěr
+伊法	yī fǎ
+伊凡諾維奇	yī fán nuò wéi qí
+一份通知	yī fèn tōng zhī
+一份預期內的計劃	yī fèn yù qī nèi de jì huà
+伊格納特	yī gé nà tè
+伊格納托夫	yī gé nà tuō fū
+伊赫安提	yī hè ān tí
+一件小事	yī jiàn xiǎo shì
+伊捷莉	yī jié lì
+伊·卡科茨·伊齊瑪瓦夏	yī kǎ kē cí yī qí mǎ wǎ xià
+伊卡力	yī kǎ lì
+伊卡尤	yī kǎ yóu
+伊凱卡	yī kǎi kǎ
+伊柯蒂	yī kē dì
+伊科爾	yī kē ěr
+伊克娜	yī kè nà
+伊庫·圖爾薩	yī kù tú ěr sà
+伊葵	yī kuí
+伊·奎庫敘·茨博隆·庫·雷爾	yī kuí kù xù cí bó lóng kù léi ěr
+伊萊爾	yī lái ěr
+伊·萊拉普赫·楚伊博盧	yī lái lā pǔ hè chǔ yī bó lú
+伊雷爾	yī léi ěr
+伊黎耶島	yī lí yé dǎo
+伊黎耶的野精靈	yī lí yé de yě jīng líng
+伊黎耶林區	yī lí yé lín qū
+伊黎耶之歌	yī lí yé zhī gē
+伊莉雅娜	yī lì yǎ nà
+伊利亞斯	yī lì yà sī
+伊蓮	yī lián
+伊琳娜	yī lín nà
+一路順風	yī lù shùn fēng
+伊洛克	yī luò kè
+伊馬雷	yī mǎ léi
+一枚印章	yī méi yìn zhāng
+一夢治癒	yī mèng zhì yù
+伊蜜	yī mì
+伊娜	yī nà
+伊娜姆	yī nà mǔ
+伊妮	yī nī
+伊涅芙	yī niè fú
+伊涅芙的工具箱	yī niè fú de gōng jù xiāng
+伊帕庫拉	yī pà kù lā
+一捧綠野	yī pěng lǜ yě
+伊絲黛萊	yī sī dài lái
+伊斯塔露	yī sī tǎ lù
+伊斯托利亞	yī sī tuō lì yà
+一條楓丹信息	yī tiáo fēng dān xìn xī
+伊瓦爾	yī wǎ ěr
+伊維斯	yī wéi sī
+一弦	yī xián
+一心淨土	yī xīn jìng tǔ
+一葉好夢	yī yè hǎo mèng
+伊伊馬尼	yī yī mǎ ní
+醫櫻	yī yīng
+伊約芭	yī yuē bā
+一柱	yī zhù
+伊茲麥洛夫	yī zī mài luò fū
+伊茲梅洛	yī zī méi luò
+伊茲帕帕	yī zī pà pà
+一個楓丹人的回憶	yí gè fēng dān rén de huí yì
+遺蹟防衛者	yí jì fáng wèi zhě
+遺蹟機兵	yí jì jī bīng
+遺蹟殲擊者	yí jì jiān jī zhě
+遺蹟巨蛇	yí jì jù shé
+遺蹟巨像	yí jì jù xiàng
+遺蹟獵者	yí jì liè zhě
+遺蹟龍獸	yí jì lóng shòu
+遺蹟龍獸·地巡	yí jì lóng shòu dì xún
+遺蹟龍獸·空巡	yí jì lóng shòu kōng xún
+遺蹟守衛	yí jì shǒu wèi
+遺蹟巡弋者	yí jì xún yì zhě
+遺蹟偵察者	yí jì zhēn chá zhě
+遺蹟之燭	yí jì zhī zhú
+遺蹟重機	yí jì zhòng jī
+遺蹟重炮	yí jì zhòng pào
+遺留廟宇的祭奠所	yí liú miào yǔ de jì diàn suǒ
+遺瓏埠	yí lóng bù
+遺落的能量塊	yí luò de néng liàng kuài
+遺失宮殿	yí shī gōng diàn
+遺世之路	yí shì zhī lù
+疑似寶石獨角魚	yí sì bǎo shí dú jiǎo yú
+遺祀玉瓏	yí sì yù lóng
+遺忘之路	yí wàng zhī lù
+移霄導天真君	yí xiāo dǎo tiān zhēn jūn
+以理服人	yǐ lǐ fú rén
+已逝去的末日	yǐ shì qù de mò rì
+以罪行懲戒罪人	yǐ zuì xíng chéng jiè zuì rén
+毅	yì
+溢彩心念	yì cǎi xīn niàn
+異端的瓶劑	yì duān de píng jì
+熠光雲行	yì guāng yún xíng
+異海凝珠	yì hǎi níng zhū
+異海源水	yì hǎi yuán shuǐ
+異海之塊	yì hǎi zhī kuài
+異界生命核	yì jiè shēng mìng hé
+異界餘影	yì jiè yú yǐng
+意料之外的委託	yì liào zhī wài de wěi tuō
+義賣與妙想	yì mài yǔ miào xiǎng
+異夢溶媒	yì mèng róng méi
+異色結晶石	yì sè jié jīng shí
+異色球球章魚能力發生器	yì sè qiú qiú zhāng yú néng lì fā shēng qì
+異色生物	yì sè shēng wù
+溢神的猜想	yì shén de cāi xiǎng
+溢神的論證	yì shén de lùn zhèng
+異世界行記	yì shì jiè xíng jì
+繹思振筆集	yì sī zhèn bǐ jí
+憶昔諸途巡歷	yì xī zhū tú xún lì
+異域魚魚追漁行動	yì yù yú yú zhuī yú xíng dòng
+意智寶珠	yì zhì bǎo zhū
+意志明晰的寄偶	yì zhì míng xī de jì ǒu
+意志破碎的殘片	yì zhì pò suì de cán piàn
+意志巡遊的符像	yì zhì xún yóu de fú xiàng
+異重力凝水體	yì zhòng lì níng shuǐ tǐ
+音波共鳴點	yīn bō gòng míng diǎn
+因嘉	yīn jiā
+因卡納克	yīn kǎ nà kè
+因愧疚而生的醫術	yīn kuì jiù ér shēng de yī shù
+因諾肯季	yīn nuò kěn jì
+陰燃之珠	yīn rán zhī zhū
+蔭山	yīn shān
+因提瓦特	yīn tí wǎ tè
+因薛尼	yīn xuē ní
+銀白古樹	yín bái gǔ shù
+銀閣	yín gé
+銀劍	yín jiàn
+銀冷杉木	yín lěng shān mù
+銀翎翦玉玄鳥	yín líng jiǎn yù xuán niǎo
+銀瓶庭院	yín píng tíng yuàn
+夤夜刻像	yín yè kè xiàng
+吟遊者之壺	yín yóu zhě zhī hú
+銀月之庭	yín yuè zhī tíng
+銀月之庭·伴月紀聞	yín yuè zhī tíng bàn yuè jì wén
+引蝶之章	yǐn dié zhī zhāng
+引火之源	yǐn huǒ zhī yuán
+隱匿的謎土	yǐn nì de mí tǔ
+隱山猊獸	yǐn shān ní shòu
+隱視元件	yǐn shì yuán jiàn
+隱獸鬼爪	yǐn shòu guǐ zhǎo
+隱獸利爪	yǐn shòu lì zhuǎ
+隱獸指爪	yǐn shòu zhǐ zhǎo
+隠玉之泉	yǐn yù zhī quán
+隱者王·多爾庫	yǐn zhě wáng duō ěr kù
+隱眾遊園	yǐn zhòng yóu yuán
+應達	yīng dá
+鶯兒	yīng ér
+英靈的殘響	yīng líng de cán xiǎng
+鷹司朝秀	yīng sī cháo xiù
+鷹翔海灘	yīng xiáng hǎi tān
+鷹之門	yīng zhī mén
+熒	yíng
+熒草窟	yíng cǎo kū
+熒光孢粉	yíng guāng bāo fěn
+熒光狹道	yíng guāng xiá dào
+盈滿之實	yíng mǎn zhī shí
+螢術士	yíng shù shì
+盈月之鏡	yíng yuè zhī jìng
+影	yǐng
+影打刀鐔	yǐng dǎ dāo xín
+影幻牌面	yǐng huàn pái miàn
+影狼丸	yǐng láng wán
+影向祓行	yǐng xiàng fú xíng
+影像海螺	yǐng xiàng hǎi luó
+影向山	yǐng xiàng shān
+影域	yǐng yù
+影域的遺留	yǐng yù de yí liú
+影中沉凝的幻滅	yǐng zhōng chén níng de huàn miè
+應付盡付	yìng fù jǐn fù
+應急食品	yìng jí shí pǐn
+映天之章	yìng tiān zhī zhāng
+映影書寫札記	yìng yǐng shū xiě zhá jì
+傭兵重劍	yōng bīng zhòng jiàn
+永不停歇的修煉	yǒng bù tíng xiē de xiū liàn
+永恆	yǒng héng
+永恆的信仰	yǒng héng de xìn yǎng
+永恆綠洲	yǒng héng lǜ zhōu
+湧流地	yǒng liú dì
+湧流·霜夜靈嗣	yǒng liú shuāng yè líng sì
+永凝凍土	yǒng níng dòng tǔ
+勇氣戴於心上	yǒng qì dài yú xīn shàng
+勇銳魁傑試煉戰記	yǒng ruì kuí jié shì liàn zhàn jì
+勇士的冠冕	yǒng shì de guān miǎn
+勇士的每一面	yǒng shì de měi yí miàn
+勇士的期許	yǒng shì de qī xǔ
+勇士的勳章	yǒng shì de xūn zhāng
+勇士的壯行	yǒng shì de zhuàng xíng
+勇士之心	yǒng shì zhī xīn
+永無止境的研究	yǒng wú zhǐ jìng de yán jiū
+永續機芯	yǒng xù jī xīn
+詠月使	yǒng yuè shǐ
+幽閉花	yōu bì huā
+幽燈蕈	yōu dēng xùn
+優恩花園	yōu ēn huā yuán
+優菲	yōu fēi
+幽浮鰩	yōu fú yáo
+悠古絃音的殘章	yōu gǔ xián yīn de cán zhāng
+悠古絃音的斷章	yōu gǔ xián yīn de duàn zhāng
+悠古絃音的迴響	yōu gǔ xián yīn de huí xiǎng
+悠古絃音的樂章	yōu gǔ xián yīn de yuè zhāng
+幽光星星	yōu guāng xīng xīng
+幽境危戰	yōu jìng wēi zhàn
+悠久的磐巖	yōu jiǔ de pán yán
+悠可琴	yōu kě qín
+幽客之章	yōu kè zhī zhāng
+優菈·勞倫斯	yōu lā láo lún sī
+優蘭尼婭湖	yōu lán ní yà hú
+幽林霧道	yōu lín wù dào
+優律	yōu lǜ
+幽思閃念旋步舞	yōu sī shǎn niàn xuán bù wǔ
+幽邃刻像	yōu suì kè xiàng
+憂曇花	yōu tán huā
+憂曇花的花蕊	yōu tán huā de huā ruǐ
+幽霧兜盔	yōu wù dōu kuī
+幽霧化形	yōu wù huà xíng
+幽霧片甲	yōu wù piàn jiǎ
+幽夜華爾茲	yōu yè huá ěr zī
+幽夜淨土	yōu yè jìng tǔ
+幽幽大行軍	yōu yōu dà xíng jūn
+悠悠度假村	yōu yōu dù jià cūn
+悠悠度假村地圖	yōu yōu dù jià cūn dì tú
+悠悠度假村邀請函	yōu yōu dù jià cūn yāo qǐng hán
+悠悠海獺	yōu yōu hǎi tǎ
+悠悠徽章	yōu yōu huī zhāng
+悠悠集市	yōu yōu jí shì
+悠悠律動舞力聚會	yōu yōu lǜ dòng wǔ lì jù huì
+悠悠慢莊園	yōu yōu màn zhuāng yuán
+尤庇婭	yóu bì yà
+尤爾瓦	yóu ěr wǎ
+由風捎來的信	yóu fēng shāo lái de xìn
+油封鴨腿	yóu fēng yā tuǐ
+尤夫騰	yóu fū téng
+遊光示現	yóu guāng shì xiàn
+遊擊小隊隊長	yóu jī xiǎo duì duì zhǎng
+游離者的裂甲	yóu lí zhě de liè jiǎ
+尤魯赫	yóu lǔ hè
+尤洛	yóu luò
+尤洛娃	yóu luò wá
+尤潘基的回火	yóu pān jī de huí huǒ
+遊刃由魚	yóu rèn yóu yú
+游水醞詩籍	yóu shuǐ yùn shī jí
+尤斯塔奇	yóu sī tǎ qí
+尤維爾	yóu wéi ěr
+遊隙靈道	yóu xì líng dào
+遊戲一場	yóu xì yī cháng
+遊學者	yóu xué zhě
+遊雪的護刃	yóu xuě de hù rèn
+遊炎古琵鷺	yóu yán gǔ pí lù
+遊醫	yóu yī
+遊逸旅聞·鎏溢之章	yóu yì lǚ wén liú yì zhī zhāng
+遊逸旅聞·詩匯之章	yóu yì lǚ wén shī huì zhī zhāng
+遊逸旅聞·望月之章	yóu yì lǚ wén wàng yuè zhī zhāng
+遊逸旅帳	yóu yì lǚ zhàng
+尤約拉貓	yóu yuē lā māo
+有頂塔	yǒu dǐng tǎ
+有隔閡的魂靈	yǒu gé hé de hún líng
+有樂御簾切	yǒu lè yù lián qiè
+有朋自遠方來	yǒu péng zì yuǎn fāng lái
+有香自西來	yǒu xiāng zì xī lái
+有香自西來·尋味北地	yǒu xiāng zì xī lái xún wèi běi dì
+有蟹有還	yǒu xiè yǒu hái
+有翼冰本真蕈	yǒu yì bīng běn zhēn xùn
+有翼草本真蕈	yǒu yì cǎo běn zhēn xùn
+幼嵴鋒龍	yòu jǐ fēng lóng
+幼狼	yòu láng
+幼暝視龍	yòu míng shì lóng
+幼嫩的分節樹	yòu nèn de fēn jié shù
+幼匿葉龍	yòu nì yè lóng
+幼鰭游龍	yòu qí yóu lóng
+幼絨翼龍	yòu róng yì lóng
+幼獅之章	yòu shī zhī zhāng
+幼突角龍	yòu tū jiǎo lóng
+幼巖龍蜥	yòu yán lóng xī
+柚子	yòu zi
+魚餌	yú ěr
+魚鉤的物盡其用	yú gōu de wù jìn qí yòng
+虞黃衣	yú huáng yī
+魚群大爆發	yú qún dà bào fā
+魚群之家	yú qún zhī jiā
+漁人吐司	yú rén tǔ sī
+愚人者人愚之	yú rén zhě rén yú zhī
+愚人眾	yú rén zhòng
+愚人眾·藏鏡仕女	yú rén zhòng cáng jìng shì nǚ
+愚人眾·火之債務處理人	yú rén zhòng huǒ zhī zhài wù chǔ lǐ rén
+愚人眾特轄隊·冰雹重炮手	yú rén zhòng tè xiá duì bīng báo zhòng pào shǒu
+愚人眾特轄隊·火刃突擊隊	yú rén zhòng tè xiá duì huǒ rèn tū jī duì
+愚人眾特轄隊·雷霰近衛軍	yú rén zhòng tè xiá duì léi xiàn jìn wèi jūn
+愚人眾特轄隊·療癒師	yú rén zhòng tè xiá duì liáo yù shī
+愚人眾特轄隊·榴銃手	yú rén zhòng tè xiá duì liú chòng shǒu
+愚人眾特轄隊·先鋒士	yú rén zhòng tè xiá duì xiān fēng shì
+愚人眾特轄隊·線列軍	yú rén zhòng tè xiá duì xiàn liè jūn
+愚人眾特轄隊·支援兵	yú rén zhòng tè xiá duì zhī yuán bīng
+愚人眾特轄隊·擲彈兵	yú rén zhòng tè xiá duì zhì dàn bīng
+愚人眾先遣隊	yú rén zhòng xiān qiǎn duì
+愚人眾先遣隊·冰銃重衛士	yú rén zhòng xiān qiǎn duì bīng chòng zhòng wèi shì
+愚人眾先遣隊·風拳前鋒軍	yú rén zhòng xiān qiǎn duì fēng quán qián fēng jūn
+愚人眾先遣隊·火銃遊擊兵	yú rén zhòng xiān qiǎn duì huǒ chòng yóu jī bīng
+愚人眾先遣隊·雷錘前鋒軍	yú rén zhòng xiān qiǎn duì léi chuí qián fēng jūn
+愚人眾先遣隊·水銃重衛士	yú rén zhòng xiān qiǎn duì shuǐ chòng zhòng wèi shì
+愚人眾先遣隊·巖使遊擊兵	yú rén zhòng xiān qiǎn duì yán shǐ yóu jī bīng
+魚肉	yú ròu
+愚妄行宮	yú wàng xíng gōng
+魚線穩定器	yú xiàn wěn dìng qì
+魚香吐司	yú xiāng tǔ sī
+魚魚刨花	yú yú bào huā
+魚魚詠唱派	yú yú yǒng chàng pài
+逾淵地墟	yú yuān dì xū
+魚之味	yú zhī wèi
+雨裁	yǔ cái
+雨的盡頭	yǔ de jìn tóu
+雨化竹身	yǔ huà zhú shēn
+雨林	yǔ lín
+雨林沙拉	yǔ lín shā lā
+雨奇晴好	yǔ qí qíng hǎo
+羽球	yǔ qiú
+羽球節	yǔ qiú jié
+與珍稀之鳥的短暫邂逅	yǔ zhēn xī zhī niǎo de duǎn zàn xiè hòu
+雨陣奔流之述演	yǔ zhèn bēn liú zhī shù yǎn
+羽狀鰭翅	yǔ zhuàng qí chì
+御伽木	yù gā mù
+玉衡	yù héng
+毓華	yù huá
+玉璜古龜	yù huáng gǔ guī
+玉璜龜	yù huáng guī
+獄火之蝶	yù huǒ zhī dié
+玉剪著花	yù jiǎn zhe huā
+玉京臺	yù jīng tái
+愈療之水	yù liáo zhī shuǐ
+諭示裁定樞機	yù shì cái dìng shū jī
+諭示機	yù shì jī
+諭示胎動的終焉之刻	yù shì tāi dòng de zhōng yān zhī kè
+玉紋茶葉蛋	yù wén chá yè dàn
+玉霞	yù xiá
+御引磐座	yù yǐn pán zuò
+御影爐心	yù yǐng lú xīn
+御用在他鄉	yù yòng zài tā xiāng
+御輿千代	yù yú qiān dài
+御輿源次郎	yù yú yuán cì láng
+御輿源一郎	yù yú yuán yī láng
+玉玉心羽鱸	yù yù xīn yǔ lú
+玉璋護盾	yù zhāng hù dùn
+淵光鰭翅	yuān guāng qí chì
+淵青寶珠	yuān qīng bǎo zhū
+淵上	yuān shàng
+淵蝕綜合徵	yuān shí zōng hé zhēng
+淵下宮	yuān xià gōng
+原初的那一位	yuán chū de nà yī wèi
+原初綠洲之初綻	yuán chū lǜ zhōu zhī chū zhàn
+原粹樹脂	yuán cuì shù zhī
+緣谷紫	yuán gǔ zǐ
+圓滾滾的易爆品	yuán gǔn gǔn de yì bào pǐn
+原海海草	yuán hǎi hǎi cǎo
+原海水刃	yuán hǎi shuǐ rèn
+原海異種	yuán hǎi yì zhǒng
+圓環裝置	yuán huán zhuāng zhì
+源火之聖座	yuán huǒ zhī shèng zuò
+原激化	yuán jī huà
+緣覺塔	yuán jué tǎ
+原木刀	yuán mù dāo
+元能構裝體	yuán néng gòu zhuāng tǐ
+元能構裝體·勘探機	yuán néng gòu zhuāng tǐ kān tàn jī
+元能構裝體·力場發生器	yuán néng gòu zhuāng tǐ lì chǎng fā shēng qì
+元能構裝體·重塑儀	yuán néng gòu zhuāng tǐ zhòng sù yí
+元能光束	yuán néng guāng shù
+元能光錐	yuán néng guāng zhuī
+元能火炬	yuán néng huǒ jù
+元能火種	yuán néng huǒ zhǒng
+元能尖碑	yuán néng jiān bēi
+元能沙鍾	yuán néng shā zhōng
+原神	yuán shén
+源生嵌合體	yuán shēng qiàn hé tǐ
+原石	yuán shí
+原始松脂	yuán shǐ sōng zhī
+原始胎海之水	yuán shǐ tāi hǎi zhī shuǐ
+元素	yuán sù
+元素爆發	yuán sù bào fā
+元素充能效率	yuán sù chōng néng xiào lǜ
+元素反應	yuán sù fǎn yìng
+元素方碑	yuán sù fāng bēi
+元素共鳴	yuán sù gòng míng
+元素護盾	yuán sù hù dùn
+原素花蜜	yuán sù huā mì
+元素精通	yuán sù jīng tōng
+元素抗性	yuán sù kàng xìng
+元素生命	yuán sù shēng mìng
+元素視野	yuán sù shì yě
+元素骰	yuán sù tóu
+元素戰技	yuán sù zhàn jì
+圓圓滾滾交叉火力	yuán yuán gǔn gǔn jiāo chā huǒ lì
+遠黛	yuǎn dài
+遠方的少女之心	yuǎn fāng de shào nǚ zhī xīn
+遠古聖山	yuǎn gǔ shèng shān
+遠國監司	yuǎn guó jiān sī
+遠國御用	yuǎn guó yù yòng
+遠海詩夏遊紀	yuǎn hǎi shī xià yóu jì
+遠海夷地的瑚枝	yuǎn hǎi yí dì de hú zhī
+遠海夷地的金枝	yuǎn hǎi yí dì de jīn zhī
+遠海夷地的瓊枝	yuǎn hǎi yí dì de qióng zhī
+遠海夷地的玉枝	yuǎn hǎi yí dì de yù zhī
+遠航之風	yuǎn háng zhī fēng
+遠呂羽氏遺事	yuǎn lǚ yǔ shì yí shì
+遠呂羽氏尊	yuǎn lǚ yǔ shì zūn
+遠眺之花	yuǎn tiào zhī huā
+約頓	yuē dùn
+約霍	yuē huò
+約卡	yuē kǎ
+約蓮妮	yuē lián nī
+約娜	yuē nà
+月菜	yuè cài
+月蕩海	yuè dàng hǎi
+躍動節拍響應法	yuè dòng jié pāi xiǎng yìng fǎ
+月感電	yuè gǎn diàn
+月光聯絡你我	yuè guāng lián xì nǐ wǒ
+月光鰭	yuè guāng qí
+月光中共舞	yuè guāng zhōng gòng wǔ
+月光奏鳴曲	yuè guāng zòu míng qǔ
+月桂	yuè guì
+月海亭	yuè hǎi tíng
+玥輝	yuè huī
+月結晶	yuè jié jīng
+月矩力	yuè jǔ lì
+月矩力試驗設計局	yuè jǔ lì shì yàn shè jì jú
+月蓮	yuè lián
+月靈	yuè líng
+月流奔引	yuè liú bēn yǐn
+月籠	yuè lóng
+月落銀	yuè luò yín
+鉞矛	yuè máo
+月色鰭翅	yuè sè qí chì
+月神	yuè shén
+越石村	yuè shí cūn
+越石丸	yuè shí wán
+月疏	yuè shū
+月髓	yuè suǐ
+月髓之像	yuè suǐ zhī xiàng
+月童的庫藏	yuè tóng de kù cáng
+樂團的晨光	yuè tuán de chén guāng
+月下的守望者	yuè xià de shǒu wàng zhě
+月下紀聞	yuè xià jì wén
+月下小酌	yuè xià xiǎo zhuó
+月引週巡之述演	yuè yǐn zhōu xún zhī shù yǎn
+月螢蟲	yuè yíng chóng
+月映仙蹤	yuè yìng xiān zōng
+月諭的半步舞	yuè yù de bàn bù wǔ
+月浴淵之鑰	yuè yù yuān zhī yào
+月浴之淵	yuè yù zhī yuān
+躍躍律動舞力聚會	yuè yuè lǜ dòng wǔ lì jù huì
+月綻放	yuè zhàn fàng
+月章星句	yuè zhāng xīng jù
+月兆祝賜	yuè zhào zhù cì
+月之暗面	yuè zhī àn miàn
+月之尋寶羅盤	yuè zhī xún bǎo luó pán
+月之印	yuè zhī yìn
+月中王國	yuè zhōng wáng guó
+雲淡	yún dàn
+雲翰社	yún hàn shè
+雲堇	yún jǐn
+雲來釣叟	yún lái diào sǒu
+雲來海	yún lái hǎi
+雲先生	yún xiān shēng
+雲巖裂葉	yún yán liè yè
+雲遮玉	yún zhē yù
+雲蒸奇遇記	yún zhēng qí yù jì
+蘊光凜狼	yùn guāng lǐn láng
+蕴光奇羊	yùn guāng qí yáng
+蘊光刃犀	yùn guāng rèn xī
+蘊光璇蛸	yùn guāng xuán shāo
+蘊光月幻蝶	yùn guāng yuè huàn dié
+蘊光月守宮	yùn guāng yuè shǒu gōng
+蘊火的幽墟	yùn huǒ de yōu xū
+蘊熱的背殼	yùn rè de bèi ké
+運輸局	yùn shū jú
+雜菇薈萃	zá gū huì cuì
+災悔	zāi huǐ
+栽種之法	zāi zhòng zhī fǎ
+在迴環的寧靜中	zài huí huán de níng jìng zhōng
+在開滿鮮花的草地上	zài kāi mǎn xiān huā de cǎo dì shàng
+在生命的寓所	zài shēng mìng de yù suǒ
+在他们都喝醉的夜里	zài tā men dōu hē zuì de yè lǐ
+在他鄉	zài tā xiāng
+在應許與遺忘之間	zài yīng xǔ yǔ yí wàng zhī jiān
+贊迪克	zàn dí kè
+暫留此影	zàn liú cǐ yǐng
+贊瑪蘭	zàn mǎ lán
+暫行之策	zàn xíng zhī cè
+藻海的尋蹤	zǎo hǎi de xún zōng
+棗椰	zǎo yē
+棗椰蜜糖	zǎo yē mì táng
+早柚	zǎo yòu
+灶神	zào shén
+澤拉沃米爾	zé lā wò mǐ ěr
+澤納娜	zé nà nà
+澤維爾	zé wéi ěr
+澤西切	zé xī qiè
+贈予她驚喜	zèng yǔ tā jīng xǐ
+扎爾卡婭	zhā ěr kǎ yà
+査霍爾	zhā huò ěr
+扎卡	zhā kǎ
+扎坎小吃攤	zhā kǎn xiǎo chī tān
+扎拉	zhā lā
+扎列斯卡婭	zhā liè sī kǎ yà
+扎洛賓娜	zhā luò bīn nà
+扎莫羅夫	zhā mò luó fū
+扎因	zhā yīn
+炸蝦豆球	zhá xiā dòu qiú
+炸魚薯條	zhá yú shǔ tiáo
+炸春鮮	zhà chūn xiān
+詐狂	zhà kuáng
+炸蘿蔔丸子	zhà luó bo wán zi
+炸肉排三明治	zhà ròu pái sān míng zhì
+摘星崖	zhāi xīng yá
+沾露蝦仁	zhān lù xiā rén
+譫妄聖主的容光	zhān wàng shèng zhǔ de róng guāng
+譫妄聖主的神面	zhān wàng shèng zhǔ de shén miàn
+譫妄聖主的朽敗	zhān wàng shèng zhǔ de xiǔ bài
+譫妄聖主的餘哀	zhān wàng shèng zhǔ de yú āi
+綻放	zhàn fàng
+戰歌吟唱時	zhàn gē yín chàng shí
+戰狂	zhàn kuáng
+戰狂的骨杯	zhàn kuáng de gǔ bēi
+戰狂的鬼面	zhàn kuáng de guǐ miàn
+戰狂的翎羽	zhàn kuáng de líng yǔ
+戰狂的薔薇	zhàn kuáng de qiáng wēi
+戰狂的時計	zhàn kuáng de shí jì
+戰士的鐵哨	zhàn shì de tiě shào
+長杓之章	zhǎng biāo zhī zhāng
+長鬢虎	zhǎng bìn hǔ
+長鬢虎羅闍	zhǎng bìn hǔ luó dū
+長柄武器	zhǎng bǐng wǔ qì
+長耳強襲者	zhǎng ěr qiáng xí zhě
+長頸角犀	zhǎng jǐng jiǎo xī
+長順	zhǎng shùn
+瘴雨蠻煙	zhàng yǔ mán yān
+朝露之時	zhāo lù zhī shí
+朝氣盒飯	zhāo qì hé fàn
+昭武翎羽	zhāo wǔ líng yǔ
+昭心	zhāo xīn
+啁哳之沙	zhāo zhā zhī shā
+爪爪土豆餅	zhǎo zhǎo tǔ dòu bǐng
+召喚王大獎賽	zhào huàn wáng dà jiǎng sài
+肇始之鄉	zhào shǐ zhī xiāng
+趙鐵牛	zhào tiě niú
+兆載永劫龍獸	zhào zǎi yǒng jié lóng shòu
+哲伯萊勒	zhé bó lái lēi
+折光的胚芽	zhé guāng de pēi yá
+折箭覓蹤	zhé jiàn mì zōng
+折脛谷	zhé jìng gǔ
+哲列茲諾夫	zhé liè zī nuò fū
+哲平	zhé píng
+真	zhēn
+偵察騎士	zhēn chá qí shì
+偵察騎士烤肉	zhēn chá qí shì kǎo ròu
+真·風神雜燴菜	zhēn fēng shén zá huì cài
+真葛廢都	zhēn gé fèi dōu
+珍貴的寶箱	zhēn guì de bǎo xiāng
+真劍鬥蟲大鬼王	zhēn jiàn dòu chóng dà guǐ wáng
+甄強	zhēn qiáng
+真實之月	zhēn shí zhī yuè
+真田	zhēn tián
+真味茶泡飯	zhēn wèi chá pào fàn
+珍餚霞蹤	zhēn yáo xiá zōng
+真語秘匣	zhēn yǔ mì xiá
+珍珠翡翠白玉湯	zhēn zhū fěi cuì bái yù tāng
+枕玉	zhěn yù
+陣代屋敷	zhèn dài wū fū
+鴆棘魚	zhèn jí yú
+振晶的複核實驗	zhèn jīng de fù hé shí yàn
+振晶的研究	zhèn jīng de yán jiū
+震雷連山密宮	zhèn léi lián shān mì gōng
+陣列推想大作戰	zhèn liè tuī xiǎng dà zuò zhàn
+鎮靈	zhèn líng
+鎮靈監牢	zhèn líng jiān láo
+鎮靈神龕	zhèn líng shén kān
+鎮靈之枝	zhèn líng zhī zhī
+鎮山之釘	zhèn shān zhī dīng
+鎮守之森	zhèn shǒu zhī sēn
+振袖秋風問紅葉	zhèn xiù qiū fēng wèn hóng yè
+蒸發	zhēng fā
+蒸汽鳥報	zhēng qì niǎo bào
+蒸汽鳥報社	zhēng qì niǎo bào shè
+征討領域	zhēng tǎo lǐng yù
+征討之花	zhēng tǎo zhī huā
+征戰勇者淬鍊之界	zhēng zhàn yǒng zhě cuì liàn zhī jiè
+整理後的筆記	zhěng lǐ hòu de bǐ jì
+證城	zhèng chéng
+正法矩書	zhèng fǎ jǔ shū
+正機之神	zhèng jī zhī shén
+證誓之明瞳	zhèng shì zhī míng tóng
+證悟木	zhèng wù mù
+正義	zhèng yì
+知比山	zhī bǐ shān
+織金紅綢	zhī jīn hóng chóu
+支離輪光	zhī lí lún guāng
+支離武備所	zhī lí wǔ bèi suǒ
+織識者的傾醉	zhī shí zhě de qīng zuì
+支援牌	zhī yuán pái
+織月者的曙色	zhī yuè zhě de shǔ sè
+執燈人	zhí dēng rén
+執燈人誓言	zhí dēng rén shì yán
+直江久政	zhí jiāng jiǔ zhèng
+執律庭	zhí lǜ tíng
+植絨草	zhí róng cǎo
+執望三千里	zhí wàng sān qiān lǐ
+執行官	zhí xíng guān
+指揮的禮帽	zhǐ huī de lǐ mào
+芷若	zhǐ ruò
+只是一次朝會	zhǐ shì yī cì zhāo huì
+紙影尋餚	zhǐ yǐng xún yáo
+紙映成戲	zhǐ yìng chéng xì
+志村勘兵衛	zhì cūn kān bīng wèi
+志村屋	zhì cūn wū
+至冬	zhì dōng
+至冬堡	zhì dōng bǎo
+至冬宮	zhì dōng gōng
+至冬宮的來信	zhì dōng gōng de lái xìn
+至冬國通史	zhì dōng guó tōng shǐ
+至冬皇家軌道運輸局	zhì dōng huáng jiā guǐ dào yùn shū jú
+至冬皇家能源協會	zhì dōng huáng jiā néng yuán xié huì
+至冬串燒	zhì dōng kǎo chuàn
+志華	zhì huá
+智慧	zhì huì
+智慧宮	zhì huì gōng
+智慧之神	zhì huì zhī shén
+智慧主之章	zhì huì zhǔ zhī zhāng
+稚嫩的尖齒	zhì nèn de jiān chǐ
+智巧靈蕈大競逐	zhì qiǎo líng xùn dà jìng zhú
+至少魚知道	zhì shǎo yú zhī dào
+智識之冕	zhì shí zhī miǎn
+智樹	zhì shù
+致水神	zhì shuǐ shén
+秩序水果團	zhì xù shuǐ guǒ tuán
+志璇	zhì xuán
+志遙	zhì yáo
+智中之寶·新計劃	zhì zhōng zhī bǎo xīn jì huà
+致自由之風	zhì zì yóu zhī fēng
+終北禱歌集	zhōng běi dǎo gē jí
+終北的夜行詩	zhōng běi de yè xíng shī
+終北遺嗣的哀榮	zhōng běi yí sì de āi róng
+終北遺嗣的禱獻	zhōng běi yí sì de dǎo xiàn
+終北遺嗣的煌熠	zhōng běi yí sì de huáng yì
+終北遺嗣的迷頑	zhōng běi yí sì de mí wán
+中度冰寒	zhōng dù bīng hán
+柊弘嗣	zhōng hóng sì
+鍾劍	zhōng jiàn
+鍾離	zhōng lí
+鍾離先生	zhōng lí xiān shēng
+終末番	zhōng mò fān
+終末嗟嘆之詩	zhōng mò jiē tàn zhī shī
+終末綠洲的守望者	zhōng mò lǜ zhōu de shǒu wàng zhě
+終幕的時計	zhōng mù de shí jì
+柊千里	zhōng qiān lǐ
+柊慎介	zhōng shèn jiè
+終天的閉幕曲	zhōng tiān de bì mù qū
+中西	zhōng xī
+中央實驗室遺址	zhōng yāng shí yàn shì yí zhǐ
+中野	zhōng yě
+終夜長塋	zhōng yè zhǎng yíng
+終有獨行之日	zhōng yǒu dú xíng zhī rì
+中原雜碎	zhōng yuán zá suì
+終至破曉	zhōng zhì pò xiǎo
+種子鏡	zhǒng zi jìng
+重擊	zhòng jī
+重甲護盾	zhòng jiǎ hù dùn
+重甲蟹	zhòng jiǎ xiè
+重拳出撃鴨	zhòng quán chū jī yā
+重熔片劑	zhòng róng piàn jì
+仲夏庭園	zhòng xià tíng yuán
+眾巖之裡	zhòng yán zhī lǐ
+重巖之意	zhòng yán zhī yì
+眾葉覺蕊	zhòng yè jué ruǐ
+重佐	zhòng zuǒ
+周本	zhōu běn
+週期訓演	zhōu qī xùn yǎn
+周遊百寶	zhōu yóu bǎi bǎo
+周遊壺靈	zhōu yóu hú líng
+朱赤引火幽蝶	zhū chì yǐn huǒ yōu dié
+珠鈿舫	zhū diàn fǎng
+諸國遊記	zhū guó yóu jì
+朱喙鵜鶘	zhū huì tí hú
+諸景巡禮	zhū jǐng xún lǐ
+朱老闆	zhū lǎo bǎn
+朱莉	zhū lì
+朱南	zhū nán
+茱萸	zhū yú
+朱羽古團雀	zhū yǔ gǔ tuán què
+逐花棋	zhú huā qí
+竹節	zhú jié
+逐浪野	zhú làng yě
+燭傘蘑菇	zhú sǎn mó gū
+逐響擂臺	zhú xiǎng lèi tái
+逐影獵人	zhú yǐng liè rén
+逐影庭	zhú yǐng tíng
+逐月符	zhú yuè fú
+逐月佳話	zhú yuè jiā huà
+逐月節	zhú yuè jié
+竺子	zhú zi
+主板調試問題集	zhǔ bǎn tiáo shì wèn tí jí
+主母	zhǔ mǔ
+築巢的增殖生命體	zhù cháo de zēng zhí shēng mìng tǐ
+柱殿中央區	zhù diàn zhōng yāng qū
+祝祭廳	zhù jì tīng
+鑄境研煉·無量疾戰	zhù jìng yán liàn wú liàng jí zhàn
+鑄砂勇士·叩問人	zhù shā yǒng shì kòu wèn rén
+鑄砂勇士·碎盾者	zhù shā yǒng shì suì dùn zhě
+鑄砂勇士·投矛手	zhù shā yǒng shì tóu máo shǒu
+祝聖交響樂	zhù shèng jiāo xiǎng yuè
+祝聖精華	zhù shèng jīng huá
+祝聖秘境	zhù shèng mì jìng
+祝聖油膏	zhù shèng yóu gāo
+築雲	zhù yún
+轉行總是令人焦慮	zhuǎn háng zǒng shì lìng rén jiāo lǜ
+轉轉特調	zhuǎn zhuǎn tè diào
+轉轉悠悠獸	zhuǎn zhuǎn yōu yōu shòu
+轉盤特調	zhuàn pán tè diào
+裝備牌	zhuāng bèi pái
+莊園烤鬆餅	zhuāng yuán kǎo sōng bǐng
+追溯求真	zhuī sù qiú zhēn
+追想練行	zhuī xiǎng liàn xíng
+追想練行·豪鬥篇	zhuī xiǎng liàn xíng háo dòu piān
+追想練行·烈趣篇	zhuī xiǎng liàn xíng liè qù piān
+追憶之風	zhuī yì zhī fēng
+追憶之注連	zhuī yì zhī zhù lián
+綴花之翎	zhuì huā zhī líng
+墜星山谷	zhuì xīng shān gǔ
+捉蟲小隊最後出擊	zhuō chóng xiǎo duì zuì hòu chū jī
+斫鋒之刃	zhuó fēng zhī rèn
+卓佳娜	zhuó jiā nà
+攫金鴉印	zhuó jīn yā yìn
+卓里克·謝斯特寧	zhuó lǐ kè xiè sī tè níng
+灼燃的燧原礦	zhuó rán de suì yuán kuàng
+濁水的一滴	zhuó shuǐ de yī dī
+濁水的一掬	zhuó shuǐ de yī jū
+濁水粉碎幻靈	zhuó shuǐ fěn suì huàn líng
+濁水幻靈	zhuó shuǐ huàn líng
+濁水幻靈剋星	zhuó shuǐ huàn líng kè xīng
+濁水噴吐幻靈	zhuó shuǐ pēn tǔ huàn líng
+卓新	zhuó xīn
+灼烜·霜夜靈嗣	zhuó xuǎn shuāng yè líng sì
+卓也	zhuó yě
+茁壯菌核	zhuó zhuàng jūn hé
+灼灼彩菊	zhuó zhuó cǎi jú
+茲白	zī bái
+茲梅伊	zī méi yī
+茲梅伊娜	zī méi yī nà
+茲納緬斯基	zī nà miǎn sī jī
+茲沃妮	zī wò nī
+子彈藤壺	zǐ dàn téng hú
+紫金漁鷗	zǐ jīn yú ōu
+紫晶塊	zǐ jīng kuài
+紫微	zǐ wēi
+紫苑雲霓	zǐ yuàn yún ní
+自動艦炮	zì dòng jiàn pào
+自謎域歸	zì mí yù guī
+自然哲學學院	zì rán zhé xué xué yuàn
+自體自身之塔	zì tǐ zì shēn zhī tǎ
+自由	zì yóu
+自有方圓	zì yǒu fāng yuán
+自在松石	zì zài sōng shí
+自在松石斷片	zì zài sōng shí duàn piàn
+自在松石塊	zì zài sōng shí kuài
+自在松石碎屑	zì zài sōng shí suì xiè
+子探測單元	zi tàn cè dān yuán
+棕鹿	zōng lù
+宗室長劍	zōng shì cháng jiàn
+宗室大劍	zōng shì dà jiàn
+宗室獵槍	zōng shì liè qiāng
+宗室秘法錄	zōng shì mì fǎ lù
+宗室面具	zōng shì miàn jù
+宗室時計	zōng shì shí jì
+宗室銀甕	zōng shì yín wèng
+宗室長弓	zōng shì zhǎng gōng
+宗室之花	zōng shì zhī huā
+宗室之翎	zōng shì zhī líng
+綜像勘錄儀	zōng xiàng kān lù yí
+總得喝一杯	zǒng děi hē yī bēi
+總務司	zǒng wù sī
+總站大廳	zǒng zhàn dà tīng
+縱聲歡唱	zòng shēng huān chàng
+走馬斬群魔	zǒu mǎ zhǎn qún mó
+走失的創意	zǒu shī de chuàng yì
+祖拜爾劇場	zǔ bài ěr jù chǎng
+祖爾宛	zǔ ěr wǎn
+阻勒隘	zǔ lēi ài
+祖莉亞·德斯特雷	zǔ lì yà dé sī tè léi
+祖潘科	zǔ pān kē
+祖遺廟宇	zǔ yí miào yǔ
+最初的大魔術	zuì chū de dà mó shù
+罪惡·非必要處理型	zuì è fēi bì yào chǔ lǐ xíng
+最高審判官	zuì gāo shěn pàn guān
+醉漢峽	zuì hàn xiá
+最後的審判	zuì hòu de shěn pàn
+最後的特諾奇茲托克人	zuì hòu de tè nuò qí zī tuō kè rén
+最後的問題	zuì hòu de wèn tí
+罪禍的終末	zuì huò de zhōng mò
+罪人	zuì rén
+罪人舞步旋	zuì rén wǔ bù xuán
+最勝紫金斷片	zuì shèng zǐ jīn duàn piàn
+最勝紫金碎屑	zuì shèng zǐ jīn suì xiè
+最勝紫晶	zuì shèng zǐ jīng
+最勝紫晶塊	zuì shèng zǐ jīng kuài
+最終遠射瞄準線	zuì zhōng yuǎn shè miáo zhǔn xiàn
+佐洛托娃	zuǒ luò tuō wá
+佐藤	zuǒ téng
+佐西摩斯	zuǒ xī mó sī
+佐婭·雪奈茨芙娜	zuǒ yà xuě nài cí fú nà
+左右加	zuǒ yòu jiā
+佐佐木	zuǒ zuǒ mù

@@ -1,0 +1,9 @@
+[project]
+name = "rime-genshin-dict"
+version = "0.1.0"
+description = "Rime dictionaries of Genshin Impact terms"
+requires-python = ">=3.13"
+dependencies = ["pypinyin"]
+
+[tool.uv]
+package = false

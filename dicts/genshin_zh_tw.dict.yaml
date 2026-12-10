@@ -1,0 +1,6589 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 原神詞庫（繁體中文）
+# Generated from https://github.com/xicri/genshin-langdata
+---
+name: genshin_zh_tw
+version: "2026-10-26"
+sort: by_weight
+...
+
+阿巴圖伊	a ba tu yi
+阿邦迪	a bang di
+阿貝多	a bei duo
+阿倍良久	a bei liang jiu
+阿笨	a ben
+阿布拉克	a bu la ke
+阿布帕隆	a bu pa long
+阿醜	a chou
+阿創	a chuang
+阿德菲	a de fei
+阿德娜	a de na
+阿咚	a dong
+阿嘟	a du
+阿多諾	a duo nuo
+阿爾伯特	a er bo te
+阿爾妲	a er da
+阿爾方斯	a er fang si
+阿爾卡季	a er ka ji
+阿爾肯迪	a er ken di
+阿爾帕	a er pa
+阿爾秋姆	a er qiu mu
+阿爾托	a er tuo
+阿爾沃	a er wo
+阿爾希普	a er xi pu
+阿爾謝尼	a er xie ni
+阿梵波諦	a fan bo di
+阿芬迪	a fen di
+阿釜	a fu
+阿伽婭	a ga ya
+阿格拉芬娜	a ge la fen na
+阿格莫	a ge mo
+阿瓜拉	a gua la
+阿桂	a gui
+阿漢格爾	a han ge er
+阿赫瑪爾	a he ma er
+阿赫瑪爾之須	a he ma er zhi xu
+阿赫瑪爾之眼	a he ma er zhi yan
+阿基姆	a ji mu
+阿賈克斯	a jia ke si
+阿卡馬	a ka ma
+阿卡特	a ka te
+阿科米蒂	a ke mi di
+阿克薩科夫	a ke sa ke fu
+阿克維莉娜	a ke wei li na
+阿克西妮婭	a ke xi ni ya
+阿拉夫	a la fu
+阿拉米	a la mi
+阿萊波夫	a lai bo fu
+阿萊夫	a lai fu
+阿萊娜	a lai na
+阿萊欣娜	a lai xin na
+阿蘭·吉約丹	a lan ji yue dan
+阿蕾奇諾	a lei qi nuo
+阿力	a li
+阿莉妲	a li da
+阿里夫	a li fu
+阿蓮佐	a lian zuo
+阿瑠	a liu
+阿隆	a long
+阿魯埃	a lu ai
+阿洛妮	a luo ni
+阿洛契卡	a luo qi ka
+阿羅夏	a luo xia
+阿瑪魯	a ma lu
+阿瑪茲亞	a ma zi ya
+阿麥	a mai
+阿帽	a mao
+阿茂	a mao
+阿蒙	a meng
+阿米娜	a mi na
+阿蘑娜	a mo na
+阿莫斯之弓	a mo si zhi gong
+阿穆茜華莉	a mu qian hua li
+阿納托爾	a na tuo er
+阿娜耶	a na ye
+阿諾	a nuo
+阿佩普	a pei pu
+阿佩普的綠洲守望者	a pei pu de lv zhou shou wang zhe
+阿讓托	a rang tuo
+阿如拌飯	a ru ban fan
+阿如村	a ru cun
+阿如的倒影	a ru de dao ying
+阿薩里格	a sa li ge
+阿莎莎·郎勃羅	a sha sha lang bo luo
+阿山婆	a shan po
+阿舎魯	a she lu
+阿順	a shun
+阿斯法德	a si fa de
+阿斯科	a si ke
+阿斯莫代	a si mo dai
+阿斯托洛吉斯·莫娜·梅姬斯圖斯	a si tuo luo ji si mo na mei ji si tu si
+阿索斯物質	a suo si wu zhi
+阿塔希耶	a ta xi ye
+阿泰	a tai
+阿特拉	a te la
+阿特拉號	a te la hao
+阿提	a ti
+阿甜	a tian
+阿圖科	a tu ke
+阿托	a tuo
+阿陀河谷	a tuo he gu
+阿託力	a tuo li
+阿託莎	a tuo sha
+阿瓦扎	a wa zha
+阿維絲	a wei si
+阿維蘇菈	a wei su la
+阿西木	a xi mu
+阿夏	a xia
+阿夏的寶庫	a xia de bao ku
+阿幸	a xing
+阿旭	a xu
+阿婭	a ya
+阿亞德瓦	a ya de wa
+阿義	a yi
+阿依瓦丁	a yi wa ding
+阿佑	a you
+阿尤	a you
+阿圓	a yuan
+阿扎爾	a zha er
+阿扎澤勒	a zha ze lei
+阿折羅造像	a zhe luo zao xiang
+阿直	a zhi
+愛貝爾	ai bei er
+皚塵與雪影	ai chen yu xue ying
+埃德	ai de
+埃德恩	ai de en
+艾德加	ai de jia
+埃德勒	ai de lei
+愛德琳	ai de lin
+艾德溫·伊斯丁豪斯	ai de wen yi si ding hao si
+艾迪絲博士	ai di si bo shi
+埃爾頓海溝	ai er dun hai gou
+艾爾菲	ai er fei
+艾爾海森	ai er hai sen
+埃爾欣根	ai er xin gen
+艾弗提爾維特	ai fu ti er wei te
+艾嘉莉亞	ai jia li ya
+愛可	ai ke
+艾珂	ai ke
+艾克貝特	ai ke bei te
+愛可菲	ai ke fei
+艾庫瓦	ai ku wa
+艾拉·馬斯克	ai la ma si ke
+愛拉尼	ai la ni
+愛萊妲	ai lai da
+愛萊莎	ai lai sha
+埃蘭	ai lan
+愛莉厄	ai li e
+埃利什卡	ai li shen ka
+艾莉絲	ai li si
+艾莉亞	ai li ya
+艾列爾	ai lie er
+艾琳	ai lin
+矮靈	ai ling
+哀鈴的餘響	ai ling de yu xiang
+愛龍人的平凡生活	ai long ren de ping fan sheng huo
+艾倫	ai lun
+艾倫德林	ai lun de lin
+艾蘿蒂	ai luo di
+埃洛雯	ai luo wen
+愛洛依絲	ai luo yi si
+愛瑪	ai ma
+艾瑪托	ai ma tuo
+艾玫嘉	ai mei jia
+艾梅莉埃	ai mei li ai
+艾米	ai mi
+艾慕	ai mu
+愛諾	ai nuo
+愛諾的工具箱	ai nuo de gong ju xiang
+愛茜蘑	ai qian mo
+愛瑟海黛	ai se hai dai
+埃斯蒙德	ai si meng de
+埃斯諾爾	ai si nuo er
+埃斯唐普	ai si tang pu
+埃斯特拉岡	ai si te la gang
+埃松	ai song
+艾維雷勒安	ai wei lei lei an
+愛維琳	ai wei lin
+哀敘冰玉	ai xu bing yu
+哀敘冰玉斷片	ai xu bing yu duan pian
+哀敘冰玉塊	ai xu bing yu kuai
+哀敘冰玉碎屑	ai xu bing yu sui xie
+愛依菈	ai yi la
+艾伊絲	ai yi si
+艾尤恩	ai you en
+埃澤	ai ze
+愛憎的赫斯珀利德斯	ai zeng de he si po li de si
+愛茲別妲	ai zi bie da
+埃茲莉	ai zi li
+安	an
+安柏	an bai
+暗處的規則	an chu de gui ze
+黯淡稜鏡	an dan leng jing
+安的故事	an de gu shi
+安德烈	an de lie
+安德烈維奇	an de lie wei qi
+安德烈亞斯	an de lie ya si
+安德留斯	an de liu si
+安東·羅傑	an dong luo jie
+安東·羅傑飛行器	an dong luo jie fei xing qi
+安東·梅利尼科夫	an dong mei li ni ke fu
+安東尼	an dong ni
+安杜	an du
+安菲薩	an fei sa
+安菲莎	an fei sha
+安格爾望	an ge er wang
+安固諸方之述演	an gu zhu fang zhi shu yan
+安潔婭	an jie ya
+安萊夫	an lai fu
+安洛絲	an luo si
+安眠處	an mian chu
+安眠奢想	an mian she xiang
+安娜	an na
+安娜絲塔夏·費奧多羅夫娜·雪奈茨娜婭	an na si ta xia fei ao duo luo fu na xue nai ci na ya
+安妮克	an ni ke
+安妮茲卡	an ni zi ka
+安普叔	an pu shu
+安切塔	an qie ta
+安全接敵實訓	an quan jie di shi xun
+安全運輸法則	an quan yun shu fa ze
+安饒之野	an rao zhi ye
+安塞姆	an sai mu
+黯色空殼	an se kong ke
+黯色空殼·近衛	an se kong ke jin wei
+黯色空殼·破陣	an se kong ke po zhen
+黯色空殼·旗令	an se kong ke qi ling
+安藤	an teng
+安提戈努斯	an ti ge nu si
+安田	an tian
+安條克	an tiao ke
+安託哈	an tuo ha
+安瓦蒂尼爾湖	an wa di ni er hu
+暗巷的酒與詩	an xiang de jiu yu shi
+暗巷獵手	an xiang lie shou
+暗巷閃光	an xiang shan guang
+暗夜英雄	an ye ying xiong
+昂吉安妮	ang ji an ni
+奧比奇	ao bi qi
+奧伯龍	ao bo long
+奧藏山	ao cang shan
+奧黛塔	ao dai ta
+奧多夫	ao duo fu
+奧爾科	ao er ke
+奧古洛夫鎮	ao gu luo fu zhen
+奧古斯都·洛夫萊斯	ao gu si dou luo fu lai si
+奥胡帝亞	ao hu di ya
+奥克佳布里斯卡婭	ao ke jia bu li si ka ya
+奧科蘭	ao ke lan
+奧克薩娜	ao ke sa na
+歐拉夫	ao la fu
+奧拉維	ao la wei
+奧雷勒	ao lei lei
+奧雷盧	ao lei lu
+奧列格	ao lie ge
+奧列寧娜	ao lie ning na
+奧羅巴斯	ao luo ba si
+奧羅巴斯之心	ao luo ba si zhi xin
+奧羅盧柯	ao luo lu ke
+奧摩斯港	ao mo si gang
+奥妮	ao ni
+奥尼	ao ni
+奥尼揚	ao ni yang
+奥涅戈夫	ao nie ge fu
+奧奇卡納塔	ao qi ka na ta
+奧奇坎	ao qi kan
+奧茜珀娃	ao qian po wa
+奧賽爾	ao sai er
+奥什卡里	ao shen ka li
+奧特	ao te
+奧維先尼科夫	ao wei xian ni ke fu
+奧烏茲	ao wu zi
+奥伊瓦	ao yi wa
+奧澤洛夫	ao ze luo fu
+奧茲	ao zi
+奧茲華爾多·赫芙那梵茵斯	ao zi hua er duo he fu na fan yin si
+芭芭拉·佩奇	ba ba la pei qi
+巴巴託斯	ba ba tuo si
+芭比洛斯	ba bi luo si
+巴比斯	ba bi si
+芭別爾·塔尼特	ba bie er ta ni te
+跋掣	ba che
+八重大人	ba chong da ren
+八重神子	ba chong shen zi
+八重堂	ba chong tang
+巴蒂斯特	ba di si te
+巴頓	ba dun
+巴爾	ba er
+巴爾科諾	ba er ke nuo
+跋爾松	ba er song
+芭爾瓦涅	ba er wa nie
+巴爾澤布	ba er ze bu
+巴甫洛夫	ba fu luo fu
+巴窟納瓦	ba ku na wa
+巴拉諾夫	ba la nuo fu
+巴萊卡	ba lai ka
+巴蘭	ba lan
+跋靈	ba ling
+巴螺迦	ba luo jia
+巴螺迦修那	ba luo jia xiu na
+巴曼尼德	ba man ni de
+巴穆恩	ba mu en
+八奇亂鬥	ba qi luan dou
+八奇仙	ba qi xian
+八衢姬之試煉	ba qu ji zhi shi lian
+八衢彥之試煉	ba qu yan zhi shi lian
+巴熱諾夫	ba re nuo fu
+巴沙爾	ba sha er
+跋松頂	ba song ding
+八醞島	ba yun dao
+百步禮擲	bai bu li zhi
+白梣木	bai cen mu
+白辰之環	bai chen zhi huan
+拜達港	bai da gang
+百代	bai dai
+擺渡人	bai du ren
+白堊	bai e
+白堊之章	bai e zhi zhang
+白堊之子	bai e zhi zi
+百合華	bai he hua
+白湖冬羽	bai hu dong yu
+白鵠騎士	bai hu qi shi
+白狐之野	bai hu zhi ye
+白樺雪葬地	bai hua xue zang di
+百貨奇貨	bai huo qi huo
+白駒逆旅	bai ju ni lv
+拜拉祖里	bai la zu li
+白浪拂沙	bai lang fu sha
+百雷遮羅	bai lei zhe luo
+白慄櫟木	bai li li mu
+白靈果	bai ling guo
+白靈果釀雞	bai ling guo niang ji
+白靈果派	bai ling guo pai
+白露區	bai lu qu
+白露與黑潮的序詩	bai lu yu hei chao de xu shi
+白馬仙人	bai ma xian ren
+白馬仙人在璃月港參觀白馬仙人	bai ma xian ren zai li yue gang can guan bai ma xian ren
+白冕宮	bai mian gong
+擘那	bai na
+百人一揆	bai ren yi kui
+百日白白音	bai ri bai bai yin
+白沙皇	bai sha huang
+擺設	bai she
+百識	bai shi
+白石與黃銅的造像	bai shi yu huang tong de zao xiang
+白淞隧道	bai song sui dao
+白淞鮮湯	bai song xian tang
+白淞鎮	bai song zhen
+白棠珍奇屋	bai tang zhen qi wu
+白鐵大劍	bai tie da jian
+白鐵塊	bai tie kuai
+拜託了我的狐仙宮司	bai tuo le wo de hu xian gong si
+白馱獸	bai tuo shou
+百味一縷	bai wei yi lv
+百聞	bai wen
+百無禁忌籙	bai wu jin ji lu
+拜希麥·五世	bai xi mai wu shi
+白先生	bai xian sheng
+百曉	bai xiao
+白夜	bai ye
+白夜國晨昏記	bai ye guo chen hun ji
+白夜國地理水文考	bai ye guo di li shui wen kao
+白夜似夢初醒	bai ye shi meng chu xing
+白銀伴星	bai yin ban xing
+白影劍	bai ying jian
+白纓槍	bai ying qiang
+白與黑的變奏舞	bai yu hei de bian zou wu
+白玉蘿蔔	bai yu luo bo
+白雨心絃	bai yu xin xian
+白之公主與六侏儒	bai zhi gong zhu yu liu zhu ru
+白醬時蔬燴肉	bai zhi shi shu hui rou
+白朮	bai zhu
+斑劫	ban jie
+斑斕色彩追逐戰	ban lan se cai zhui zhu zhan
+斑目百兵衛	ban mu bai bing wei
+班尼冒險團	ban ni mao xian tuan
+班尼特	ban ni te
+半永恆統轄矩陣	ban yong heng tong xia ju zhen
+伴月的小畫家·其二	ban yue de xiao hua jia qi er
+伴月的小畫家·其一	ban yue de xiao hua jia qi yi
+伴爪同行	ban zhao tong hang
+半自動錘鍛	ban zi dong chui duan
+爆炒肉片	bao chao rou pian
+報酬	bao chou
+爆彈丘丘人	bao dan qiu qiu ren
+寶兒	bao er
+報菲	bao fei
+薄紅蟹	bao hong xie
+暴擊率	bao ji lv
+寶玦口	bao jue kou
+爆米花	bao mi hua
+孢囊晶塵	bao nang jing chen
+寶商街	bao shang jie
+寶飾的焰劍	bao shi de yan jian
+寶石獨角魚	bao shi du jiao yu
+寶石閃閃	bao shi shan shan
+爆炎樹	bao yan shu
+飽飲之丘	bao yin zhi qiu
+寶藏歸離	bao zang gui li
+悲悼的聖所	bei dao de sheng suo
+北地貓	bei di mao
+北地蘋果燜肉	bei di ping guo men rou
+北地煙燻雞	bei di yan xun ji
+北斗	bei dou
+貝爾福	bei er fu
+北風的魂匣	bei feng de hun xia
+北風閃塵吹流	bei feng shan chen chui liu
+北風之環	bei feng zhi huan
+北風之狼的廟宇	bei feng zhi lang de miao yu
+北風之尾	bei feng zhi wei
+北港	bei gang
+北國銀行	bei guo yin hang
+碑碣的記錄	bei jie de ji lu
+被浸染的纓盔	bei jin ran de ying kui
+北境秘史	bei jing mi shi
+貝殻彩糖	bei ke cai tang
+悖理	bei li
+貝蓮	bei lian
+被憐愛的少女	bei lian ai de shao nv
+卑劣者的窮街陋巷	bei lie zhe de qiong jie lou xiang
+北陸單手劍原胚	bei lu dan shou jian yuan pei
+北陸法器原胚	bei lu fa qi yuan pei
+北陸弓原胚	bei lu gong yuan pei
+北陸雙手劍原胚	bei lu shuang shou jian yuan pei
+北陸長柄武器原胚	bei lu zhang bing wu qi yuan pei
+貝洛澤塞	bei luo ze sai
+碑銘的研究	bei ming de yan jiu
+貝妮蒂	bei ni di
+貝努	bei nu
+貝瑟·埃爾頓	bei se ai er dun
+貝蘇琪	bei su qi
+貝特	bei te
+貝雅特麗奇	bei ya te li qi
+備用法案	bei yong fa an
+杯中遙吟之詩	bei zhong yao yin zhi shi
+奔奔	ben ben
+奔狼的領主	ben lang de ling zhu
+奔狼嶺	ben lang ling
+本瑟姆	ben se mu
+本相元件	ben xiang yuan jian
+奔霄頌玉輪	ben xiao song yu lun
+奔行世間	ben xing shi jian
+蹦蹦炸彈	beng beng zha dan
+庇笛	bi di
+比夫蘢	bi fu long
+庇蘭	bi lan
+碧藍岩居蟹	bi lan yan ju xie
+比勒琪絲的哀歌	bi lei qi si de ai ge
+壁爐之家	bi lu zhi jia
+比羅	bi luo
+碧落之瓏	bi luo zhi long
+避讓之丘	bi rang zhi qiu
+畢塞爾特	bi sai er te
+彼塞姆斯基	bi sai mu si ji
+碧水原	bi shui yuan
+筆騰墨躍	bi teng mo yue
+必要手續	bi yao shou xu
+庇佑之冠	bi you zhi guan
+比約恩	bi yue en
+邊地薄餅	bian di bao bing
+遍結寒霜的傲骨	bian jie han shuang de ao gu
+便攜動力鋸	bian xie dong li ju
+便攜式空氣動力膠質泡生髮器	bian xie shi kong qi dong li jiao zhi pao sheng fa qi
+隨身軸承	bian xie zhou cheng
+變異雷史萊姆	bian yi lei shi lai mu
+別爾斯基	bie er si ji
+別蕾娜	bie lei na
+別斯特洛夫	bie si te luo fu
+繽紛蹈險奇行	bin fen dao xian qi xing
+繽紛馬卡龍	bin fen ma ka long
+鑌鐵沙丘	bin tie sha qiu
+冰醋栗	bing cu li
+冰醋栗冰淇淋	bing cu li bing qi lin
+冰彈丘丘人	bing dan qiu qiu ren
+冰盾丘丘暴徒	bing dun qiu qiu bao tu
+冰盾丘丘人	bing dun qiu qiu ren
+冰風迷途的勇士	bing feng mi tu de yong shi
+冰風組曲	bing feng zu qu
+冰宮密令	bing gong mi ling
+冰鉤鉤果汁	bing gou gou guo zhi
+冰箭丘丘人	bing jian qiu qiu ren
+冰晶蝶	bing jing die
+冰漂浮靈	bing piao fu ling
+冰魄蟲	bing po chong
+冰丘丘薩滿	bing qiu qiu sa man
+冰神	bing shen
+冰深淵法師	bing shen yuan fa shi
+併生嵌合胞	bing sheng qian he bao
+冰史萊姆	bing shi lai mu
+冰霜騙騙花	bing shuang pian pian hua
+冰霧花	bing wu hua
+冰霧花花朵	bing wu hua hua duo
+冰星果	bing xing guo
+冰雪故園的終期	bing xue gu yuan de zhong qi
+冰雪迷宮探行推演	bing xue mi gong tan xing tui yan
+冰螢	bing ying
+冰螢術士	bing ying shu shi
+冰之女皇	bing zhi nv huang
+波愛修斯	bo ai xiu si
+博比克	bo bi ke
+波波拉諾	bo bo la nuo
+缽參花	bo can hua
+波頓	bo dun
+波爾托	bo er tuo
+波格丹娜	bo ge dan na
+薄荷	bo he
+薄荷大福	bo he da fu
+薄荷豆湯	bo he dou tang
+薄荷果凍	bo he guo dong
+薄荷醬烤魚	bo he jiang kao yu
+薄荷曼果茶	bo he man guo cha
+薄荷泡泡糖	bo he pao pao tang
+薄荷樹莓飲	bo he shu mei yin
+狛荷屋	bo he wu
+波吉吉	bo ji ji
+博加托夫	bo jia tuo fu
+博來	bo lai
+波隆斯基	bo long si ji
+波亂月白經津	bo luan yue bai jing jin
+波洛	bo luo
+波洛維科娃	bo luo wei ke wa
+博蒙特工坊	bo meng te gong fang
+玻娜	bo na
+波尼尼	bo ni ni
+波奇奇	bo qi qi
+波傾浪覆	bo qing lang fu
+玻瑞亞斯	bo rui ya si
+博士	bo shi
+博斯	bo si
+伯特蘭	bo te lan
+薄田	bo tian
+博物通志·水國尋跡	bo wu tong zhi shui guo xun ji
+博彦	bo yan
+伯陽	bo yang
+波澤娜	bo ze na
+不敗陽焔之章	bu bai yang yan zhi zhang
+不卜廬	bu bo lu
+布布莉克	bu bu li ke
+補償原石	bu chang yuan shi
+不存在的國土	bu cun zai de guo tu
+布達諾娃	bu da nuo wa
+捕盜	bu dao
+不凋的絹華	bu diao de juan hua
+布丁島	bu ding dao
+不動玄石之相	bu dong xuan shi zhi xiang
+布爾采夫	bu er cai fu
+布法蒂公館	bu fa di gong guan
+捕風的歸客	bu feng de gui ke
+捕風的異鄉人	bu feng de yi xiang ren
+捕風瓶	bu feng ping
+布基納	bu ji na
+布蘭琪	bu lan qi
+布雷克	bu lei ke
+佈列松	bu lie song
+布柳什科	bu liu shen ke
+布倫妮	bu lun ni
+布洛克	bu luo ke
+布洛維諾夫	bu luo wei nuo fu
+不滅衍生造物	bu mie yan sheng zao wu
+不滅月華	bu mie yue hua
+布納馬	bu na ma
+布匹	bu pi
+不榮譽的試煉	bu rong yu de shi lian
+不思議分身幻夢	bu si yi fen shen huan meng
+不死者的哀鈴	bu si zhe de ai ling
+不死詛咒	bu si zu zhou
+不速之客	bu su zhi ke
+布圖琳娜	bu tu lin na
+布希柯	bu xi ke
+不祥的面具	bu xiang de mian ju
+布耶爾	bu ye er
+不移	bu yi
+步雲	bu yun
+部族紀聞	bu zu ji wen
+彩冰鎮	cai bing zhen
+彩彩洞	cai cai dong
+彩彩崖	cai cai ya
+菜菜子	cai cai zi
+裁斷	cai duan
+彩繪贈禮	cai hui zeng li
+採樵谷	cai qiao gu
+采若	cai ruo
+彩石頂	cai shi ding
+彩糖與薔薇的幻色頌	cai tang yu qiang wei de huan se song
+彩特琳德	cai te lin de
+彩鷂櫛春風	cai yao zhi chun feng
+裁葉萃光	cai ye cui guang
+才藏	cai zang
+殘毀的橫脊	can hui de heng ji
+殘毀的劍柄	can hui de jian bing
+殘火燈燭	can huo deng zhu
+參究故墟·穏健知行	can jiu gu xu wen jian zhi xing
+残酷嘟嘟蓮	can ku du du lian
+參量質變儀	can liang zhi bian yi
+餐食大事	can shi da shi
+殘失的焰劍	can shi de yan jian
+殘損的月鐵	can sun de yue tie
+殘像暗戰	can xiang an zhan
+參尋榮耀追遊錄	can xun rong yao zhui you lu
+蒼白的遺榮	cang bai de yi rong
+蒼白之火	cang bai zhi huo
+倉儲事務	cang chu shi wu
+蒼翠獵弓	cang cui lie gong
+蒼風高地	cang feng gao di
+蒼古自由之誓	cang gu zi you zhi shi
+藏窖靈漿的酣暢	cang jiao ling jiang de han chang
+藏窖靈漿的酩酊	cang jiao ling jiang de ming ding
+藏窖靈漿的斟酌	cang jiao ling jiang de zhen zhuo
+藏窖靈漿的恣意	cang jiao ling jiang de zi yi
+藏金盜寶鼬	cang jin dao bao you
+蒼晶螺	cang jing luo
+蒼晶區	cang jing qu
+藏雷野實	cang lei ye shi
+蒼礫蕊羽	cang li rui yu
+蒼靈鯉	cang ling li
+蒼漠囿土	cang mo you tu
+蒼遒的木靈長	cang qiu de mu ling zhang
+蒼絨狼	cang rong lang
+蒼天清風之翼	cang tian qing feng zhi yi
+蒼紋角杯	cang wen jiao bei
+蒼星軍勢的集結	cang xing jun shi de ji jie
+蒼星軍勢的鳴令	cang xing jun shi de ming ling
+蒼星軍勢的始動	cang xing jun shi de shi dong
+蒼星軍勢的征服	cang xing jun shi de zheng fu
+蒼耀	cang yao
+藏銀鴉印	cang yin ya yin
+藏影燈	cang ying deng
+草晶蝶	cao jing die
+草露	cao lu
+草漂浮靈	cao piao fu ling
+草丘丘薩滿	cao qiu qiu sa man
+草神	cao shen
+草神瞳共鳴石	cao shen tong gong ming shi
+草史萊姆	cao shi lai mu
+草原核	cao yuan he
+草之尋寶羅盤	cao zhi xun bao luo pan
+草之印	cao zhi yin
+草種子	cao zhong zi
+測定摹繪研學	ce ding mo hui yan xue
+測繪員蛋堡	ce hui yuan dan bao
+測距規	ce ju gui
+曾拋棄過去的人	ceng pao qi guo qu de ren
+曾我隅田流左近重衡	ceng wo yu tian liu zuo jin zhong heng
+層岩巨淵	ceng yan ju yuan
+層岩巨淵·地下礦區	ceng yan ju yuan di xia kuang qu
+層岩巨淵深遊記	ceng yan ju yuan shen you ji
+層岩巨淵尋訪記	ceng yan ju yuan xun fang ji
+茶博士劉蘇	cha bo shi liu su
+插電戰鬥方案	cha dian zhan dou fang an
+查爾斯	cha er si
+察爾瓦	cha er wa
+茶會多重奏	cha hui duo chong zou
+茶會序曲·花草香茶	cha hui xu qu hua cao xiang cha
+茶會序曲·拉花咖啡	cha hui xu qu la hua ka fei
+查帕莉	cha pa li
+查丘	cha qiu
+茶燻乳鴿	cha xun ru ge
+查耶維奇	cha ye wei qi
+柴門二郎	chai men er lang
+柴門惠理	chai men hui li
+柴門克巳	chai men ke si
+柴薪之丘	chai xin zhi qiu
+柴葉紫	chai ye zi
+禪那園	chan na yuan
+巉巖琢塑之樽	chan yan zuo su zhi zun
+常暗圓環	chang an yuan huan
+暢暢和她的小夥伴	chang chang he ta de xiao huo ban
+長岡秀滿	chang gang xiu man
+常九爺	chang jiu ye
+長驅直入	chang qu zhi ru
+常燃火種	chang ran huo zhong
+長生	chang sheng
+常勝傳說	chang sheng chuan shuo
+長生仙	chang sheng xian
+常世國龍蛇傳	chang shi guo long she chuan
+常世入口	chang shi ru kou
+常世之莢	chang shi zhi jia
+常夜	chang ye
+常夜靈廟	chang ye ling miao
+長夜燃火	chang ye ran huo
+長夜燧火的殘照	chang ye sui huo de can zhao
+長夜燧火的烈輝	chang ye sui huo de lie hui
+長夜燧火的明焰	chang ye sui huo de ming yan
+長夜燧火的餘燼	chang ye sui huo de yu jin
+長野原龍之介	chang ye yuan long zhi jie
+長野原煙花店	chang ye yuan yan hua dian
+長夜之誓	chang ye zhi shi
+朝倉	chao cang
+超導	chao dao
+超級大炮	chao ji da pao
+超激化	chao ji hua
+超級至尊披薩	chao ji zhi zun pi sa
+超厲害·大蘿蔔	chao li hai da luo bo
+超厲害魔法鑰匙	chao li hai mo fa yao shi
+朝向炎崖之路	chao xiang yan ya zhi lu
+潮湧之章	chao yong zhi zhang
+超越之匙	chao yue zhi shi
+超越之盞	chao yue zhi zhan
+超載	chao zai
+超綻放	chao zhan fang
+超重型陸巡艦·機動戰壘	chao zhong xing lu xun jian ji dong zhan lei
+掣電樹	che dian shu
+塵埃落定	chen ai luo ding
+沉波蜜桃	chen bo mi tao
+沉波之盞	chen bo zhi zhan
+塵歌壺	chen ge hu
+塵光七諭	chen guang qi yu
+沉積殘片	chen ji can pian
+沉積結塊	chen ji jie kuai
+沉積增生物	chen ji zeng sheng wu
+陳嬌花	chen jiao hua
+沉瓏淵	chen long yuan
+沉淪之心	chen lun zhi xin
+趁夢想氣息逗留	chen meng xiang qi xi dou liu
+沉眠之庭	chen mian zhi ting
+讖鳥	chen niao
+沉秋拾劍錄	chen qiu shi jian lu
+辰砂往生錄	chen sha wang sheng lu
+辰砂之紡錘	chen sha zhi fang chui
+塵世之鎖	chen shi zhi suo
+沉睡之國	chen shui zhi guo
+晨曦酒莊	chen xi jiu zhuang
+趁鮮花氣息逗留	chen xian hua qi xi dou liu
+晨星與月的曉歌	chen xing yu yue de xiao ge
+沉玉茶露	chen yu cha lu
+塵與燈的輓歌	chen yu deng de wan ge
+沉玉谷	chen yu gu
+塵之魔神	chen zhi mo shen
+沉重號角	chen zhong hao jiao
+承光的鱗羽	cheng guang de lin yu
+澄晶果粒餌	cheng jing guo li er
+澄晶實	cheng jing shi
+成就	cheng jiu
+乘浪的迴旋	cheng lang de hui xuan
+檉木	cheng mu
+承仙所託	cheng xian suo tuo
+程準列車馭法	cheng zhun lie che yu fa
+翅膀折斷的獵鷹	chi bang zhe duan de lie ying
+赤腹蘭鴴	chi fu lan heng
+螭骨劍	chi gu jian
+赤鸛	chi guan
+熾光獵獸	chi guang lie shou
+赤紅岩居蟹	chi hong yan ju xie
+赤紅一杵	chi hong yi chu
+吃虎魚刀	chi hu yu dao
+熾繪奇旅	chi hui qi lv
+熾魂鬥士的雪界之旅	chi hun dou shi de xue jie zhi lv
+熾魂鬥士戰記·第二冊	chi hun dou shi zhan ji di er ce
+持戟羽騎士	chi ji yu qi shi
+赤角石潰杵	chi jiao shi kui chu
+赤金的城墟	chi jin de cheng xu
+熾金之鍋	chi jin zhi guo
+赤鷲	chi jiu
+馳嵐·霜夜靈嗣	chi lan shuang ye ling si
+熾烈傳說·跨界亂鬥	chi lie chuan shuo kua jie luan dou
+熾烈的還魂詩	chi lie de huan hun shi
+熾烈的炎之魔女	chi lie de yan zhi mo nv
+赤龍之章	chi long zhi zhang
+馳輪車	chi lun che
+赤糜餌	chi mi er
+赤魔王	chi mo wang
+赤念果	chi nian guo
+熾熱騙騙花	chi re pian pian hua
+赤蕊	chi rui
+赤沙石板	chi sha shi ban
+赤沙之檻	chi sha zhi kan
+赤沙之杖	chi sha zhi zhang
+赤穗酒枡	chi sui jiu sheng
+池田總四郎	chi tian zong si lang
+熾鐵巨斧魚	chi tie ju fu yu
+赤土之王與三朝聖者	chi tu zhi wang yu san chao sheng zhe
+赤王	chi wang
+赤王陵	chi wang ling
+赤望臺	chi wang tai
+嗤笑之面	chi xiao zhi mian
+熾岩鬥士急流魚	chi yan dou shi ji liu yu
+赤羽團扇	chi yu tuan shan
+赤月	chi yue
+赤月之形	chi yue zhi xing
+赤璋城垣	chi zhang cheng yuan
+池中宅邸	chi zhong zhai di
+斥逐與驅散惡客	chi zhu yu qu san e ke
+熾鬃之獅	chi zong zhi shi
+衝鋒丘丘人	chong feng qiu qiu ren
+崇高大道	chong gao da dao
+憧憬	chong jing
+衝浪時光	chong lang shi guang
+沖天轉轉	chong tian zhuan zhuan
+重雲	chong yun
+抽	chou
+丑角	chou jue
+稠汁蔬菜燉肉	chou zhi shu cai dun rou
+觸不可及的戀人	chu bu ke ji de lian ren
+初誕靈焰	chu dan ling yan
+楚古諾夫	chu gu nuo fu
+初雷幽谷	chu lei you gu
+初露之源	chu lu zhi yuan
+楚普卡塔津	chu pu ka ta jin
+初生的濁水幻靈	chu sheng de zhuo shui huan ling
+初識暗淵毒瘴現	chu shi an yuan du zhang xian
+初始之翼	chu shi zhi yi
+楚儀	chu yi
+楚瑜商行	chu yu shang hang
+廚師的訴說	chu zi de su shuo
+串串三味	chuan chuan san wei
+傳說任務	chuan shuo ren wu
+傳說中的天蛇船	chuan shuo zhong de tian she chuan
+傳送錨點	chuan song mao dian
+船塢長劍	chuan wu chang jian
+傳心同視	chuan xin tong shi
+穿越煙帷與暗林	chuan yue yan wei yu an lin
+創生法·擬造陽華	chuang sheng fa ni zao yang hua
+創世結晶	chuang shi jie jing
+垂香木	chui xiang mu
+純白騎士	chun bai qi shi
+春景花房	chun jing hua fang
+純聖露滴的醴泉	chun sheng lu di de li quan
+純聖露滴的濾渣	chun sheng lu di de lv zha
+純聖露滴的凝華	chun sheng lu di de ning hua
+純聖露滴的真粹	chun sheng lu di de zhen cui
+純水精靈	chun shui jing ling
+純水流華	chun shui liu hua
+純水騎士	chun shui qi shi
+春曦畫桃符	chun xi hua tao fu
+春香窯	chun xiang yao
+賜福森林	ci fu sen lin
+刺葵木	ci kui mu
+刺梨小徑	ci li xiao jing
+刺梨岩	ci li yan
+刺梨鎮	ci li zhen
+刺玫會	ci mei hui
+刺身拼盤	ci shen pin pan
+此詩送此城	ci shi song ci cheng
+慈水怒濤之翼	ci shui nu tao zhi yi
+茨韋特科夫	ci wei te ke fu
+慈心	ci xin
+辭行久遠之軀	ci xing jiu yuan zhi qu
+蔥蘢之願	cong long zhi yuan
+叢沈	cong shen
+從一案到另一案	cong yi an dao ling yi an
+簇火讚歌	cu huo zan ge
+摧冰而行的執望	cui bing er xing de zhi wang
+璀璨原鑽	cui can yuan zuan
+翠草之龍	cui cao zhi long
+脆脆雞腿堡	cui cui ji tui bao
+脆脆烤肉	cui cui kao rou
+萃華木	cui hua mu
+淬金冷玉	cui jin leng yu
+翠玦坡	cui jue po
+翠翎恐蕈	cui ling kong xun
+翠綠的獵人之冠	cui lv de lie ren zhi guan
+翠綠獵人的篤定	cui lv lie ren de du ding
+翠綠獵人的容器	cui lv lie ren de rong qi
+翠綠之影	cui lv zhi ying
+萃凝晶	cui ning jing
+脆弱的骨片	cui ruo de gu pian
+脆弱樹脂	cui ruo shu zhi
+村上	cun shang
+寸心餘響	cun xin yu xiang
+嵯峨群峰之翼	cuo e qun feng zhi yi
+錯憶尋跡	cuo yi xun ji
+大巴扎	da ba zha
+大病初癒	da bing chu yu
+大赤沙海	da chi sha hai
+大慈樹王	da ci shu wang
+達達利亞	da da li ya
+達達烏帕谷	da da wu pa gu
+大盜電德·米勒傳奇	da dao dian de mi lei chuan qi
+大地紀行	da di ji xing
+達爾戈	da er ge
+達爾維什	da er wei shen
+大方廣	da fang guang
+大風機關	da feng ji guan
+大風紀官	da feng ji guan
+大和田	da he tian
+大黃金盜寶鼬	da huang jin dao bao you
+大黃金吮指雞	da huang jin shun zhi ji
+大桔騎士	da ju qi shi
+大靈	da ling
+達馬山	da ma shan
+大夢的醒轉	da meng de xing zhuan
+大迷糊	da mi hu
+大魔法師的試煉之旅	da mo fa shi de shi lian zhi lv
+達莫維百貨	da mo wei bai huo
+達妮卡	da ni ka
+達尼拉	da ni la
+達妮什瓦	da ni shen wa
+大日御輿	da ri yu yu
+大肉丸	da rou wan
+達什科夫	da shen ke fu
+大生意	da sheng yi
+打手丘丘人	da shou qiu qiu ren
+大樹·紮根態	da shu zha gen tai
+大天使海兔	da tian shi hai tu
+大鐵塊	da tie kuai
+大團長	da tuan zhang
+大碗茶	da wan cha
+大喜兒	da xi er
+大賢者	da xian zhe
+大小姐	da xiao jie
+大型冰史萊姆	da xing bing shi lai mu
+大型草史萊姆	da xing cao shi lai mu
+大型風史萊姆	da xing feng shi lai mu
+大型火史萊姆	da xing huo shi lai mu
+大型狂蔓隙境原體	da xing kuang man xi jing yuan ti
+大型雷史萊姆	da xing lei shi lai mu
+大型水史萊姆	da xing shui shi lai mu
+大型碎石隙境原體	da xing sui shi xi jing yuan ti
+大型巖史萊姆	da xing yan shi lai mu
+大雪豬王	da xue zhu wang
+達伊尼爾	da yi ni er
+大英雄的經驗	da ying xiong de jing yan
+大掌書	da zhang shu
+大壮	da zhuang
+待訪曙光	dai fang shu guang
+玳龜	dai gui
+代價	dai jia
+代理團長	dai li tuan zhang
+黛絲蕾	dai si lei
+戴因	dai yin
+戴因斯雷布	dai yin si lei bu
+蛋包飯	dan bao fan
+蛋包飯圓舞曲	dan bao fan yuan wu qu
+彈彈菇	dan dan gu
+丹迪	dan di
+彈弓	dan gong
+丹頸長翎䴉	dan jing zhang ling huan
+蛋捲螺栓	dan juan luo shuan
+丹砂崖	dan sha ya
+單手劍	dan shou jian
+彈無虛發	dan wu xu fa
+丹尤莎·謝斯特寧	dan you sha xie si te ning
+鐺鐺七分甜	dang dang qi fen tian
+盜寶團	dao bao tuan
+盜寶團·冰之藥劑師	dao bao tuan bing zhi yao ji shi
+盜寶團·斥候	dao bao tuan chi hou
+盜寶團·粉碎者	dao bao tuan fen sui zhe
+盜寶團·海上男兒	dao bao tuan hai shang nan er
+盜寶團·火之藥劑師	dao bao tuan huo zhi yao ji shi
+盜寶團·掘墓者	dao bao tuan jue mu zhe
+盜寶團·雷之藥劑師	dao bao tuan lei zhi yao ji shi
+盜寶團·拳術家	dao bao tuan quan shu jia
+盜寶團·神射手	dao bao tuan shen she shou
+盜寶團·水之藥劑師	dao bao tuan shui zhi yao ji shi
+盜寶團·雜工	dao bao tuan za gong
+盜寶鼬	dao bao you
+道成林	dao cheng lin
+稻城螢美	dao cheng ying mei
+到燈塔去	dao deng ta qu
+導光四面體	dao guang si mian ti
+盜火賢者	dao huo xian zhe
+刀劍成夢	dao jian cheng meng
+悼靈花	dao ling hua
+導能繪卷	dao neng hui juan
+導能原盤·跋尾	dao neng yuan pan ba wei
+導能原盤·緒論	dao neng yuan pan xu lun
+導能原盤·引理	dao neng yuan pan yin li
+稻妻	dao qi
+稻妻城	dao qi cheng
+稻妻秘見錄	dao qi mi jian lu
+稻妻時尚入門	dao qi shi shang ru men
+稻妻銷售員	dao qi xiao shou yuan
+蹈刃破決	dao ren po jue
+盜亦無道	dao yi wu dao
+島政興	dao zheng xing
+道子	dao zi
+德安公	de an gong
+德巴內	de ba nei
+德波大蛋糕·絢麗型	de bo da dan gao xuan li xing
+德波大飯店	de bo da fan dian
+德波小蛋糕·改良型	de bo xiao dan gao gai liang xing
+得償所願的尋寶之旅	de chang suo yuan de xun bao zhi lv
+德爾斐·皮托呢	de er fei pi tuo ne
+德貴	de gui
+德克斯特	de ke si te
+德拉蘿詩	de la luo shi
+德肋庇革勞諾之箭	de le bi ge lao nuo zhi jian
+的粒果片片	de li guo pian pian
+德洛菲婭	de luo fei ya
+德羅茲多娃	de luo zi duo wa
+德米安	de mi an
+德米多夫	de mi duo fu
+德皮耶裡	de pi ye li
+德文特	de wen te
+德沃沙克	de wo sha ke
+得閒飲茶	de xian yin cha
+德長	de zhang
+燈後勤績	deng hou qin ji
+等量交換	deng liang jiao huan
+燈下演武	deng xia yan wu
+燈之妖精	deng zhi yao jing
+迪奧娜·凱茨萊茵	di ao na kai ci lai yin
+狄奧提瑪	di ao ti ma
+第八席	di ba xi
+滌塵鈴	di chen ling
+迪爾菲	di er fei
+地方傳奇	di fang chuan qi
+迪弗	di fu
+迪芙妲鰩	di fu da yao
+迪弗舊窟	di fu jiu ku
+荻花洲	di hua zhou
+帝皇的決斷	di huang de jue duan
+笛劍	di jian
+滌淨青金	di jing qing jin
+滌淨青金斷片	di jing qing jin duan pian
+滌淨青金塊	di jing qing jin kuai
+滌淨青金碎屑	di jing qing jin sui xie
+蒂萊爾	di lai er
+蒂蕾娜	di lei na
+地靈龕	di ling kan
+迪盧克·萊艮芬德	di lu ke lai gen fen de
+蒂瑪烏斯	di ma wu si
+地脈	di mai
+地脈的舊枝	di mai de jiu zhi
+地脈的枯葉	di mai de ku ye
+地脈的新芽	di mai de xin ya
+地脈衍出·藏金之花	di mai yan chu cang jin zhi hua
+地脈衍出·啟示之花	di mai yan chu qi shi zhi hua
+地脈異常	di mai yi chang
+地脈移湧	di mai yi yong
+地脈鎮石	di mai zhen shi
+地脈之花	di mai zhi hua
+狄米特列夫	di mi te lie fu
+地面礦區	di mian kuang qu
+迪娜澤黛·呼瑪伊	di na ze dai hu ma yi
+第十一席	di shi yi xi
+笛特	di te
+地頭蛇	di tou she
+蒂圖	di tu
+迪希雅	di xi ya
+地下水澤	di xia shui ze
+迪亞法飯店	di ya fa fan dian
+蒂亞戈	di ya ge
+地獄	di yu
+低語森林	di yu sen lin
+地域特產	di yu te chan
+地中的香海	di zhong de xiang hai
+地中之鹽	di zhong zhi yan
+諦蹤匿行	di zong ni xing
+電氣騙騙花	dian qi pian pian hua
+電氣水晶	dian qi shui jing
+電壓衝鋒	dian ya chong feng
+電影機	dian ying ji
+調查小隊隊長	diao cha xiao dui dui zhang
+凋零	diao ling
+凋零彈	diao ling dan
+雕貓之法	diao mao zhi fa
+雕琢童心	diao zhuo tong xin
+蝶變	die bian
+迭躍	die yue
+叮鈴哐啷大作戰	ding ling kuang lang da zuo zhan
+叮鈴哐啷蛋卷工坊	ding ling kuang lang dan juan gong fang
+叮鈴哐啷軍團	ding ling kuang lang jun tuan
+咚咚嘭嘭	dong dong peng peng
+咚咚小圓帽	dong dong xiao yuan mao
+東風的吐息	dong feng de tu xi
+東風之翎	dong feng zhi ling
+東風之爪	dong feng zhi zhao
+冬國仕女	dong guo shi nv
+東花坊時雨	dong hua fang shi yu
+冬極白星	dong ji bai xing
+凍結	dong jie
+冬凌草	dong ling cao
+冬妮婭	dong ni ya
+冬契軍	dong qi jun
+東升	dong sheng
+洞天寶錢	dong tian bao qian
+鬥蟲	dou chong
+鬥魂試練	dou hun shi lian
+鬥棘魚	dou ji yu
+渡邊	du bian
+督察長祭刀	du cha zhang ji dao
+嘟嘟大魔王	du du da mo wang
+嘟嘟光盾	du du guang dun
+嘟嘟可	du du ke
+嘟嘟可爆轟大亂鬥	du du ke bao hong da luan dou
+嘟嘟可故事集	du du ke gu shi ji
+嘟嘟可轟轟奇遇記	du du ke hong hong qi yu ji
+嘟嘟可滿壘大傳球	du du ke man lei da chuan qiu
+嘟嘟可砰砰歷險記	du du ke peng peng li xian ji
+嘟嘟蓮	du du lian
+嘟嘟蓮海鮮羹	du du lian hai xian geng
+渡厄廳	du e ting
+渡過烈火的賢人	du guo lie huo de xian ren
+渡火者的煎熬	du huo zhe de jian ao
+渡火者的解脫	du huo zhe de jie tuo
+渡火者的決絕	du huo zhe de jue jue
+渡火者的醒悟	du huo zhe de xing wu
+渡火者的智慧	du huo zhe de zhi hui
+杜吉耶	du ji ye
+獨家秘聞·美食專欄	du jia mi wen mei shi zhuan lan
+鍍金旅團	du jin lv tuan
+鍍金旅團·白日鳴雷	du jin lv tuan bai ri ming lei
+鍍金旅團·熾沙敘事人	du jin lv tuan chi sha xu shi ren
+鍍金旅團·熾陽凝冰	du jin lv tuan chi yang ning bing
+鍍金旅團·刀舞者	du jin lv tuan dao wu zhe
+鍍金旅團·機弩兵	du jin lv tuan ji nu bing
+鍍金旅團·靈風獵手	du jin lv tuan ling feng lie shou
+鍍金旅團·魔巖役使	du jin lv tuan mo yan yi shi
+鍍金旅團·破陣者	du jin lv tuan po zhen zhe
+鍍金旅團·沙中淨水	du jin lv tuan sha zhong jing shui
+鍍金旅團·鴉喙戟手	du jin lv tuan ya hui ji shou
+鍍金旅團·葉輪舞者	du jin lv tuan ye lun wu zhe
+鍍金旅團·陣前斧手	du jin lv tuan zhen qian fu shou
+杜拉夫·凱茨萊茵	du la fu kai ci lai yin
+渡來禽肉	du lai qin rou
+杜蘭	du lan
+杜林	du lin
+杜麥尼	du mai ni
+獨門秘法	du men mi fa
+獨木難支	du mu nan zhi
+杜納塔斯	du na ta si
+杜南納前進站	du nan na qian jin zhan
+賭聖遺物	du sheng yi wu
+杜斯塔婭	du si ta ya
+杜塔	du ta
+賭徒	du tu
+毒蠍	du xie
+獨眼小僧	du yan xiao seng
+杜佐洛夫	du zuo luo fu
+斷浪長鰭	duan lang zhang qi
+椴木	duan mu
+煅石之輪	duan shi zhi lun
+斷罪之皇女	duan zui zhi huang nv
+堆高高	dui gao gao
+對沙蟲用殺蟲炮	dui sha chong yong sha chong pao
+隊長	dui zhang
+墩墩桃	dun dun tao
+鈍角犀	dun jiao xi
+敦克哈斯	dun ke ha si
+頓斯科	dun si ke
+遁玉陵	dun yu ling
+多巴	duo ba
+多布菈娃	duo bu la wa
+多彩之森	duo cai zhi sen
+多達馬尼	duo da ma ni
+多多燒	duo duo shao
+多莉·桑歌瑪哈巴依	duo li sang ge ma ha ba yi
+多洛霍夫	duo luo huo fu
+多尼婭	duo ni ya
+多人遊戲	duo ren you xi
+墮天的落羽	duo tian de luo yu
+多托雷	duo tuo lei
+掇星攫辰天君	duo xing jue chen tian jun
+厄布拉神柱	e bu la shen zhu
+厄代爾	e dai er
+鱷鱷炮炮	e e pao pao
+厄爾蜜	e er mi
+厄歌莉婭	e ge li ya
+厄卡特爾	e ka te er
+厄裡那斯	e li na si
+噩夢的溫床	e meng de wen chuang
+厄瑞玻斯	e rui bo si
+厄瑞玻斯的秘密	e rui bo si de mi mi
+厄舍	e she
+厄水之禍	e shui zhi huo
+惡王丸	e wang wan
+鱷型渦流聚引原理鱷式外甲海戰用重型艦炮式娛樂水球發射炮	e xing wo liu ju yin yuan li e shi wai jia hai zhan yong zhong xing jian pao shi yu le shui qiu fa she pao
+噩影澤地	e ying ze di
+鱷魚大王	e yu da wang
+鱷魚肉乾	e yu rou gan
+恩波索	en bo suo
+恩胡馬	en hu ma
+恩孔加	en kong jia
+恩裡	en li
+厄尼斯特	en nei si te
+恩鐵戈	en tie ge
+二重身	er chong shen
+二淨甸	er jing dian
+二十九海洋代伊聯盟	er shi jiu hai yang dai yi lian meng
+二相恆光元件	er xiang heng guang yuan jian
+二相噬光元件	er xiang shi guang yuan jian
+法德瓦	fa de wa
+法厄同	fa e tong
+法厄同們全跳舞	fa e tong men quan tiao wu
+法爾伽	fa er ga
+法爾伽的私房錢	fa er ga de si fang qian
+發光仙靈	fa guang xian ling
+發酵果實汁	fa jiao guo shi zhi
+法潔歐	fa jie ou
+法傑伊	fa jie yi
+法拉	fa la
+法拉娜	fa la na
+法留納	fa liu na
+法留納法寶	fa liu na fa bao
+法留納神機	fa liu na shen ji
+琺露珊	fa lu shan
+琺露珊前輩	fa lu shan qian bei
+法邏斯燈塔	fa luo si deng ta
+伐難	fa nan
+法涅斯	fa nie si
+法器	fa qi
+法斯賓德	fa si bin de
+發條公主	fa tiao gong zhu
+發條機關	fa tiao ji guan
+範兵衛	fan bing wei
+範二爺	fan er ye
+繁光軀外骸	fan guang qu wai hai
+繁花鬥士急流魚	fan hua dou shi ji liu yu
+繁花之語	fan hua zhi yu
+反抗軍	fan kang jun
+梵米爾	fan mi er
+反曲弓	fan qu gong
+飯糰	fan tuan
+帆影遊風	fan ying you feng
+翻魚攪浪	fan yu jiao lang
+防潮藥劑	fang chao yao ji
+防塵藥劑	fang chen yao ji
+放電石	fang dian shi
+防風藥劑	fang feng yao ji
+方格爾	fang ge er
+方塊戲法	fang kuai xi fa
+方妮雅	fang ni ya
+芳年	fang nian
+放牛的	fang niu de
+放熱瓶	fang re ping
+方入巨淵初探勘	fang ru ju yuan chu tan kan
+仿若無因飄落的輕雨	fang ruo wu yin piao luo de qing yu
+防沙壁	fang sha bi
+仿生摹行	fang sheng mo xing
+放鬆時間	fang song shi jian
+方向逆心	fang xiang ni xin
+紡夜天鏡	fang ye tian jing
+防禦力	fang yu li
+紡月的夜歌	fang yue de ye ge
+放逐者的荒歌	fang zhu zhe de huang ge
+紡墜終久之夢	fang zhui zhong jiu zhi meng
+費奧潘·謝爾蓋耶維奇·維克塞	fei ao pan xie er gai ye wei qi wei ke sai
+飛迸湍流大作戰	fei beng tuan liu da zuo zhan
+飛迸湍流二重奏	fei beng tuan liu er chong zou
+飛彩鐫流年	fei cai juan liu nian
+飛船休眠艙	fei chuan xiu mian cang
+費迪南德	fei di nan de
+菲多赫	fei duo he
+菲爾戈黛特	fei er ge dai te
+菲爾曼	fei er man
+菲爾納斯	fei er na si
+非法飄蕩	fei fa piao dang
+緋紅玉髓	fei hong yu sui
+緋花之壺	fei hua zhi hu
+肺棘魚	fei ji yu
+菲樂絲	fei le si
+飛雷之弦振	fei lei zhi xian zhen
+菲莉吉絲	fei li ji si
+菲利斯·尤格	fei li si you ge
+菲林斯	fei lin si
+費盧妮婭	fei lu ni ya
+菲洛梅娜	fei luo mei na
+飛帽匠戲法	fei mao jiang xi fa
+菲米尼	fei mi ni
+緋木村	fei mu cun
+朏魄含光	fei po han guang
+飛漆濺彩	fei qi jian cai
+飛泉遊隙	fei quan you xi
+緋沙鹽沼	fei sha yan zhao
+飛蛇	fei she
+費索勒	fei suo lei
+飛天大御劍	fei tian da yu jian
+飛天御劍	fei tian yu jian
+飛鼯	fei wu
+飛向天空的約定	fei xiang tian kong de yue ding
+菲謝爾·馮·露弗施洛斯·那菲多特	fei xie er feng lu fu shi luo si na fei duo te
+菲謝爾皇女夜譚	fei xie er huang nv ye tan
+飛行堇瓜	fei xing jin gua
+菲耶蒂娜	fei ye di na
+飛螢	fei ying
+緋櫻餅	fei ying bing
+飛蠅假餌	fei ying jia er
+緋櫻天婦羅	fei ying tian fu luo
+緋櫻蝦仙貝	fei ying xia xian bei
+緋櫻繡球	fei ying xiu qiu
+非有非無之籠	fei you fei wu zhi long
+翡玉法珠	fei yu fa zhu
+翡玉斧槍魚	fei yu fu qiang yu
+飛玉趣擲	fei yu qu zhi
+翡玉什錦袋	fei yu shi jin dai
+緋雲坡	fei yun po
+飛雲商會	fei yun shang hui
+非自願的祭獻	fei zi yuan de ji xian
+紛變繁相豪武譚	fen bian fan xiang hao wu tan
+芬德	fen de
+芬德尼爾之頂	fen de ni er zhi ding
+芬恩	fen en
+焚風試煉處	fen feng shi lian chu
+焚盡的熾炎魔女	fen jin de chi yan mo nv
+焚盡之環	fen jin zhi huan
+分流識海	fen liu shi hai
+焚燃·大靈顯化身	fen ran da ling xian hua shen
+粉碎之冰	fen sui zhi bing
+焚曜千陽	fen yao qian yang
+焚真之天象	fen zhen zhi tian xiang
+楓	feng
+鋒	feng
+風暴後遺症	feng bao hou yi zheng
+蜂巢	feng chao
+風車菊	feng che ju
+風車鎮	feng che zhen
+楓達	feng da
+楓丹	feng dan
+楓丹地靈龕之鑰	feng dan di ling kan zhi yao
+楓丹動能工程科學研究院	feng dan dong neng gong cheng ke xue yan jiu yuan
+楓丹動能工程科學研究院區	feng dan dong neng gong cheng ke xue yan jiu yuan qu
+楓丹動物寓言集	feng dan dong wu yu yan ji
+楓丹科學院	feng dan ke xue yuan
+楓丹廷	feng dan ting
+楓丹廷區	feng dan ting qu
+楓丹洋蔥湯	feng dan yang cong tang
+風滾草	feng gun cao
+楓紅之章	feng hong zhi zhang
+風后寶礦	feng hou bao kuang
+風花的呼吸	feng hua de hu xi
+風花節	feng hua jie
+風紀官	feng ji guan
+風晶蝶	feng jing die
+風來人劍鬥綺譚	feng lai ren jian dou qi tan
+風龍廢墟	feng long fei xu
+封魔繪卷	feng mo hui juan
+風魔龍	feng mo long
+楓木	feng mu
+豐年有餘	feng nian you yu
+風漂浮靈	feng piao fu ling
+風起地	feng qi di
+風起風息	feng qi feng xi
+風起鶴歸	feng qi he gui
+風起微瀾	feng qi wei lan
+風起之日	feng qi zhi ri
+風丘丘薩滿	feng qiu qiu sa man
+豐饒的祝願	feng rao de zhu yuan
+豐饒綠洲	feng rao lv zhou
+鋒刃林澤	feng ren lin ze
+豐稔之賜	feng ren zhi ci
+風沙轟鳴	feng sha hong ming
+風神	feng shen
+風神瞳共鳴石	feng shen tong gong ming shi
+風神與蒙德	feng shen yu meng de
+風神雜燴菜	feng shen za hui cai
+風史萊姆	feng shi lai mu
+風蝕沙蟲	feng shi sha chong
+風停了	feng ting le
+風物留影	feng wu liu ying
+風物之歌	feng wu zhi ge
+風物之詩琴	feng wu zhi shi qin
+風息花	feng xi hua
+縫隙間的夢	feng xi jian de meng
+風息山	feng xi shan
+風仙	feng xian
+風嘯山坡	feng xiao shan po
+風信之鋒	feng xin zhi feng
+風行迷蹤	feng xing mi zong
+風行迷蹤·謀策之局	feng xing mi zong mou ce zhi ju
+風役人	feng yi ren
+風鷹劍	feng ying jian
+風湧的高崖	feng yong de gao ya
+風佑之羽球	feng you zhi yu qiu
+楓原萬葉	feng yuan wan ye
+逢嶽之野	feng yue zhi ye
+豐運	feng yun
+風之厄靈	feng zhi e ling
+風之尋寶羅盤	feng zhi xun bao luo pan
+風之翼	feng zhi yi
+風之印	feng zhi yin
+風種子	feng zhong zi
+否定裁斷	fou ding cai duan
+伏鰲谷	fu ao gu
+復地重天	fu di zhong tian
+浮光鳴召	fu guang ming zhao
+浮光球	fu guang qiu
+浮光之路	fu guang zhi lu
+富貴登門	fu gui deng men
+芙佳	fu jia
+浮錦	fu jin
+芙卡洛斯	fu ka luo si
+復刻	fu ke
+弗拉德	fu la de
+弗拉戈夫	fu la ge fu
+弗萊琪	fu lai qi
+芙蕾爾	fu lei er
+福利餐	fu li can
+芙里達	fu li da
+弗里曼	fu li man
+浮流鳥	fu liu niao
+浮露白霜	fu lou bai shuang
+芙洛	fu luo
+福羅貝爾	fu luo bei er
+佛羅德洛克·弗朗孔斯汀	fu luo de luo ke fu lang kong si ting
+芙蘿拉	fu luo la
+弗洛萊恩	fu luo lai en
+浮羅囿	fu luo you
+複律官	fu lv guan
+復律庭	fu lv ting
+佛瑪洛鰩	fu ma luo yao
+福內烏冬	fu nei wu dong
+伏尼契商會	fu ni qi shang hui
+富尼耶	fu ni ye
+芙寧娜	fu ning na
+芙寧娜女士	fu ning na nv shi
+浮漚泊	fu ou po
+浮燃鳥	fu ran niao
+富人	fu ren
+芙蓉	fu rong
+弗瑞奧薩	fu rui ao sa
+浮舍	fu she
+浮生石	fu sheng shi
+浮世浮生千巖間	fu shi fu sheng qian yan jian
+復甦階段	fu su jie duan
+復甦水團	fu su shui tuan
+浮土靜界	fu tu jing jie
+符文機關	fu wen ji guan
+符文之齒	fu wen zhi chi
+覆雪之國	fu xue zhi guo
+覆雪之路	fu xue zhi lu
+浮雪之上	fu xue zhi shang
+浮游草蕈獸	fu you cao xun shou
+浮游干核	fu you gan he
+浮游晶化核	fu you jing hua he
+浮游水蕈獸	fu you shui xun shou
+浮游幽核	fu you you he
+浮羽之灣	fu yu zhi wan
+弗約爾斯卡婭	fu yue er si ka ya
+腐殖之劍	fu zhi zhi jian
+腐殖之牙	fu zhi zhi ya
+弗茲達洛	fu zi da luo
+伽吠毗陀	ga fei pi tuo
+咖喱蝦	ga li xia
+伽祿	ga lu
+伽烏迦那	ga wu jia na
+嘎吱嘎吱甜甜杯	ga zhi ga zhi tian tian bei
+蓋納	gai na
+蓋伊	gai yi
+干炒魚河	gan chao yu he
+感電	gan dian
+甘金島	gan jin dao
+柑橘	gan ju
+甘樂	gan le
+甘露池	gan lu chi
+甘露餌	gan lu er
+甘露封印	gan lu feng yin
+甘露花海	gan lu hua hai
+甘露遊蜉	gan lu you fu
+干燒香魚	gan shao xiang yu
+紺田傳助	gan tian chuan zhu
+紺田村	gan tian cun
+紺田煮	gan tian zhu
+甘雨	gan yu
+鋼輪弓	gang lun gong
+鋼鐵之舞	gang tie zhi wu
+港灣牛肚	gang wan niu du
+高風的演練	gao feng de yan lian
+高拉默	gao la mo
+縞瑪瑙	gao ma nao
+高美	gao mei
+告密的心	gao mi de xin
+告死之霜	gao si zhi shuang
+高塔孤王的殘垣	gao ta gu wang de can yuan
+高塔孤王的斷片	gao ta gu wang de duan pian
+高塔孤王的破瓦	gao ta gu wang de po wa
+高塔孤王的碎夢	gao ta gu wang de sui meng
+高翔之羽	gao xiang zhi yu
+高壓水流溢口	gao ya shui liu yi kou
+歌塵浪市真君	ge chen lang shi zhen jun
+歌德	ge de
+戈爾金	ge er jin
+歌爾琴娜	ge er qin na
+戈爾什科夫	ge er shen ke fu
+歌劇院	ge ju yuan
+格蘭菲狄	ge lan fei di
+格里戈里	ge li ge li
+格里克	ge li ke
+戈利科夫	ge li ke fu
+戈里尼什青	ge li ni shen qing
+格列布	ge lie bu
+格魯波夫	ge lu bo fu
+格魯波夫黑列巴	ge lu bo fu hei lie ba
+哥倫比婭·希珀塞萊尼婭	ge lun bi ya xi po sai lai ni ya
+哥倫比婭贈予你的祈月之花	ge lun bi ya zeng yu ni de qi yue zhi hua
+哥倫比婭準備的祈月糖	ge lun bi ya zhun bei de qi yue tang
+格洛德克	ge luo de ke
+葛羅麗	ge luo li
+格羅莫夫	ge luo mo fu
+戈洛溫	ge luo wen
+哥們	ge men
+歌裴莉婭	ge pei li ya
+歌裴莉婭的葬送	ge pei li ya de zang song
+葛瑞絲	ge rui si
+格瓦斯	ge wa si
+格維妲	ge wei da
+格烏登提	ge wu deng ti
+歌仙之章	ge xian zhi zhang
+根付之源	gen fu zhi yuan
+亙古樹海之一瞬	gen gu shu hai zhi yi shun
+耕地機	geng di ji
+弓	gong
+弓藏	gong cang
+宮地	gong di
+攻奪圓滾滾秘境	gong duo yuan gun gun mi jing
+供奉	gong feng
+公雞	gong ji
+貢祭熾心的躊躇	gong ji chi xin de chou chu
+貢祭熾心的惶恐	gong ji chi xin de huang kong
+貢祭熾心的決絕	gong ji chi xin de jue jue
+貢祭熾心的榮膺	gong ji chi xin de rong ying
+攻擊力	gong ji li
+攻堅特化型機關	gong jian te hua xing ji guan
+公爵	gong jue
+龔妙	gong miao
+共鳴	gong ming
+攻守兼備	gong shou jian bei
+公義的酬報	gong yi de chou bao
+共飲之杯	gong yin zhi bei
+攻逐饗會	gong zhu xiang hui
+公子	gong zi
+工作迫近	gong zuo po jin
+鉤鉤果	gou gou guo
+篝火邊的歡騰	gou huo bian de huan teng
+狗三兒	gou san er
+菇測高度	gu ce gao du
+古茶樹坡	gu cha shu po
+孤島診療譚	gu dao zhen liao tan
+古德溫	gu de wen
+孤獨的海獸	gu du de hai shou
+古恩希爾德家族	gu en xi er de jia zu
+古法秘製椰炭餅	gu fa mi zhi ye tan bing
+孤帆幽影	gu fan you ying
+孤高的美食家	gu gao de mei shi jia
+古谷升	gu gu sheng
+咕咕丸	gu gu wan
+古華派	gu hua pai
+孤艦履孤雲	gu jian lv gu yun
+孤劍爭逐	gu jian zheng zhu
+固晶甲蟲	gu jing jia chong
+古拉卜	gu la bu
+古老的顏色	gu lao de yan se
+古老的自鳴音樂盒	gu lao de zi ming yin yue he
+古雷試煉場	gu lei shi lian chang
+古列維科夫	gu lie wei ke fu
+古盧霍夫	gu lu huo fu
+古洛韋	gu luo wei
+古名	gu ming
+谷木的殘靈	gu mu de can ling
+固若金湯	gu ruo jin tang
+古薩羅夫	gu sa luo fu
+古瑟雷德	gu se lei de
+故事構思法	gu shi gou si fa
+古時孤影	gu shi gu ying
+古石螺	gu shi luo
+古獸冰原	gu shou bing yuan
+古斯托特	gu si tuo te
+古田	gu tian
+古鐵錢	gu tie qian
+古聞之章	gu wen zhi zhang
+古謝娃	gu xie wa
+古巖龍蜥	gu yan long xi
+古月風暴研究所	gu yue feng bao yan jiu suo
+孤雲閣	gu yun ge
+孤雲寒林的光砂	gu yun han lin de guang sha
+孤雲寒林的輝巖	gu yun han lin de hui yan
+孤雲寒林的神體	gu yun han lin de shen ti
+孤雲寒林的聖骸	gu yun han lin de sheng hai
+孤雲凌霄之處	gu yun ling xiao zhi chu
+谷中	gu zhong
+菇茲亞	gu zi ya
+怪盜貂將	guai dao diao jiang
+管道轉向閥	guan dao zhuan xiang fa
+罐罐燜肉	guan guan men rou
+貫虹之槊	guan hong zhi shuo
+關懷備至	guan huai bei zhi
+貫月矢	guan yue shi
+罐裝知識	guan zhuang zhi shi
+廣海	guang hai
+廣海的守望	guang hai de shou wang
+光華容彩祭	guang hua rong cai ji
+光界之印	guang jie zhi yin
+光界錐鑿	guang jie zhui zao
+光斕彩鏡	guang lan cai jing
+光明火壇	guang ming huo tan
+光焰蹈躍	guang yan dao yue
+光影研學·旖旎水界	guang ying yan xue yi ni shui jie
+光之獅	guang zhi shi
+光晝影底集	guang zhou ying di ji
+鬼伯伯	gui bo bo
+鬼兜蟲	gui dou chong
+歸火聖夜巡禮	gui huo sheng ye xun li
+歸寂之庭	gui ji zhi ting
+歸家的微光	gui jia de wei guang
+龜井宗久	gui jing zong jiu
+桂瀾	gui lan
+歸離原	gui li yuan
+桂木斬長正	gui mu zhan zhang zheng
+歸途	gui tu
+規章問題	gui zhang wen ti
+歸終	gui zhong
+歸終機	gui zhong ji
+鍋巴	guo ba
+國崩	guo beng
+果果軟糖	guo guo ruan tang
+果果仙酪	guo guo xian lao
+郭狐之章	guo hu zhi zhang
+果酒湖	guo jiu hu
+果釀餌	guo niang er
+過熟的火榴果	guo shu de huo liu guo
+果味奶糖	guo wei nai tang
+果香串烤	guo xiang chuan kao
+過載	guo zai
+哈登	ha deng
+哈多	ha duo
+哈夫丹	ha fu dan
+哈夫納	ha fu na
+哈艮圖斯	ha gen tu si
+哈賈娜德	ha jia na de
+哈利	ha li
+哈里斯	ha li si
+哈魯特	ha lu te
+哈南帕查記事	ha nan pa cha ji shi
+哈瓦瑪瑪茲	ha wa ma ma zi
+海芭夏	hai ba xia
+海草	hai cao
+海的那頭是故鄉	hai de na tou shi gu xiang
+海德薇卡	hai de wei ka
+海燈節	hai deng jie
+海燈音樂節	hai deng yin yue jie
+海迪夫·普爾希納	hai di fu pu er xi na
+海爾希	hai er xi
+海風之夢	hai feng zhi meng
+海港魚魚堡	hai gang yu yu bao
+骸館	hai guan
+海皇香脂	hai huang xiang zhi
+海捷德	hai jie de
+海精靈們的禮物	hai jing ling men de li wu
+海精之章	hai jing zhi zhang
+海藍蟹	hai lan xie
+駭浪派	hai lang pai
+海老名權四郎	hai lao ming quan si lang
+海勒姆	hai lei mu
+海莉	hai li
+海靈芝	hai ling zhi
+海龍	hai long
+海露港	hai lu gang
+海露花	hai lu hua
+海露站	hai lu zhan
+海亂鬼·雷騰	hai luan gui lei teng
+海亂鬼·炎威	hai luan gui yan wei
+海倫	hai lun
+海螺筆記本	hai luo bi ji ben
+海螺的迴響	hai luo de hui xiang
+海洛塔帝	hai luo ta di
+海沫村	hai mo cun
+海沫與流紅的繪染	hai mo yu liu hong de hui ran
+海妮耶	hai ni ye
+海鳥的駐足	hai niao de zhu zu
+亥珀波瑞亞	hai po bo rui ya
+海祇島	hai qi dao
+海染硨磲	hai ran che qu
+海珊那	hai shan na
+海上盛珠鈿	hai shang sheng zhu dian
+海上拾玉	hai shang shi yu
+海薇瑪夫人	hai wei ma fu ren
+海薇瑪樂園全景紀念圖	hai wei ma le yuan quan jing ji nian tu
+海薇瑪映影歡樂城	hai wei ma ying ying huan le cheng
+海屑鎮	hai xie zhen
+海亞姆	hai ya mu
+海崖鸚	hai ya ying
+海彥	hai yan
+海妖	hai yao
+海鷹	hai ying
+海淵仙草靈驗記	hai yuan xian cao ling yan ji
+海原巡迴法官	hai yuan xun hui fa guan
+海淵終曲	hai yuan zhong qu
+撼地者	han di zhe
+寒鋒	han feng
+寒鋒鐵器	han feng tie qi
+酣樂之殿	han le zhi dian
+漢娜洛蕾	han na luo lei
+漢佩克	han pei ke
+寒霜	han shuang
+漢斯	han si
+漢斯·亞齊博爾德	han si ya qi bo er de
+寒天之釘	han tian zhi ding
+寒鴉的系譜	han ya de xi pu
+酣悅晶石	han yue jing shi
+好感度	hao gan du
+嗥狼追獵者	hao lang zhui lie zhe
+好奇的帕琪	hao qi de pa qi
+好事多磨	hao shi duo mo
+豪特利	hao te li
+豪宴熱鬥	hao yan re dou
+好運傳遞	hao yun chuan di
+好運速轉	hao yun su zhuan
+赫布里穆	he bu li mu
+合成	he cheng
+合成臺	he cheng tai
+合成臺疑案	he cheng tai yi an
+赫得蔚格	he de wei ge
+赫恩	he en
+赫爾妲	he er da
+赫爾洛克變奏曲	he er luo ke bian zou qu
+赫爾曼	he er man
+河谷的黯道	he gu de an dao
+鶴觀	he guan
+合劑演進	he ji yan jin
+鶴徑折旋之所	he jing zhe xuan zhi suo
+赫里沙夫	he li sha fu
+赫魯塔廖夫	he lu ta liao fu
+赫曼努比斯	he man nu bi si
+鶴鳴餘音	he ming yu yin
+赫姆斯	he mu si
+赫諾夫	he nuo fu
+和璞鳶	he pu yuan
+何人所珍藏之花	he ren suo zhen cang zhi hua
+合朔之刻	he shuo zhi ke
+赫斯珀利德斯之館	he si po li de si zhi guan
+赫斯塔爾	he si ta er
+赫塔	he ta
+河童	he tong
+赫烏莉亞	he wu li ya
+核心輪縠	he xin lun hu
+和旋舞劇	he xuan wu ju
+何爺	he ye
+何以擊石	he yi ji shi
+和裕茶館	he yu cha guan
+黑斑貓之章	hei ban mao zhi zhang
+黑蛋	hei dan
+黑劍	hei jian
+黑晶號角	hei jing hao jiao
+黑錢領主	hei qian ling zhu
+黑日	hei ri
+黑蛇騎士	hei she qi shi
+黑蛇騎士·摧巖之鉞	hei she qi shi cui yan zhi yue
+黑蛇騎士·斬風之劍	hei she qi shi zhan feng zhi jian
+黑蛇眾	hei she zhong
+黑蝕	hei shi
+黑石湮落白石下	hei shi yan luo bai shi xia
+黑田	hei tian
+黑銅號角	hei tong hao jiao
+黑王	hei wang
+黑巖廠	hei yan chang
+黑巖長劍	hei yan chang jian
+黑巖刺槍	hei yan ci qiang
+黑巖緋玉	hei yan fei yu
+黑巖斬刀	hei yan zhan dao
+黑巖戰弓	hei yan zhan gong
+黑巖之困	hei yan zhi kun
+黑曜秘典	hei yao mi dian
+黑曜石奶奶	hei yao shi nai nai
+黑纓槍	hei ying qiang
+黑災	hei zai
+黑澤京之介	hei ze jing zhi jie
+恨繁囿兮作土	hen fan you xi zuo tu
+很高興見到你	hen gao xing jian dao ni
+恆常機關陣列	heng chang ji guan zhen lie
+恆常機關之芯	heng chang ji guan zhi xin
+恆動械畫	heng dong xie hua
+恆動械畫·七聖之篇	heng dong xie hua qi sheng zhi pian
+橫蠻勇士·衝撞手	heng man yong shi chong zhuang shou
+橫蠻勇士·摔跤客	heng man yong shi shuai jiao ke
+橫蠻勇士·抓撲人	heng man yong shi zhua pu ren
+橫山	heng shan
+恆素果	heng su guo
+橫行霸者的利齒	heng xing ba zhe de li chi
+恒月	heng yue
+恆月女神	heng yue nv shen
+恆月印磐	heng yue yin pan
+衡準大廳	heng zhun da ting
+弘辯的溢神效應	hong bian de yi shen xiao ying
+虹彩華章	hong cai hua zhang
+虹彩薔薇	hong cai qiang wei
+虹彩史萊姆	hong cai shi lai mu
+紅菜湯	hong cai tang
+宏達	hong da
+虹的行跡	hong de xing ji
+虹滴晶	hong di jing
+紅冠雀	hong guan que
+紅果果菇	hong guo guo gu
+轟轟火花	hong hong huo hua
+紅燴瘦肉	hong hui shou rou
+紅蓮的真劍試合	hong lian de zhen jian shi he
+紅蓮蛾	hong lian e
+虹靈的淨土	hong ling de jing tu
+轟隆轟隆繽紛火力	hong long hong long bin fen huo li
+轟隆隆的大危機	hong long long de da wei ji
+紅爐一點雪	hong lu yi dian xue
+虹旅藏金·朔望流輝	hong lv cang jin shuo wang liu hui
+紅色染料	hong se ran liao
+虹色巡迴	hong se xun hui
+虹蛇的雨弦	hong she de yu xian
+紅甜菜	hong tian cai
+紅尾鼬	hong wei you
+宏一	hong yi
+虹雨的祭祀庭	hong yu de ji si ting
+虹月	hong yue
+吼吼小狐巡天記	hou hou xiao hu xun tian ji
+厚羽圍脖雉	hou yu wei bo zhi
+厚雲朵鬆餅	hou yun duo song bing
+侯章	hou zhang
+候召的廳堂	hou zhao de ting tang
+護法夜叉	hu fa ye cha
+湖光鈴蘭	hu guang ling lan
+呼呼飛車	hu hu fei che
+呼呼丘	hu hu qiu
+琥牢山	hu lao shan
+胡里約	hu li yue
+葫蘆	hu lu
+護摩之杖	hu mo zhi zhang
+胡妮	hu ni
+湖畔邊的雪鵠	hu pan bian de xue gu
+湖畔的尼尼安涅	hu pan de ni ni an nie
+湖畔的維維安涅	hu pan de wei wei an nie
+胡塞尼	hu sai ni
+護世森	hu shi sen
+槲梭餌	hu suo er
+胡桃	hu tao
+戶田	hu tian
+呼嘯社	hu xiao she
+狐妖	hu yao
+胡伊魯	hu yi lu
+狐齋宮	hu zhai gong
+瓠真人	hu zhen ren
+湖中垂柳	hu zhong chui liu
+花車搖曳	hua che yao ye
+化城郭	hua cheng guo
+華池巖岫	hua chi yan xiu
+花初	hua chu
+華館夢醒形骸記	hua guan meng xing xing hai ji
+華光林	hua guang lin
+花果草糖	hua guo cao tang
+花果三重奏	hua guo san chong zou
+花海	hua hai
+花海甘露之光	hua hai gan lu zhi guang
+畫家漂流記	hua jia piao liu ji
+花鱂	hua jiang
+花角玉將	hua jiao yu jiang
+花開之時	hua kai zhi shi
+華麗的寶箱	hua li de bao xiang
+花靈	hua ling
+樺木	hua mu
+樺木蒸肋排	hua mu zheng le pai
+華清歸藏密宮	hua qing gui cang mi gong
+椛染之庭	hua ran zhi ting
+花散裡	hua san li
+花神	hua shen
+花神之舞	hua shen zhi wu
+話事處	hua shi chu
+花時來信	hua shi lai xin
+畫外旅照	hua wai lv zhao
+畫外旅照·浮露之章	hua wai lv zhao fu lu zhi zhang
+畫外旅照·青植之篇	hua wai lv zhao qing zhi zhi pian
+花纓水母	hua ying shui mu
+花影瑤庭	hua ying yao ting
+花語	hua yu
+化種匣	hua zhong xia
+花洲有客棧	hua zhou you ke zhan
+淮安	huai an
+懷寶應自珍	huai bao ying zi zhen
+懷爾德	huai er de
+䴉穿之喙	huan chuan zhi hui
+幻光奇技實錄	huan guang qi ji shi lu
+歡呼激流	huan hu ji liu
+還魂詩	huan hun shi
+幻境海螺	huan jing hai luo
+歡聚總在尋覓後	huan ju zong zai xun mi hou
+喚雷者的頭冠	huan lei zhe de tou guan
+幻禮·星兆	huan li xing zhao
+幻夢之門	huan meng zhi men
+幻夢之種	huan meng zhi zhong
+桓摩達	huan mo da
+桓那	huan na
+桓那蘭那	huan na lan na
+桓那蘭那的夢之樹	huan na lan na de meng zhi shu
+幻蛇之宮	huan she zhi gong
+幻聲留形	huan sheng liu xing
+桓斯彌利底	huan si mi li di
+歡騰浮島	huan teng fu dao
+歡騰之火	huan teng zhi huo
+䴉巷物語	huan xiang wu yu
+幻想虛境劇演	huan xiang xu jing ju yan
+幻想真境劇詩	huan xiang zhen jing ju shi
+幻寫靈	huan xie ling
+幻形花鼠·水	huan xing hua shu shui
+歡興禮券	huan xing li quan
+幻形豕獸·水	huan xing shi shou shui
+幻形蟹·水	huan xing xie shui
+幻形遊禽·水	huan xing you qin shui
+幻影心流	huan ying xin liu
+幻友綺旅	huan you qi lv
+換羽時節	huan yu shi jie
+幻造晶鱗石	huan zao jing lin shi
+幻造裂晶	huan zao lie jing
+幻造螢屑	huan zao ying xie
+荒廢砌造塢	huang fei qi zao wu
+荒谷	huang gu
+荒海	huang hai
+皇家軍事學院	huang jia jun shi xue yuan
+黃金劇團	huang jin ju tuan
+黃金流星	huang jin liu xing
+黃金夢鄉	huang jin meng xiang
+黃金王獸	huang jin wang shou
+黃金屋	huang jin wu
+黃金蟹	huang jin xie
+黃金豬犬號	huang jin zhu quan hao
+荒瀧極上盛世豪鼓大祭典	huang long ji shang sheng shi hao gu da ji dian
+荒瀧極意堂堂鬥蟲大試合	huang long ji yi tang tang dou chong da shi he
+荒瀧派	huang long pai
+荒瀧生命搖滾虹色大巡迴	huang long sheng ming yao gun hong se da xun hui
+荒瀧·盛世豪鼓	huang long sheng shi hao gu
+荒瀧天下第一斗	huang long tian xia di yi dou
+荒瀧一斗	huang long yi dou
+黃色染料	huang se ran liao
+黄衫	huang shan
+荒石蒼漠	huang shi cang mo
+荒性能量塊	huang xing neng liang kuai
+荒野狂狩士	huang ye kuang shou shi
+荒野幽徒	huang ye you tu
+黃油雞	huang you ji
+黃油煎魚	huang you jian yu
+奶油松茸	huang you song rong
+黃油蟹蟹	huang you xie xie
+荒墜的聖跡	huang zhui de sheng ji
+晦暗刻像	hui an ke xiang
+輝電·霜夜靈嗣	hui dian shuang ye ling si
+輝光稜晶	hui guang leng jing
+灰河	hui he
+灰河渡手	hui he du shou
+灰河街鬥士	hui he jie dou shi
+灰灰樓林木	hui hui lou lin mu
+回火	hui huo
+回火之路	hui huo zhi lu
+灰燼之心	hui jin zhi xin
+灰頸鸛	hui jing guan
+毀滅預兆與最後的通牒	hui mie yu zhao yu zui hou de tong die
+輝木	hui mu
+輝山廳	hui shan ting
+輝少	hui shao
+回聲輕敘	hui sheng qing xu
+回聲之林夜話	hui sheng zhi lin ye hua
+毀損機軸	hui sun ji zhou
+回望湮滅的月光	hui wang yan mie de yue guang
+迴響淵底的安魂曲	hui xiang yuan di de an hun qu
+慧心	hui xin
+繪星	hui xing
+回忆捕手留影机	hui yi bu shou liu ying ji
+回憶終章	hui yi zhong zhang
+灰餘晶	hui yu jing
+灰鬱香	hui yu xiang
+輝子	hui zi
+混沌迴路	hun dun hui lu
+混沌機關	hun dun ji guan
+混沌爐心	hun dun lu xin
+混沌錨栓	hun dun mao shuan
+混沌模塊	hun dun mo kuai
+混沌容器	hun dun rong qi
+混沌樞紐	hun dun shu niu
+混沌真眼	hun dun zhen yan
+混沌裝置	hun dun zhuang zhi
+魂夢殘影	hun meng can ying
+昏識塔	hun shi ta
+混濁稜晶	hun zhuo leng jing
+夥伴冒險大戰記	huo ban mao xian da zhan ji
+夥伴偵察妙法	huo ban zhen cha miao fa
+貨比兩價	huo bi liang jia
+活動機關·艾利法斯光束	huo dong ji guan ai li fa si guang shu
+活動機關·軌道組合	huo dong ji guan gui dao zu he
+活動機關·升降柱	huo dong ji guan sheng jiang zhu
+活動機關·彈性閥	huo dong ji guan tan xing fa
+活動機關·調節閥	huo dong ji guan tiao jie fa
+霍爾莫戈羅夫	huo er mo ge luo fu
+霍夫曼·施密特	huo fu man shi mi te
+火斧丘丘暴徒	huo fu qiu qiu bao tu
+惑光的闊葉	huo guang de kuo ye
+活化的星蕈	huo hua de xing xun
+活化狀態	huo hua zhuang tai
+火火肉醬面	huo huo rou jiang mian
+火箭丘丘人	huo jian qiu qiu ren
+禍津御建鳴神命	huo jin yu jian ming shen ming
+火晶蝶	huo jing die
+霍肯	huo ken
+活力喵飯	huo li miao fan
+火力遙援突撃戰	huo li yao yuan tu ji zhan
+活力之家	huo li zhi jia
+火漂浮靈	huo piao fu ling
+霍普特曼	huo pu te man
+火山大王與縫影針	huo shan dai wang yu feng ying zhen
+火神	huo shen
+火神瞳共鳴石	huo shen tong gong ming shi
+火深淵法師	huo shen yuan fa shi
+禍神之禊淚	huo shen zhi xi lei
+火史萊姆	huo shi lai mu
+火鼠大將	huo shu da jiang
+火水	huo shui
+惑飼灘	huo si tan
+貨物失竊引發的騷亂	huo wu shi qie yin fa de sao luan
+霍香	huo xiang
+火焰燉肉	huo yan dun rou
+火一	huo yi
+火鸚之塔	huo ying zhi ta
+火之尋寶羅盤	huo zhi xun bao luo pan
+火之印	huo zhi yin
+火中取夢的故事	huo zhong qu meng de gu shi
+I·伊萬諾夫娜·N	i yi wan nuo fu na n
+戟	ji
+基班古	ji ban gu
+祭冰禮冠	ji bing li guan
+祭冰之人	ji bing zhi ren
+基礎增殖生命體	ji chu zeng zhi sheng ming ti
+極地熊	ji di xiong
+繼電石	ji dian shi
+集電石	ji dian shi
+急凍樹	ji dong shu
+雞豆花	ji dou hua
+極惡騎	ji e qi
+吉恩布	ji en bu
+吉法師	ji fa shi
+紀芳	ji fang
+急風狙擊	ji feng ju ji
+嵴鋒龍	ji feng long
+嵴鋒龍武士·破巖銳刃	ji feng long wu shi po yan rui ren
+嵴鋒龍武士·碎晶打者	ji feng long wu shi sui jing da zhe
+機符遁藏之城	ji fu dun cang zhi cheng
+吉蓋克斯	ji gai ke si
+稽古·惡王亭	ji gu e wang ting
+稽古·礪伏之巢床	ji gu li fu zhi chao chuang
+稽古·千扉繪卷	ji gu qian fei hui juan
+稽古·御館繪卷	ji gu yu guan hui juan
+稽古·御前府邸	ji gu yu qian fu di
+機關·地質勘探型	ji guan di zhi kan tan xing
+棘冠鱷	ji guan e
+機關·靈活採集型	ji guan ling huo cai ji xing
+戟冠鳥	ji guan niao
+機關破謎典範	ji guan po mi fan shi
+機關棋譚	ji guan qi tan
+機關棋譚·靈妙之局	ji guan qi tan ling miao zhi ju
+機關棋譚·巧策之局	ji guan qi tan qiao ce zhi ju
+機關·區域警戒型	ji guan qu yu jing jie xing
+機關·水下勘測型	ji guan shui xia kan ce xing
+機關·水下巡遊型	ji guan shui xia xun you xing
+機關·算力增幅器	ji guan suan li zeng fu qi
+機關·偵察記錄型	ji guan zhen cha ji lu xing
+機關正齒輪	ji guan zheng chi lun
+吉光蟲	ji guang chong
+集光擷彩	ji guang xie cai
+極寒之核	ji han zhi he
+吉洪	ji hong
+激化	ji hua
+祭火禮冠	ji huo li guan
+激活器件	ji huo qi jian
+祭火之人	ji huo zhi ren
+寂靜園	ji jing yuan
+寂靜圓滿期	ji jing yuan man qi
+寂靜之塔下的風向	ji jing zhi ta xia de feng xiang
+祭雷禮冠	ji lei li guan
+祭雷之人	ji lei zhi ren
+吉麗安娜	ji li an na
+祭禮殘章	ji li can zhang
+祭禮大劍	ji li da jian
+祭禮弓	ji li gong
+祭禮劍	ji li jian
+基里亞	ji li ya
+激烈的開端理論	ji lie de kai duan li lun
+激流精油	ji liu jing you
+笈名海濱	ji ming hai bin
+基末爾	ji mo er
+基莫西	ji mo xi
+機謀變策戰記	ji mou bian ce zhan ji
+積木衛兵	ji mu wei bing
+基尼奇	ji ni qi
+季諾維婭	ji nuo wei ya
+寄騎武士	ji qi wu shi
+集群意識	ji qun yi shi
+機樞巧物前哨戰	ji shu qiao wu qian shao zhan
+祭水之人	ji shui zhi ren
+祭水之儀	ji shui zhi yi
+極速前進	ji su qian jin
+吉沃尼	ji wo ni
+極限驅策法	ji xian qu ce fa
+吉祥具書	ji xiang ju shu
+寄想者劇場	ji xiang zhe ju chang
+機械螃蟹	ji xie pang xie
+紀行	ji xing
+極星輝域	ji xing hui yu
+極星舞劇集	ji xing wu ju ji
+疾迅勇士·盪風斥候	ji xun yong shi dang feng chi hou
+疾迅勇士·引索客	ji xun yong shi yin suo ke
+疾迅勇士·重刃訊使	ji xun yong shi zhong ren xun shi
+基揚戈茲	ji yang ge zi
+疾葉·大靈顯化身	ji ye da ling xian hua shen
+基耶霍	ji ye huo
+基耶塔	ji ye ta
+極夜真夢	ji ye zhen meng
+極致一釣	ji zhi yi diao
+加奧凱	jia ao kai
+賈爾賈	jia er jia
+加爾恰	jia er qia
+加爾恰的讚歌	jia er qia de zan ge
+加爾恰的讚歌·關鍵物品	jia er qia de zan ge guan jian wu pin
+加爾恰的讚歌·適配性贈禮	jia er qia de zan ge shi pei xing zeng li
+加爾恰的讚歌·替代物	jia er qia de zan ge ti dai wu
+加固機軸	jia gu ji zhou
+甲級寶珏	jia ji bao jue
+賈拉康	jia la kang
+嘉莱娜	jia lai na
+加莉娜	jia li na
+加廖波	jia liao bo
+加林娜	jia lin na
+嘉瑪	jia ma
+嘉明	jia ming
+加普依	jia pu yi
+假日果釀	jia ri guo niang
+加斯帕德	jia si pa de
+迦陀迦	jia tuo jia
+嘉瑋	jia wei
+嘉烏蘭妮	jia wu lan ni
+加希	jia xi
+加希菈	jia xi la
+家鄉之味	jia xiang zhi wei
+夾心土豆泥	jia xin tu dou ni
+家主大人	jia zhu da ren
+堅定之巖	jian ding zhi yan
+堅盾重甲蟹	jian dun zhong jia xie
+尖峰	jian feng
+堅果與螺釘	jian guo yu luo ding
+健康之家	jian kang zhi jia
+堅牢黃玉	jian lao huang yu
+堅牢黃玉斷片	jian lao huang yu duan pian
+堅牢黃玉塊	jian lao huang yu kuai
+堅牢黃玉碎屑	jian lao huang yu sui xie
+檢律庭	jian lv ting
+殲滅特化型機關	jian mie te hua xing ji guan
+菅名卡帕奇莉	jian ming ka pa qi li
+菅名山	jian ming shan
+緘默之殿	jian mo zhi dian
+減七琶音	jian qi pa yin
+鑒秋	jian qiu
+箭術示範	jian shu shi fan
+堅銅羅盤	jian tong luo pan
+健忘大王歷險記	jian wang da wang li xian ji
+鍵紋	jian wen
+堅巖隘谷	jian yan ai gu
+剪影輯幀	jian ying ji zhen
+劍魚二番隊	jian yu er fan dui
+建造特化型機關	jian zao te hua xing ji guan
+間章	jian zhang
+鑑真人	jian zhen ren
+江村一玄齋	jiang cun yi xuan zhai
+江村中彌	jiang cun zhong mi
+江湖百味	jiang hu bai wei
+降雷的凶兆	jiang lei de xiong zhao
+降雷之法	jiang lei zhi fa
+降臨者	jiang lin zhe
+降臨之劍	jiang lin zhi jian
+降臨之翼	jiang lin zhi yi
+降魔大聖	jiang mo da sheng
+將帥兜鍪	jiang shuai dou mou
+將行之路	jiang xing zhi lu
+江雪	jiang xue
+將夜晚放還於夜晚	jiang ye wan fang huan yu ye wan
+降諸魔山	jiang zhu mo shan
+教官	jiao guan
+教官的茶杯	jiao guan de cha bei
+教官的懷錶	jiao guan de huai biao
+教官的帽子	jiao guan de mao zi
+教官的胸花	jiao guan de xiong hua
+教官的羽飾	jiao guan de yu shi
+教令官	jiao ling guan
+教令院	jiao ling yuan
+矯論團	jiao lun tuan
+狡兔之章	jiao tu zhi zhang
+交友之法	jiao you zhi fa
+礁與浪的相逢	jiao yu lang de xiang feng
+皎月渺渺	jiao yue miao miao
+交織之護	jiao zhi zhi hu
+焦灼的魔女帽子	jiao zhuo de mo nv mao zi
+劫波蓮	jie bo lian
+解翠行	jie cui xing
+婕德	jie de
+借動式鼓風裝置	jie dong shi gu feng zhuang zhi
+接笏	jie hu
+結晶	jie jing
+潔淨與健康	jie jing yu jian kang
+借景之館	jie jing zhi guan
+捷勅	jie lei
+傑里	jie li
+捷列布佐夫	jie lie bu zuo fu
+婕魯諾娃	jie lu nuo wa
+傑洛尼	jie luo ni
+解悶泡泡糖	jie men pao pao tang
+節拍撞球·梅茲特利篇	jie pai zhuang qiu mei zi te li pian
+捷丘娜	jie qiu na
+捷什菈娃	jie shen la wa
+結實的骨片	jie shi de gu pian
+揭示之書	jie shi zhi shu
+捷悟	jie wu
+界限的法則	jie xian de fa ze
+孑遺的留跡	jie yi de liu ji
+結羽勇士·騰空士	jie yu yong shi teng kong shi
+結羽勇士·削羽人	jie yu yong shi xue yu ren
+結羽勇士·馭空客	jie yu yong shi yu kong ke
+竭澤	jie ze
+金貝樂棚	jin bei le peng
+禁閉室	jin bi shi
+燼城勇者繪卷	jin cheng yong zhe hui juan
+金赤假龍	jin chi jia long
+金翅鵬王之章	jin chi peng wang zhi zhang
+金琮天行之翼	jin cong tian xing zhi yi
+金閣	jin ge
+今谷三郎	jin gu san lang
+堇瓜	jin gua
+菫䴉	jin huan
+燼火熾燃所	jin huo chi ran suo
+燼寂海	jin ji hai
+緊急修理	jin ji xiu li
+禁界擬想陣地戰	jin jie ni xiang zhen di zhan
+金井	jin jing
+金蕨	jin jue
+堇葵	jin kui
+金狼之章	jin lang zhi zhang
+金流監督	jin liu jian du
+錦落庭	jin luo ting
+金礞·霜夜靈嗣	jin meng shuang ye ling si
+金目乘黃月駒	jin mu cheng huang yue ju
+津年科	jin nian ke
+金牌健康餐	jin pai jian kang can
+金鵬	jin peng
+金蘋果群島	jin ping guo qun dao
+金槍魚壽司	jin qiang yu shou si
+堇染之國	jin ran zhi guo
+今日收穫	jin ri shou huo
+金色旋律的斷章	jin se xuan lv de duan zhang
+菫色之庭	jin se zhi ting
+金砂之旅	jin sha zhi lv
+覲山古道	jin shan gu dao
+覲山之路	jin shan zhi lu
+金絲蝦球	jin si xia qiu
+堇庭華彩	jin ting hua cai
+金銅時晷	jin tong shi gui
+瑾武	jin wu
+金屋	jin wu
+今昔劇畫之惡尉	jin xi ju hua zhi e wei
+今昔劇畫之鬼人	jin xi ju hua zhi gui ren
+今昔劇畫之虎齧	jin xi ju hua zhi hu nie
+今昔劇畫之一角	jin xi ju hua zhi yi jiao
+燼芯花	jin xin hua
+金焰絨翼龍暴君	jin yan rong yi long bao jun
+金魚草	jin yu cao
+錦織之章	jin zhi zhi zhang
+禁咒繪卷	jin zhou hui juan
+謹遵醫囑	jin zun yi zhu
+警備隊	jing bei dui
+晶蝶	jing die
+晶蝶誘捕裝置	jing die you bu zhuang zhi
+精鍛用良礦	jing duan yong liang kuang
+精鍛用魔礦	jing duan yong mo kuang
+精鍛用雜礦	jing duan yong za kuang
+荊夫港	jing fu gang
+淨光翎	jing guang ling
+晶核	jing he
+荊和	jing he
+晶化骨髓	jing hua gu sui
+鏡花聽世	jing hua ting shi
+鏡花之琴	jing hua zhi qin
+淨化之炎	jing hua zhi yan
+荊棘與勳冠	jing ji yu xun guan
+鯨井椛	jing jing hua
+鯨井小弟	jing jing xiao di
+淨覺湖	jing jue hu
+淨覺花	jing jue hua
+晶礦蟲	jing kuang chong
+驚雷精油	jing lei jing you
+精煉材料	jing lian cai liao
+精煉等階	jing lian deng jie
+淨煉火之章	jing lian huo zhi zhang
+淨琉璃工坊	jing liu li gong fang
+晶螺糕	jing luo gao
+精密型月矩力衝鴨模具	jing mi xing yue ju li chong ya mu ju
+靜謐之曲	jing mi zhi qu
+晶凝之華	jing ning zhi hua
+淨善宮	jing shan gong
+井上	jing shang
+靖世九柱	jing shi jiu zhu
+精石銅城	jing shi tong cheng
+靜水流湧之輝	jing shui liu yong zhi hui
+淨水之心	jing shui zhi xin
+靜態風景	jing tai feng jing
+鯨天之章	jing tian zhi zhang
+精通秘境	jing tong mi jing
+精通移湧	jing tong yi yong
+警衛機關	jing wei ji guan
+靜暇雅宴	jing xia ya yan
+靖妖儺舞	jing yao nuo wu
+精英	jing ying
+鏡與謎煙的彼方	jing yu mi yan de bi fang
+驚蟄	jing zhe
+精緻的寶箱	jing zhi de bao xiang
+精緻的執憑	jing zhi de zhi ping
+精製機軸	jing zhi ji zhou
+淨罪之井	jing zui zhi jing
+糾纏之緣	jiu chan zhi yuan
+舊都夢夜奇譚	jiu du meng ye qi tan
+究古考察	jiu gu kao cha
+舊貴族	jiu gui zu
+九果甘露飲	jiu guo gan lu yin
+究極霸王超級魔劍	jiu ji ba wang chao ji mo jian
+救苦渡厄真君	jiu ku du e zhen jun
+九老師	jiu lao shi
+久利須	jiu li xu
+久利由賣	jiu li you mai
+久呂由命	jiu lv you ming
+久岐忍	jiu qi ren
+舊日的統律之心	jiu ri de tong lv zhi xin
+舊日之海	jiu ri zhi hai
+九十九物	jiu shi jiu wu
+舊世遺音	jiu shi yi yin
+舊識與新知	jiu shi yu xin zhi
+救世者的守靈	jiu shi zhe de shou ling
+救贖之斬	jiu shu zhi zhan
+九條鐮治	jiu tiao lian zhi
+九條裟羅	jiu tiao sha luo
+九條陣屋	jiu tiao zhen wu
+舊味難尋	jiu wei nan xun
+久雨蓮	jiu yu lian
+舊語新知	jiu yu xin zhi
+酒莊大掃除	jiu zhuang da sao chu
+酒漬船帽	jiu zi chuan mao
+巨大的貝殼	ju da de bei ke
+據點防衛總動員	ju dian fang wei zong dong yuan
+居爾城	ju er cheng
+居爾城墟·赤王神殿	ju er cheng xu chi wang shen dian
+颶風之種	ju feng zhi zhong
+聚火祭驗所	ju huo ji yan suo
+居簡	ju jian
+桔桔薄餅	ju ju bao bing
+聚聚鼓	ju ju gu
+居勒什	ju lei shen
+俱利般地	ju li ban di
+俱利鼓	ju li gu
+聚流映燈	ju liu ying deng
+巨龍與自由之歌	ju long yu zi you zhi ge
+橘貓子姐	ju mao zi jie
+居民請求	ju min qing qiu
+炬木	ju mu
+聚燃的命種	ju ran de ming zhong
+聚燃的石塊	ju ran de shi kuai
+聚燃的遊像眼	ju ran de you xiang yan
+巨人峽谷	ju ren xia gu
+聚砂廳	ju sha ting
+巨蛇巖洞	ju she yan dong
+踞石山	ju shi shan
+聚所·魔女的花園	ju suo mo nv de hua yuan
+具現機關	ju xian ji guan
+聚香海岸	ju xiang hai an
+桔香鴨胸肉	ju xiang ya xiong rou
+巨型帽子水母	ju xing mao zi shui mu
+居於門戸之石	ju yu men hu zhi shi
+巨淵的饋贈	ju yuan de kui zeng
+巨淵之口	ju yuan zhi kou
+巨淵主礦區	ju yuan zhu kuang qu
+鐫識者的鴉翎	juan shi zhe de ya ling
+倦意之屋	juan yi zhi wu
+決鬥代理人	jue dou dai li ren
+角鬥士的歸宿	jue dou shi de gui su
+角鬥士的酣醉	jue dou shi de han zui
+角鬥士的凱旋	jue dou shi de kai xuan
+角鬥士的留戀	jue dou shi de liu lian
+角鬥士的希冀	jue dou shi de xi ji
+角鬥士的終幕禮	jue dou shi de zhong mu li
+決鬥之魂	jue dou zhi hun
+決鬥之槍	jue dou zhi qiang
+絕對不是下酒菜	jue dui bu shi xia jiu cai
+掘金之鍬	jue jin zhi qiao
+絕境求生烤魚	jue jing qiu sheng kao yu
+訣籙陰陽寮	jue lu yin yang liao
+角色牌	jue se pai
+覺樹之堂	jue shu zhi tang
+覺王之殿	jue wang zhi dian
+覺王之樹	jue wang zhi shu
+絕弦	jue xian
+絕緣藥劑	jue yuan yao ji
+絕緣之旗印	jue yuan zhi qi yin
+絕雲鍋巴	jue yun guo ba
+絕雲間	jue yun jian
+絕雲椒椒	jue yun jiao jiao
+均衡態	jun heng tai
+君特	jun te
+君王之殿	jun wang zhi dian
+君子白日闖	jun zi bai ri chuang
+卡布狄斯堡遺蹟	ka bu di si bao yi ji
+卡布裡埃商會	ka bu li ai shang hui
+卡布林	ka bu lin
+卡爾波夫	ka er bo fu
+卡爾·英戈德	ka er ying ge de
+咖啡豆	ka fei dou
+卡胡魯	ka hu lu
+卡胡那	ka hu na
+卡嘉	ka jia
+卡卡媽媽	ka ka ma ma
+卡卡塔	ka ka ta
+咔庫庫	ka ku ku
+卡拉穆魯	ka la mu lu
+卡雷斯	ka lei si
+卡雷斯線	ka lei si xian
+卡利貝爾	ka li bei er
+卡利貝爾·亞爾伯裡奇	ka li bei er ya er bo li qi
+卡莉露	ka li lu
+卡莉珀絲	ka li po si
+卡列林	ka lie lin
+卡列瓦	ka lie wa
+卡隆	ka long
+卡蘿蕾	ka luo lei
+卡梅諾夫	ka mei nuo fu
+卡納卡	ka na ka
+卡內	ka nei
+卡儂	ka nong
+卡帕奇莉	ka pa qi li
+卡佩	ka pei
+卡琵莉亞	ka pi li ya
+卡皮塔諾	ka pi ta nuo
+卡皮託林山	ka pi tuo lin shan
+卡齊娜	ka qi na
+卡薩扎萊宮	ka sa zha lai gong
+卡塞留斯	ka sai liu si
+卡斯蒂廖內	ka si di liao nei
+卡塔琳娜	ka ta lin na
+卡塔揚	ka ta yang
+卡特皮拉	ka te pi la
+卡特·謝爾比烏斯	ka te xie er bi wu si
+卡緹婭	ka ti ya
+卡瓦賈	ka wa jia
+喀萬驛	ka wan yi
+卡維	ka wei
+卡烏胡	ka wu hu
+卡烏魯	ka wu lu
+卡烏洛	ka wu luo
+卡西奧多	ka xi ao duo
+卡西夫	ka xi fu
+卡夏	ka xia
+卡謝伊	ka xie yi
+卡欣妲	ka xin da
+卡茲加	ka zi jia
+凱雷絲之翼	kai lei si zhi yi
+凱撒	kai sa
+凱瑟琳	kai se lin
+凱塔	kai ta
+凱亞·亞爾伯裡奇	kai ya ya er bo li qi
+坎蒂絲	kan di si
+勘定奉行	kan ding feng xing
+坎瑞亞	kan rui ya
+坎塔魯	kan ta lu
+勘探鑽機	kan tan zuan ji
+坎托爾	kan tuo er
+康加瑪託	kang jia ma tuo
+康納	kang na
+烤吃虎魚	kao chi hu yu
+烤蘑菇披薩	kao mo gu pi sa
+烤肉卷	kao rou juan
+烤肉排	kao rou pai
+烤肉香香香卷	kao rou xiang xiang xiang juan
+考斯奇	kao si qi
+考特里亞	kao te li ya
+考威爾	kao wei er
+科奧勞	ke ao lao
+客從遠方來	ke cong yuan fang lai
+科德	ke de
+科爾霍寧	ke er huo ning
+柯爾薩科夫	ke er sa ke fu
+科菲策	ke fei ce
+科赫	ke he
+科科龐	ke ke pang
+刻拉蒂之眼	ke la di zhi yan
+柯萊	ke lai
+克萊門特	ke lai men te
+克萊門汀線	ke lai men ting xian
+刻萊諾	ke lai nuo
+克雷廖夫	ke lei liao fu
+克雷薇	ke lei wei
+可莉	ke li
+柯里安巴	ke li an ba
+顆粒果	ke li guo
+克里洛·楚德米洛維奇·菲林斯	ke li luo chu de mi luo wei qi fei lin si
+克利姆	ke li mu
+克里托夫	ke li tuo fu
+克林索爾	ke lin suo er
+克魯切	ke lu qie
+克洛達爾·亞爾伯裡奇	ke luo da er ya er bo li qi
+科羅德	ke luo de
+科洛德納婭	ke luo de na ya
+克羅麗絲	ke luo li si
+科洛列夫茨基劇院	ke luo lie fu ci ji ju yuan
+克洛琳德	ke luo lin de
+科米娜	ke mi na
+科莫奎	ke mo kui
+克尼亞澤夫	ke ni ya ze fu
+科潘	ke pan
+科培琉司	ke pei liu si
+科培琉司的劫罰	ke pei liu si de jie fa
+柯奇妲	ke qi da
+刻晴	ke qing
+客卿	ke qing
+柯莎	ke sha
+柯莎瑪	ke sha ma
+克什尼克的爐心	ke shen ni ke de lu xin
+克什尼克晶礦	ke shen ni ke jing kuang
+克什尼克之炬	ke shen ni ke zhi ju
+渴水的廢都	ke shui de fei dou
+科斯特利茨基	ke si te li ci ji
+克維庫	ke wei ku
+克謝尼婭	ke xie ni ya
+柯婭	ke ya
+研究的動力	ke yan de dong li
+科優爾	ke you er
+科約帕	ke yue pa
+科扎特利	ke zha te li
+殼之寶石	ke zhi bao shi
+空	kong
+空杯與空白都要用故事來填滿	kong bei yu kong bai dou yao yong gu shi lai tian man
+空寂走廊	kong ji zou lang
+空竭的月鐵	kong jie de yue tie
+空夢的起始	kong meng de qi shi
+孔雀木	kong que mu
+孔雀羽之章	kong que yu zhi zhang
+空想俱樂部	kong xiang ju le bu
+空想俱樂部·熱能催眠	kong xiang ju le bu re neng cui mian
+空行的虛鈴	kong xing de xu ling
+空羽蛾	kong yu e
+空月祝福	kong yue zhu fu
+空之杯	kong zhi bei
+空之神殿	kong zhi shen dian
+空之執政	kong zhi zhi zheng
+口袋餅	kou dai bing
+口袋錨點	kou dai mao dian
+口袋魔導書	kou dai mo dao shu
+扣三絲	kou san si
+庫阿勒	ku a lei
+苦壑崖	ku he ya
+庫胡勒阿喬	ku hu lei a qiao
+庫濟米奇	ku ji mi qi
+庫嘉維娜	ku jia wei na
+枯焦的星蕈	ku jiao de xing xun
+枯焦狀態	ku jiao zhuang tai
+枯井無法映星月	ku jing wu fa ying xing yue
+庫庫爾坎	ku ku er kan
+苦苦羊	ku ku yang
+庫萊金娜	ku lai jin na
+庫蕾瑪娜	ku lei ma na
+庫莉艾卡	ku li ai ka
+苦離果	ku li guo
+庫里什	ku li shen
+庫納克	ku na ke
+苦惱的莉安	ku nao de li an
+苦炮魨	ku pao tun
+庫珀·努伊	ku po nu yi
+庫齊婭	ku qi ya
+庫塞拉	ku sai la
+苦舍桓	ku she huan
+苦水	ku shui
+庫斯可	ku si ke
+庫塔爾	ku ta er
+窟巖·大靈顯化身	ku yan da ling xian hua shen
+枯葉紫英	ku ye zi ying
+庫伊米	ku yi mi
+庫約尼	ku yue ni
+苦種	ku zhong
+庫茲米奇	ku zi mi qi
+庫茲米切夫	ku zi mi qie fu
+誇恩因	kua en yin
+跨野尋蹤	kua ye xun zong
+快刀陳	kuai dao chen
+快腿羅斯	kuai tui luo si
+狂風精油	kuang feng jing you
+狂風之核	kuang feng zhi he
+哐哐噹噹雀雀球	kuang kuang dang dang que que qiu
+狂獵	kuang lie
+狂蔓隙境原體	kuang man xi jing yuan ti
+狂人的約束	kuang ren de yue shu
+葵	kui
+葵可	kui ke
+傀儡的懸絲	kui lei de xuan si
+葵婭烏赫奎扎爾	kui ya wu he kui zha er
+奎伊露和烏庫庫的故事	kui yi lu he wu ku ku de gu shi
+昆恩	kun en
+昆鈞	kun jun
+昆納鳥	kun na niao
+昆圖爾的故事	kun tu er de gu shi
+擴散	kuo san
+拉達	la da
+拉蒂米爾	la di mi er
+拉杜什勞	la du shen lao
+拉多米爾	la duo mi er
+拉赫曼	la he man
+拉季米爾	la ji mi er
+拉金	la jin
+拉克季奧諾夫	la ke ji ao nuo fu
+拉馬奈	la ma nai
+拉曼	la man
+拉密薩納	la mi sa na
+拉姆齊	la mu qi
+拉娜	la na
+辣肉窩窩頭	la rou wo wo tou
+拉撒抹培	la sa mo pei
+拉瑟蘭	la se lan
+拉沙魯	la sha lu
+拉斯科爾尼科夫	la si ke er ni ke fu
+拉特金	la te jin
+拉瓦特	la wa te
+辣味時蔬燴肉	la wei shi shu hui rou
+拉威亞	la wei ya
+拉沃夏	la wo xia
+菈烏瑪	la wu ma
+拉祖莫夫斯基	la zu mo fu si ji
+萊奧妮	lai ao ni
+萊夫赫姆	lai fu he mu
+萊艮芬德家族	lai gen fen de jia zu
+萊赫妲爾	lai he da er
+來來菜	lai lai cai
+萊萊可	lai lai ke
+萊里	lai li
+萊納斯	lai na si
+萊歐斯利	lai ou si li
+萊帕娜	lai pa na
+萊茜汀娜	lai qian ting na
+萊舒的發條工坊	lai shu de fa tiao gong fang
+萊斯格·勞倫斯	lai si ge lao lun si
+萊斯科·德斯特雷	lai si ke de si te lei
+萊斯托克	lai si tuo ke
+萊提西婭	lai ti xi ya
+萊維	lai wei
+莱沃蒂	lai wo di
+來歆餘響	lai xin yu xiang
+萊依拉	lai yi la
+萊茵多特	lai yin duo te
+來自八重堂的禮物	lai zi ba chong tang de li wu
+來自何處的待放之花	lai zi he chu de dai fang zhi hua
+來自火花騎士的邀請	lai zi huo hua qi shi de yao qing
+來自漫畫同好的驚喜	lai zi man hua tong hao de jing xi
+來自秘聞館的委託	lai zi mi wen guan de wei tuo
+來自騎士團的慰問	lai zi qi shi tuan de wei wen
+蘭阿帕斯	lan a pa si
+蘭巴德酒館	lan ba de jiu guan
+蘭百梨迦	lan bai li jia
+蘭般度	lan ban du
+蘭闡荼	lan chan tu
+藍川丞	lan chuan cheng
+蘭帝裟	lan di sha
+蘭非拉	lan fei la
+蘭伽盧	lan ga lu
+蘭貢迪	lan gong di
+蘭赫瑪	lan he ma
+蘭迦拉梨	lan jia la li
+蘭迦魯	lan jia lu
+嵐姐	lan jie
+藍君明	lan jun ming
+蘭拉迦	lan la jia
+蘭拉娜	lan la na
+蘭利遮	lan li zhe
+蘭羅摩	lan luo mo
+蘭羅希陀	lan luo xi tuo
+蘭彌那離	lan mi na li
+蘭穆護昆達	lan mu hu kun da
+蘭納迦	lan na jia
+蘭納迦的回憶	lan na jia de hui yi
+蘭那庫拉	lan na ku la
+蘭那羅	lan na luo
+蘭納真	lan na zhen
+蘭帕卡提	lan pa ka ti
+藍珀湖	lan po hu
+蘭耆都	lan qi dou
+藍染花鱂	lan ran hua jiang
+蘭薩卡	lan sa ka
+藍色染料	lan se ran liao
+蘭沙恭	lan sha gong
+蘭塔寧	lan ta ning
+蘭陀娑	lan tuo suo
+藍硯	lan yan
+藍穎	lan ying
+藍輿	lan yu
+浪船	lang chuan
+浪船錨點	lang chuan mao dian
+浪船修理箱	lang chuan xiu li xiang
+狼的末路	lang de mo lu
+狼的武功歌	lang de wu gong ge
+浪底的低語	lang di de di yu
+琅玕	lang gan
+浪花騎士	lang hua qi shi
+浪浪灣	lang lang wan
+浪沫羽鰓	lang mo yu sai
+浪沫之章	lang mo zhi zhang
+狼牙	lang ya
+浪影闊劍	lang ying kuo jian
+老芬奇	lao fen qi
+牢固的箭簇	lao gu de jian cu
+老舊的詩琴	lao jiu de shi qin
+酪烤菇菇串	lao kao gu gu chuan
+老練的堅齒	lao lian de jian chi
+老劉伯	lao liu bo
+勞倫斯	lao lun si
+勞倫斯家族	lao lun si jia zu
+勞姆希爾妲	lao mu xi er da
+老石	lao shi
+老實一點菇	lao shi yi dian gu
+老太婆	lao tai po
+老庭院餐廳	lao ting yuan can ting
+老庭院燻腸	lao ting yuan xun chang
+勞維克	lao wei ke
+劳乌里	lao wu li
+酪香蟹蟹鍋	lao xiang xie xie guo
+老章	lao zhang
+老周叔	lao zhou shu
+樂平波琳	le ping bo lin
+樂斯	le si
+樂園遺落之花	le yuan yi luo zhi hua
+勒庇依嬸嬸	lei bi yi shen shen
+勒波特鐘錶店	lei bo te zhong biao dian
+雷承之鑑	lei cheng zhi jian
+雷彈丘丘人	lei dan qiu qiu ren
+雷德·米勒	lei de mi lei
+雷德·米勒十三世	lei de mi lei shi san shi
+雷電將軍	lei dian jiang jun
+雷電五傳	lei dian wu chuan
+雷斧丘丘暴徒	lei fu qiu qiu bao tu
+雷格巴	lei ge ba
+雷光稜鏡	lei guang leng jing
+雷禍	lei huo
+雷極	lei ji
+雷箭丘丘人	lei jian qiu qiu ren
+雷晶蝶	lei jing die
+雷科	lei ke
+勒拉	lei la
+雷利爾	lei li er
+雷靈	lei ling
+雷蒙德	lei meng de
+雷鳴仙	lei ming xian
+勒莫迪埃	lei mo di ai
+雷穆利亞	lei mu li ya
+雷穆利亞衰亡史	lei mu li ya shuai wang shi
+雷內·德·佩特莉可	lei nei de pei te li ke
+雷鳥	lei niao
+雷鳥的憐憫	lei niao de lian min
+雷諾德	lei nuo de
+蕾歐妮	lei ou ni
+雷漂浮靈	lei piao fu ling
+雷丘丘薩滿	lei qiu qiu sa man
+勒塞克	lei sai ke
+蕾莎	lei sha
+雷神	lei shen
+雷神瞳共鳴石	lei shen tong gong ming shi
+雷深淵法師	lei shen yuan fa shi
+雷石	lei shi
+雷史萊姆	lei shi lai mu
+雷騰雲奔之翼	lei teng yun ben zhi yi
+雷霆的時計	lei ting de shi ji
+雷霆數珠	lei ting shu zhu
+雷霆探針	lei ting tan zhen
+雷霆引爆計劃	lei ting yin bao ji hua
+雷图礁	lei tu jiao
+蕾托娃	lei tuo wa
+蕾瓦妮	lei wa ni
+雷野險蹤	lei ye xian zong
+雷音權現	lei yin quan xian
+雷螢	lei ying
+雷螢術士	lei ying shu shi
+雷櫻之枝	lei ying zhi zhi
+雷雲之籠	lei yun zhi long
+雷災的孑遺	lei zai de jie yi
+雷澤	lei ze
+雷之三重巴	lei zhi san chong ba
+雷之尋寶羅盤	lei zhi xun bao luo pan
+雷之印	lei zhi yin
+雷種子	lei zhong zi
+冷冰冰的大麻煩	leng bing bing de da ma fan
+稜光的斷尾	leng guang de duan wei
+冷花幽露	leng hua you lu
+冷寂迸音	leng ji beng yin
+冷冽巨斧魚	leng lie ju fu yu
+冷裂殼塊	leng lie ke kuai
+冷卻時間	leng que shi jian
+冷刃	leng ren
+冷肉拼盤	leng rou pin pan
+冷鮮肉	leng xian rou
+冷薪與重燃之地	leng xin yu zhong ran zhi di
+莉安的苦惱	li an de ku nao
+莉安歌	li an ge
+莉奧波汀	li ao bo ting
+利奧奈區	li ao nai qu
+立本	li ben
+利別科	li bie ke
+璃彩	li cai
+璃菜	li cai
+離島	li dao
+離島之路	li dao zhi lu
+離渡谷	li du gu
+離渡之儀	li du zhi yi
+裡法特	li fa te
+黎翡區	li fei qu
+利弗	li fu
+離垢者肅心旅宴	li gou zhe su xin lv yan
+粒果杯	li guo bei
+粒果裹裹	li guo guo guo
+粒果膨膨棒	li guo peng peng bang
+粒果肉湯	li guo rou tang
+禮貉出逃記	li hao chu tao ji
+梨繪	li hui
+莉潔卡	li jie ka
+歷經風雪的思念	li jing feng xue de si nian
+莉萊	li lai
+莉莉安	li li an
+莉利絲	li li si
+莉莉烏	li li wu
+莉莉希	li li xi
+慄慄羊	li li yang
+慄慄羊·冰冰薄荷	li li yang bing bing bo he
+慄慄羊·莓莓果醬	li li yang mei mei guo jiang
+莉蓮	li lian
+歷練的獵弓	li lian de lie gong
+莉琉	li liu
+利露帕爾	li lu pa er
+黎明破曉之史	li ming po xiao zhi shi
+黎明神劍	li ming shen jian
+靂木	li mu
+莉娜夏	li na xia
+莉奈婭	li nai ya
+利鳥芭	li niao ba
+莉諾爾	li nuo er
+莉諾蕾婭	li nuo lei ya
+莉普哈特	li pu ha te
+麗切婭	li qie ya
+璃沙郊	li sha jiao
+麗莎·敏茲	li sha min zi
+理水疊山真君	li shui die shan zhen jun
+理水叔叔	li shui shu shu
+莉瓦	li wa
+利文斯通博士	li wen si tong bo shi
+利文斯通博士的貨運請求	li wen si tong bo shi de huo yun qing qiu
+梨香	li xiang
+莉伊妲	li yi da
+璃月	li yue
+璃月地靈龕之鑰	li yue di ling kan zhi yao
+璃月港	li yue gang
+璃月港平靜的一天	li yue gang ping jing de yi tian
+璃月七星	li yue qi xing
+歷戰的箭簇	li zhan de jian cu
+力爭上游	li zheng shang you
+理之冠	li zhi guan
+蓮花酥	lian hua su
+煉武秘境	lian wu mi jing
+連心面	lian xin mian
+蓮子禽蛋羹	lian zi qin dan geng
+涼拌薄荷	liang ban bo he
+兩個銃槍手	liang ge chong qiang shou
+良藥難求	liang yao nan qiu
+涼子	liang zi
+聊聊棒	liao liao bang
+療養院舊址	liao yang yuan jiu zhi
+列昂尼德	lie ang ni de
+獵兵祭刀	lie bing ji dao
+列車總站	lie che zong zhan
+獵刀鰩	lie dao yao
+裂斷的劍柄	lie duan de jian bing
+列夫	lie fu
+獵弓	lie gong
+獵獲	lie huo
+烈火精油	lie huo jing you
+烈火騰燎之翼	lie huo teng liao zhi yi
+列科塔諾夫	lie ke ta nuo fu
+獵龍者的犒賞	lie long zhe de kao shang
+獵鹿人	lie lu ren
+獵魔演練	lie mo yan lian
+獵人青翠的箭羽	lie ren qing cui de jian yu
+獵人之徑	lie ren zhi jing
+烈日威權的殘響	lie ri wei quan de can xiang
+烈日威權的舊日	lie ri wei quan de jiu ri
+烈日威權的夢想	lie ri wei quan de meng xiang
+烈日威權的餘光	lie ri wei quan de yu guang
+獵手	lie shou
+列斯諾娃	lie si nuo wa
+烈焰花	lie yan hua
+烈焰花花蕊	lie yan hua hua rui
+烈陽之嗣	lie yang zhi si
+獵月人	lie yue ren
+烈綻放	lie zhan fang
+列柱沙原	lie zhu sha yuan
+列茲伯格	lie zi bo ge
+琳	lin
+林布	lin bu
+林場雪原	lin chang xue yuan
+琳的苦惱	lin de ku nao
+林德曼	lin de man
+凜冬冰釀	lin dong bing niang
+凜風奔狼的斷牙	lin feng ben lang de duan ya
+凜風奔狼的懷鄉	lin feng ben lang de huai xiang
+凜風奔狼的裂齒	lin feng ben lang de lie chi
+凜風奔狼的始齔	lin feng ben lang de shi he
+林間低語	lin jian di yu
+凜角鹿	lin jiao lu
+林居狂語期	lin ju kuang yu qi
+琳琅	lin lang
+凜冽·大靈顯化身	lin lie da ling xian hua shen
+霖鈴	lin ling
+林尼	lin ni
+琳妮特	lin ni te
+臨瀑之城	lin pu zhi cheng
+臨時主礦道	lin shi zhu kuang dao
+臨危受命	lin wei shou ming
+磷星之章	lin xing zhi zhang
+凜雪帝皇的悲恤	lin xue di huang de bei xu
+凜雪帝皇的辭決	lin xue di huang de ci jue
+凜雪帝皇的復生	lin xue di huang de fu sheng
+凜雪帝皇的慶儀	lin xue di huang de qing yi
+林之夢	lin zhi meng
+林中小書	lin zhong xiao shu
+靈寶鐸	ling bao duo
+靈酚香	ling fen xiang
+鈴風王國	ling feng wang guo
+靈感噴激	ling gan pen ji
+靈谷木	ling gu mu
+靈光	ling guang
+靈光百種	ling guang bai zhong
+靈光碑	ling guang bei
+靈光壁障	ling guang bi zhang
+靈光絕唱	ling guang jue chang
+靈光遊蜉	ling guang you fu
+凌晶·霜夜靈嗣	ling jing shuang ye ling si
+靈矩關	ling ju guan
+靈矩有寶予何人	ling ju you bao yu he ren
+靈覺髄石	ling jue sui shi
+靈覺隱修的迷者	ling jue yin xiu de mi zhe
+靈覺勇士·控念師	ling jue yong shi kong nian shi
+靈覺勇士·冥思者	ling jue yong shi ming si zhe
+靈覺勇士·執意師	ling jue yong shi zhi yi shi
+玲瓏油豆腐	ling long you dou fu
+零落丘墟	ling luo qiu xu
+靈濛山	ling meng shan
+靈濛山夜話	ling meng shan ye hua
+靈生空根	ling sheng kong gen
+零時召喚	ling shi zhao huan
+靈樞庭	ling shu ting
+靈芯	ling xin
+靈蕈旅記	ling xun lv ji
+靈蕈棋陣	ling xun qi zhen
+另有他職	ling you ta zhi
+領域守護者	ling yu shou hu zhe
+聆雨聽竹	ling yu ting zhu
+靈淵	ling yuan
+柳芭娃	liu ba wa
+琉背古彩龜	liu bei gu cai gui
+柳比莫娃	liu bi mo wa
+柳別爾齊	liu bie er qi
+柳博芙	liu bo fu
+流彩的蹤跡	liu cai de zong ji
+柳達希卡·雪奈茨芙娜	liu da xi ka xue nai ci fu na
+六大賢者	liu da xian zhe
+六大學派	liu da xue pai
+柳德米拉	liu de mi la
+流放者	liu fang zhe
+流放者懷錶	liu fang zhe huai biao
+流放者頭冠	liu fang zhe tou guan
+流放者之杯	liu fang zhe zhi bei
+流放者之花	liu fang zhe zhi hua
+流放者之羽	liu fang zhe zhi yu
+流灰之國的迷旅人	liu hui zhi guo de mi lv ren
+流灰之街	liu hui zhi jie
+柳佳	liu jia
+鎏金殿堂	liu jin dian tang
+鎏金之鱗	liu jin zhi lin
+琉金之章	liu jin zhi zhang
+硫晶支脈	liu jing zhi mai
+流浪大地的樂團	liu lang da di de yue tuan
+流浪的晚星	liu lang de wan xing
+流浪樂章	liu lang yue zhang
+流浪者	liu lang zhe
+流浪者的經驗	liu lang zhe de jing yan
+琉璃百合	liu li bai he
+琉璃袋	liu li dai
+琉璃峰	liu li feng
+琉璃花鱂	liu li hua jiang
+琉璃晶砂	liu li jing sha
+琉璃亭	liu li ting
+柳廖娜	liu liao na
+琉鱗石	liu lin shi
+流明晶石	liu ming jing shi
+流明石觸媒	liu ming shi chu mei
+流明石原礦	liu ming shi yuan kuang
+流泉所歸之處	liu quan suo gui zhi chu
+流刃勇士·鋸脂者	liu ren yong shi ju zhi zhe
+流刃勇士·遊擊人	liu ren yong shi you ji ren
+流刃勇士·擲叉獵手	liu ren yong shi zhi cha lie shou
+流沙鰻鰻	liu sha man man
+流沙之葬	liu sha zhi zang
+流淌著色彩的回憶	liu tang zhuo se cai de hui yi
+流紋茶蝶魚	liu wen cha die yu
+流紋褐蝶魚	liu wen he die yu
+流紋京紫蝶魚	liu wen jing zi die yu
+琉形蜃境	liu xing shen jing
+留影機	liu ying ji
+流悅晶石	liu yue jing shi
+流月針	liu yue zhen
+留雲阿姨	liu yun a yi
+留雲借風真君	liu yun jie feng zhen jun
+六指喬瑟	liu zhi qiao se
+龍的歸巢	long de gui chao
+籠釣瓶一心	long diao ping yi xin
+龍二	long er
+龍共雲飛	long gong yun fei
+龍骨花	long gu hua
+龍骨花凝珠	long gu hua ning zhu
+龍冠武士的金哨	long guan wu shi de jin shao
+龍脊長槍	long ji chang qiang
+龍脊雪山	long ji xue shan
+隆崛坡	long jue po
+龍龍餅乾	long long bing gan
+龍龍餅乾·嵴鋒	long long bing gan ji feng
+龍龍餅乾·暝視	long long bing gan ming shi
+龍龍餅乾·匿葉	long long bing gan ni ye
+龍龍餅乾·鰭遊	long long bing gan qi you
+龍龍餅乾·絨翼	long long bing gan rong yi
+龍龍餅乾·突角	long long bing gan tu jiao
+龍龍同遊	long long tong you
+龍龍尋寶	long long xun bao
+龍蛇藏歸輯錄	long she cang gui ji lu
+龍蛇洞宮試煉記	long she dong gong shi lian ji
+龍嗣偽鰭	long si wei qi
+龍王	long wang
+龍王之冕	long wang zhi mian
+龍蜥研究所	long xi yan jiu suo
+龍像的無智核	long xiang de wu zhi he
+龍鬚麵	long xu mian
+龍選者的旅跡	long xuan zhe de lv ji
+龍醫生的困境	long yi sheng de kun jing
+龍遺物研究協會	long yi wu yan jiu xie hui
+龍與山	long yu shan
+龍之魂附	long zhi hun fu
+鏤金的寶箱	lou jin de bao xiang
+陸	lu
+魯多夫	lu duo fu
+魯哈維	lu ha wei
+淥華池	lu hua chi
+淥華景畫	lu hua jing hua
+爐灰區	lu hui qu
+爐火的往跡	lu huo de wang ji
+爐火融煉之心	lu huo rong lian zhi xin
+盧季潔娜	lu ji jie na
+盧季揚娜	lu ji yang na
+露景泉	lu jing quan
+盧卡	lu ka
+路克	lu ke
+爐殼山鼬	lu ke shan you
+魯梅拉	lu mei la
+露米	lu mi
+盧皮卡	lu pi ka
+盧普欣	lu pu xin
+陸上飛沫	lu shang fei mo
+魯什涅	lu shen nie
+盧施	lu shi
+魯斯坦	lu si tan
+路通	lu tong
+盧翁	lu weng
+魯西德	lu xi de
+盧西恩	lu xi en
+盧香香	lu xiang xiang
+爐心機造	lu xin ji zao
+陸行水本真蕈	lu xing shui ben zhen xun
+陸行巖本真蕈	lu xing yan ben zhen xun
+麓陽書院	lu yang shu yuan
+路爺	lu ye
+鹿野奈奈	lu ye nai nai
+鹿野院平藏	lu ye yuan ping zang
+露澤咖啡廳	lu ze ka fei ting
+倫波島	lun bo dao
+輪迴	lun hui
+倫圖	lun tu
+蘿蔔時蔬湯	luo bo shi shu tang
+羅伯特	luo bo te
+羅迪翁	luo di weng
+洛蒂婭	luo di ya
+洛恩	luo en
+洛伽	luo ga
+羅捷丹斯基	luo jie dan si ji
+螺卷大將	luo juan da jiang
+羅蘭	luo lan
+洛朗	luo lang
+洛倫佐	luo lun zuo
+羅洛	luo luo
+落落莓	luo luo mei
+駱駱馱獸	luo luo tuo shou
+洛梅	luo mei
+洛浦希娜	luo pu xi na
+蘿茜金娜	luo qian jin na
+洛森莎爾	luo sen sha er
+羅莎莉亞	luo sha li ya
+羅莎琳·克魯茲希卡·洛厄法特	luo sha lin ke lu zi xi ka luo e fa te
+羅叔	luo shu
+羅斯季斯拉夫	luo si ji si la fu
+蘿絲瑪麗	luo si ma li
+羅絲薇莎	luo si wei sha
+羅網勾針	luo wang gou zhen
+洛薇	luo wei
+羅韋雷·佩里恰	luo wei lei pei li qia
+落霞	luo xia
+洛耶茨	luo ye ci
+落葉歸風	luo ye gui feng
+羅澤爾	luo ze er
+洛茲卡婭	luo zi ka ya
+律償混能	lv chang hun neng
+綠果果菇	lv guo guo gu
+旅時者	lv shi zhe
+綠松石	lv song shi
+旅途拾光集	lv tu shi guang ji
+旅行劍	lv xing jian
+旅行者	lv xing zhe
+旅者環形山	lv zhe huan xing shan
+綠汁脆球	lv zhi cui qiu
+綠洲花園的哀思	lv zhou hua yuan de ai si
+綠洲花園的恩惠	lv zhou hua yuan de en hui
+綠洲花園的真諦	lv zhou hua yuan de zhen di
+綠洲花園的追憶	lv zhou hua yuan de zhui yi
+綠洲之心	lv zhou zhi xin
+掠草行動	lve cao xing dong
+掠食性增殖生命體	lve shi xing zeng zhi sheng ming ti
+略顯身手	lve xian shen shou
+瑪阿威與幻寫靈	ma a wei yu huan xie ling
+馬察科	ma cha ke
+馬爾法	ma er fa
+馬爾托斯	ma er tuo si
+馬範	ma fan
+瑪歌	ma ge
+瑪格麗特	ma ge li te
+瑪哈桓那蘭那薜那	ma ha huan na lan na bi na
+瑪海菈的水色	ma hai la de shui se
+馬坎尼	ma kan ni
+馬科拉	ma ke la
+馬克利	ma ke li
+馬科修斯	ma ke xiu si
+馬夸胡伊特爾	ma kua hu yi te er
+瑪拉	ma la
+瑪拉妮	ma la ni
+馬拉特	ma la te
+瑪麗安	ma li an
+瑪麗安的故事	ma li an de gu shi
+瑪麗安·吉約丹	ma li an ji yue dan
+馬力卜	ma li bo
+馬列維奇	ma lie wei qi
+瑪琳妮娜	ma lin ni na
+瑪柳莎	ma liu sha
+瑪魯特	ma lu te
+瑪瑪拉	ma ma la
+瑪梅赫	ma mei he
+馬蒙托夫	ma meng tuo fu
+馬尼菲科	ma ni fei ke
+馬涅茨	ma nie ci
+玛茜菈	ma qian la
+瑪喬麗	ma qiao li
+馬薩拉芝士球	ma sa la zhi shi qiu
+馬薩歐斯	ma sa ou si
+馬塞拉	ma sai la
+瑪塞勒	ma sai lei
+馬斯克礁	ma si ke jiao
+馬索	ma suo
+馬塔伽	ma ta ga
+馬特蘭	ma te lan
+馬特維	ma te wei
+馬騰斯萬能護養劑	ma teng si wan neng hu yang ji
+瑪薇卡	ma wei ka
+瑪文	ma wen
+馬西娜·努伊	ma xi na nu yi
+馬尾	ma yi
+瑪伊佳	ma yi jia
+瑪因	ma yin
+瑪茲嘉	ma zi jia
+馬茲拉	ma zi la
+賣唱的	mai chang de
+邁爾斯	mai er si
+麥克	mai ke
+邁勒斯	mai lei si
+邁斯卡婭	mai si ka ya
+滿	man
+蔓草收藏家	man cao shou cang jia
+曼恩	man en
+漫光的輝角	man guang de hui jiao
+蔓激化	man ji hua
+蔓結·霜夜靈嗣	man jie shuang ye ling si
+滿命	man ming
+滿目	man mu
+曼尼科夫	man ni ke fu
+鰻肉茶泡飯	man rou cha pao fan
+曼薩	man sa
+蔓生彈	man sheng dan
+蔓生靈心	man sheng ling xin
+蔓生溪谷	man sheng xi gu
+蔓生之草	man sheng zhi cao
+漫水的古蹟	man shui de gu ji
+曼陀草	man tuo cao
+漫曛谷	man xun gu
+曼尤雅	man you ya
+漫遊者的盛放之花	man you zhe de sheng fang zhi hua
+滿足沙拉	man zu sha la
+鋩鋒錦間裁	mang feng jin jian cai
+芒荒儲物箱	mang huang chu wu xiang
+芒荒彈雨響應法	mang huang dan yu xiang ying fa
+芒荒能量塊	mang huang neng liang kuai
+芒荒強效增幅器	mang huang qiang xiao zeng fu qi
+芒荒中繼樁	mang huang zhong ji zhuang
+芒脊守宮	mang ji shou gong
+芒索斯山東麓	mang suo si shan dong lu
+芒性能量塊	mang xing neng liang kuai
+貓草豆蔻	mao cao dou kou
+犛犛馱獸	mao mao tuo shou
+貓咪事務所	mao mi shi wu suo
+冒失的帕拉德	mao shi de pa la de
+卯師傅	mao shi fu
+貓尾酒館	mao wei jiu guan
+冒險等階	mao xian deng jie
+冒險家	mao xian jia
+冒險家測驗·冒險訣竅	mao xian jia ce yan mao xian jue qiao
+冒險家測驗·起飛方式	mao xian jia ce yan qi fei fang shi
+冒險家測驗·作戰方式	mao xian jia ce yan zuo zhan fang shi
+冒險家蛋堡	mao xian jia dan bao
+冒險家的煩惱	mao xian jia de fan nao
+冒險家的經驗	mao xian jia de jing yan
+冒險家該干嘛	mao xian jia gai gan ma
+冒險家試煉	mao xian jia shi lian
+冒險家試煉·進階篇	mao xian jia shi lian jin jie pian
+冒險家試煉·蛻變篇	mao xian jia shi lian tui bian pian
+冒險家協會	mao xian jia xie hui
+冒險家協會的諸多事宜	mao xian jia xie hui de zhu duo shi yi
+冒險就要朝著遠方	mao xian jiu yao chao zhe yuan fang
+貓箱急件	mao xiang ji jian
+貓之跡	mao zhi ji
+茂知祭場	mao zhi ji chang
+茂知之殼	mao zhi zhi ke
+帽子水母	mao zi shui mu
+梅蒂	mei di
+梅赫拉克	mei he la ke
+梅金采夫	mei jin cai fu
+梅康頓	mei kang dun
+梅拉	mei la
+梅蘭塔	mei lan ta
+梅里愛	mei li ai
+玫莉莎	mei li sha
+美露莘	mei lu xin
+梅洛彼得堡	mei luo bi de bao
+梅落雪間醉	mei luo xue jian zui
+美夢	mei meng
+美夢帕伊提提	mei meng pa yi ti ti
+梅娜卡里商鋪	mei na ka li shang pu
+梅內婭	mei nei ya
+梅涅托	mei nie tuo
+梅日娜婭	mei ri na ya
+每日委託	mei ri wei tuo
+美味的〇〇	mei wei de ling ling
+梅薇絲	mei wei si
+玫熙	mei xi
+梅謝斯卡婭	mei xie si ka ya
+梅雅德	mei ya de
+沒有未來菜	mei you wei lai cai
+梅茲卡拉	mei zi ka la
+門扉前的弈局	men fei qian de yi ju
+門戶清理	men hu qing li
+門羅	men luo
+蒙德	meng de
+蒙德百货	meng de bai huo
+蒙德高塔	meng de gao ta
+蒙德烤魚	meng de kao yu
+蒙德人	meng de ren
+蒙德土豆餅	meng de tu dou bing
+蒙德往事	meng de wang shi
+夢見木	meng jian mu
+夢見月瑞希	meng jian yue rui xi
+夢景林莽	meng jing lin mang
+夢裡生花	meng li sheng hua
+蒙呂松	meng lv song
+夢魔	meng mo
+孟尼力克	meng ni li ke
+萌櫱的竹筍	meng nie de zhu sun
+猛犬管理規範	meng quan guan li gui fan
+盟誓金爵	meng shi jin jue
+蒙塔納	meng ta na
+夢想樂土之歿	meng xiang le tu zhi mo
+夢想一心	meng xiang yi xin
+夢與現實的映射	meng yu xian shi de ying she
+夢與赭黃色的漸變	meng yu zhe huang se de jian bian
+矇雲神社	meng yun shen she
+曚雲之月	meng yun zhi yue
+秘寶迷蹤	mi bao mi zong
+迷城戰線	mi cheng zhan xian
+迷城戰線·光界篇	mi cheng zhan xian guang jie pian
+迷城戰線·沙域篇	mi cheng zhan xian sha yu pian
+迷城戰線·水境篇	mi cheng zhan xian shui jing pian
+蜜蟲之寶	mi chong zhi bao
+迷錯幻渺之境	mi cuo huan miao zhi jing
+秘典之盒	mi dian zhi he
+米飯布丁	mi fan bu ding
+密固的橫脊	mi gu de heng ji
+迷光的蜷葉之心	mi guang de quan ye zhi xin
+米哈伊爾	mi ha yi er
+秘誨揭示之書	mi hui jie shi zhi shu
+彌堅骨	mi jian gu
+蜜醬胡蘿蔔煎肉	mi jiang hu luo bo jian rou
+秘境	mi jing
+謎鏡	mi jing
+謎境懸兵	mi jing xuan bing
+蜜酒小子	mi jiu xiao zi
+米卡·施密特	mi ka shi mi te
+秘烤肋排	mi kao le pai
+米科	mi ke
+秘刻金紋的源核	mi ke jin wen de yuan he
+米萊	mi lai
+謐林涓露的金符	mi lin juan lu de jin fu
+謐林涓露的鐵符	mi lin juan lu de tie fu
+謐林涓露的銅符	mi lin juan lu de tong fu
+謐林涓露的銀符	mi lin juan lu de yin fu
+迷路孩童的訴說	mi lu hai tong de su shuo
+米盧·努伊	mi lu nu yi
+米洛諾娃	mi luo nuo wa
+米羅斯拉娃	mi luo si la wa
+蜜麥梅斯	mi mai mei si
+迷夢與空幻與欺騙	mi meng yu kong huan yu qi pian
+秘謎書屋	mi mi shu wu
+迷你仙靈·薄紅	mi ni xian ling bao hong
+迷你仙靈·露草	mi ni xian ling lu cao
+迷你仙靈·鬱金	mi ni xian ling yu jin
+迷你仙靈·紫苑	mi ni xian ling zi yuan
+彌怒	mi nu
+米齊卡	mi qi ka
+蜜琪莉	mi qi li
+覓取月暉	mi qu yue hui
+米沙勒	mi sha lei
+彌生漆器	mi sheng qi qi
+彌生七月	mi sheng qi yue
+米提亞	mi ti ya
+謎土的護符	mi tu de hu fu
+謎土祭祀場	mi tu ji si chang
+迷途靈性的搜覓	mi tu ling xing de sou mi
+秘聞館	mi wen guan
+米窩窩	mi wo wo
+米希爾	mi xi er
+秘儀聖殿	mi yi sheng dian
+秘儀臺座	mi yi tai zuo
+謐音吹哨	mi yin chui shao
+秘源機兵·構型械	mi yuan ji bing gou xing xie
+秘源機兵·統御械	mi yuan ji bing tong yu xie
+秘源機兵·尋捕械	mi yuan ji bing xun bu xie
+秘源機關·巡戒使	mi yuan ji guan xun jie shi
+秘源積氣喉	mi yuan ji qi hou
+秘源機鞘	mi yuan ji qiao
+秘源龍僕	mi yuan long pu
+秘源龍像	mi yuan long xiang
+米圓塔	mi yuan ta
+秘源真芯	mi yuan zhen xin
+秘源軸	mi yuan zhou
+蜜汁叉燒	mi zhi cha shao
+蜜汁醃魚	mi zhi yan yu
+迷蹤幣	mi zong bi
+麵粉	mian fen
+面具鼬	mian ju you
+眠龍谷	mian long gu
+眠龍之章	mian long zhi zhang
+麵團大王	mian tuan da wang
+綿馱獸	mian tuo shou
+綿馱獸警長	mian tuo shou jing zhang
+免疫	mian yi
+妙妙瓊脂	miao miao qiong zhi
+廟前的叩問	miao qian de kou wen
+妙骰戰法	miao tou zhan fa
+妙影名篇	miao ying ming pian
+妙影在手	miao ying zai shou
+滅諍草蔓	mie zheng cao man
+珉光蟲	min guang chong
+珉林	min lin
+暝彩鳥	ming cai niao
+鳴草	ming cao
+名刀鐔	ming dao xin
+命定將焚的虹光	ming ding jiang fen de hong guang
+命定值	ming ding zhi
+明冠山地	ming guan shan di
+明冠峽	ming guan xia
+命軌爻錯之翼	ming gui yao cuo zhi yi
+鳴海棲霞真君	ming hai qi xia zhen jun
+銘記之谷	ming ji zhi gu
+明目之油膏	ming mu zhi you gao
+明妮	ming ni
+明燃的稜狀殼	ming ran de leng zhuang ke
+鳴神大社	ming shen da she
+鳴神島	ming shen dao
+鳴神島·天守	ming shen dao tian shou
+鳴神尋蹤	ming shen xun zong
+鳴神御靈的歡喜	ming shen yu ling de huan xi
+鳴神御靈的明惠	ming shen yu ling de ming hui
+鳴神御靈的親愛	ming shen yu ling de qin ai
+鳴神御靈的勇武	ming shen yu ling de yong wu
+明石燈	ming shi deng
+暝視龍	ming shi long
+暝視龍武士·冰晶炮手	ming shi long wu shi bing jing pao shou
+暝視龍武士·寒湧持者	ming shi long wu shi han yong chi zhe
+暝視尋靈織卷	ming shi xun ling zhi juan
+銘隨流鏡	ming sui liu jing
+名為夜的孤島	ming wei ye de gu dao
+鳴霞浮生石	ming xia fu sheng shi
+明霄燈	ming xiao deng
+明星聚畫	ming xing ju hua
+明星齋	ming xing zhai
+冥魚	ming yu
+暝垣山	ming yuan shan
+明月蛋	ming yue dan
+命運的織機	ming yun de zhi ji
+明芸花	ming yun hua
+明蘊舊影	ming yun jiu ying
+明蘊鎮	ming yun zhen
+命之座	ming zhi zuo
+名椎灘	ming zhui tan
+莫	mo
+摹本	mo ben
+魔導緒論	mo dao xu lun
+莫德斯特	mo de si te
+莫爾泰區	mo er tai qu
+魔法肉醬面	mo fa rou jiang mian
+蘑菇	mo gu
+末光之劍	mo guang zhi jian
+摩訶婆蘇提婆耶弗太子	mo he po su ti po ye fu tai zi
+摩訶善法大吉祥智慧主	mo he shan fa da ji xiang zhi hui zhu
+魔花	mo hua
+蘑幻之菇	mo huan zhi gu
+莫基	mo ji
+莫季佳	mo ji jia
+茉潔草	mo jie cao
+茉潔站	mo jie zhan
+抹金折戟	mo jin zhe ji
+蘑境菌奇	mo jing jun qi
+魔晶塊	mo jing kuai
+摩可	mo ke
+摩拉	mo la
+摩拉急速來	mo la ji su lai
+摩拉克斯	mo la ke si
+摩拉肉	mo la rou
+莫雷谷的夥伴們	mo lei gu de huo ban men
+莫里茨	mo li ci
+莫里斯	mo li si
+莫里茲提爾	mo li zi ti er
+魔鱗病	mo lin bing
+莫羅医生	mo luo yi sheng
+沫芒宮	mo mang gong
+莫妮卡	mo ni ka
+魔女常燃之羽	mo nv chang ran zhi yu
+魔女的茶會	mo nv de cha hui
+魔女的課業	mo nv de ke ye
+魔女的小屋	mo nv de xiao wu
+魔女的心之火	mo nv de xin zhi huo
+魔女的炎之花	mo nv de yan zhi hua
+魔女會	mo nv hui
+魔女破滅之時	mo nv po mie zhi shi
+魔偶機芯	mo ou ji xin
+魔偶劍鬼	mo ou jian gui
+魔球嘟嘟堡	mo qiu du du bao
+魔山	mo shan
+魔神	mo shen
+魔神任務	mo shen ren wu
+魔神戰爭	mo shen zhan zheng
+魔術口袋	mo shu kou dai
+魔術特調	mo shu te diao
+魔水	mo shui
+磨損	mo sun
+磨損的執憑	mo sun de zhi ping
+墨田	mo tian
+蘑瓦塔裡	mo wa ta li
+墨忘	mo wang
+魔王武裝	mo wang wu zhuang
+魔王之刃·殘片	mo wang zhi ren can pian
+莫烏	mo wu
+魔像督軍	mo xiang du jun
+魔像禁衛	mo xiang jin wei
+魔藥研析	mo yao yan xi
+摩耶之殿	mo ye zhi dian
+摹忆因子	mo yi yin zi
+貘枕之章	mo zhen zhi zhang
+謀識者的面影	mou shi zhe de mian ying
+木盾丘丘暴徒	mu dun qiu qiu bao tu
+木盾丘丘人	mu dun qiu qiu ren
+穆爾科	mu er ke
+慕風蘑菇	mu feng mo gu
+幕府	mu fu
+沐光之臺	mu guang zhi tai
+穆胡魯寶石鋪	mu hu lu bao shi pu
+木簧笛	mu huang di
+穆基	mu ji
+木漏茶室	mu lou cha shi
+木棉之環	mu mian zhi huan
+暮暮羊	mu mu yang
+穆納塔	mu na ta
+穆納伊	mu na yi
+木南料亭	mu nan liao ting
+木南杏奈	mu nan xing nai
+沐寧	mu ning
+木偶	mu ou
+幕前二三言	mu qian er san yan
+睦疏之匣	mu shu zhi xia
+穆托莉娜	mu tuo li na
+穆託塔	mu tuo ta
+穆托瓦	mu tuo wa
+穆溫達	mu wen da
+穆欣娜	mu xin na
+幕形態黑體物質籠實驗室	mu xing tai hei ti wu zhi long shi yan shi
+沐浴龍血的劍	mu yu long xue de jian
+納貝里士	na bei li shi
+娜比雅	na bi ya
+納博爾	na bo er
+納博內番茄盅	na bo nei fan qie zhong
+納博內區	na bo nei qu
+娜布·瑪莉卡塔	na bu ma li ka ta
+娜蒂亞	na di ya
+納蒂亞	na di ya
+納費多夫	na fei duo fu
+納菲斯	na fei si
+那伽朱那團	na ga zhu na tuan
+納華欽之躍	na hua qin zhi yue
+那菈	na la
+娜瑪卡	na ma ka
+納納卡	na na ka
+娜娜絲	na na si
+娜娜絲梨餅	na na si li bing
+納尼娜	na ni na
+娜帕	na pa
+納齊森科魯茲	na qi sen ke lu zi
+娜斯佳	na si jia
+納塔	na ta
+娜塔芭	na ta ba
+納瓦特拉利	na wa te la li
+那維萊特	na wei lai te
+那維萊特大人	na wei lai te da ren
+娜維婭	na wei ya
+娜維婭線	na wei ya xian
+納西妲	na xi da
+納西索斯	na xi suo si
+那夏鎮	na xia zhen
+那先朱那	na xian zhu na
+那些我們所留駐的	na xie wo men suo liu zhu de
+那些我們所失去的	na xie wo men suo shi qu de
+娜贊	na zan
+娜扎法琳	na zha fa lin
+奈芙爾	nai fu er
+耐寒藥劑	nai han yao ji
+奶醬鮮魚	nai jiang xian yu
+耐熱藥劑	nai re yao ji
+奶香菌菇脆塔	nai xiang jun gu cui ta
+奶油燉雞	nai you dun ji
+奶油蘑菇湯	nai you mo gu tang
+南風之獅的廟宇	nan feng zhi shi de miao yu
+南港	nan gang
+南娜	nan na
+南十字船隊	nan shi zi chuan dui
+南十字武鬥會	nan shi zi wu dou hui
+楠塔克	nan ta ke
+南天門	nan tian men
+南天門之謎	nan tian men zhi mi
+男子漢傑克	nan zi han jie ke
+鬧鬼的海盜船殘骸	nao gui de hai dao chuan can hai
+內燃奔進	nei ran ben jin
+內田幸太郎	nei tian xing tai lang
+能量提取裝置	neng liang ti qu zhuang zhi
+尼伯龍根	ni bo long gen
+霓裳花	ni chang hua
+你存在的時空	ni cun zai de shi kong
+逆飛的流星	ni fei de liu xing
+擬構基石	ni gou ji shi
+尼古拉·帕克汗·伊茲梅洛	ni gu la pa ke han yi zi mei luo
+妮赫佳	ni he jia
+尼基塔	ni ji ta
+霓裾翩躚	ni ju pian xian
+尼可·萊恩	ni ke lai en
+妮露	ni lu
+妮內特	ni nei te
+妮佩卡	ni pei ka
+擬似燃素獨角魚	ni shi ran su du jiao yu
+逆位之塔	ni wei zhi ta
+尼西里塔	ni xi li ta
+擬星的臺座	ni xing de tai zuo
+逆懸的冰河	ni xuan de bing he
+尼婭	ni ya
+匿葉龍	ni ye long
+匿葉龍武士·流火鳴空	ni ye long wu shi liu huo ming kong
+匿葉龍武士·旋鋸飛葉	ni ye long wu shi xuan ju fei ye
+擬造陽華	ni zao yang hua
+尼澤爾	ni ze er
+妮扎婭	ni zha ya
+鳥蛋燒	niao dan shao
+鳥蛋壽司	niao dan shou si
+鳥髄孑燈	niao sui jie deng
+涅朵奇卡	nie duo qi ka
+齧合齒輪	nie he chi lun
+涅克拉索夫	nie ke la suo fu
+涅蘭	nie lan
+涅日達諾夫	nie ri da nuo fu
+涅斯捷洛娃	nie si jie luo wa
+涅韋多姆斯卡婭	nie wei duo mu si ka ya
+凝冰祕法師	ning bing mi fa shi
+凝冰戍衛	ning bing shu wei
+凝成泥土	ning cheng ni tu
+凝光	ning guang
+凝恆的脂蠟	ning heng de zhi la
+寧錄	ning lu
+凝露鎮	ning lu zhen
+寧寧	ning ning
+寧希姬婭	ning xi ji ya
+凝雲鱗甲	ning yun lin jia
+牛奶	niu nai
+扭曲的枯枝	niu qu de ku zhi
+扭曲幽域	niu qu you yu
+農民的寶藏	nong min de bao zang
+濃縮樹脂	nong suo shu zhi
+努昂諾塔	nu ang nuo ta
+努爾	nu er
+努爾寂石陣列	nu er ji shi zhen lie
+努斯妲	nu si da
+努烏	nu wu
+暖意	nuan yi
+諾艾爾	nuo ai er
+挪德卡萊	nuo de ka lai
+挪德卡萊熱狗	nuo de ka lai re gou
+諾瑪	nuo ma
+諾奇特	nuo qi te
+諾思託伊區	nuo si tuo yi qu
+諾伊	nuo yi
+女皇的新畫像	nv huang de xin hua xiang
+歐庇克萊歌劇院	ou bi ke lai ge ju yuan
+歐蒂菈	ou di la
+歐菲妮	ou fei ni
+歐芙	ou fu
+歐科塔維亞	ou ke ta wei ya
+歐庫夏	ou ku xia
+歐洛倫	ou luo lun
+歐蜜涅	ou mi nie
+歐莎薇	ou sha wei
+歐維	ou wei
+偶現之委託	ou xian zhi wei tuo
+帕蒂沙蘭	pa di sha lan
+帕蒂沙蘭布丁	pa di sha lan bu ding
+帕芙琳娜	pa fu lin na
+帕哈島	pa ha dao
+帕華婭	pa hua ya
+帕霍	pa huo
+帕加爾	pa jia er
+帕卡·努伊	pa ka nu yi
+帕拉德的困境	pa la de de kun jing
+帕蘭	pa lan
+帕朗	pa lang
+帕帕	pa pa
+帕沙	pa sha
+帕斯里	pa si li
+帕特里克	pa te li ke
+帕特里西亞	pa te li xi ya
+帕托利切夫	pa tuo li qie fu
+帕維爾	pa wei er
+帕維茲拉萬	pa wei zi la wan
+帕伊沃	pa yi wo
+拍賣會的邀請函	pai mai hui de yao qing han
+派蒙	pai meng
+派蒙的留影機	pai meng de liu ying ji
+排異之露	pai yi zhi lu
+判測勝券本徵	pan ce sheng quan ben zheng
+攀高危險	pan gao wei xian
+判官兒	pan guan er
+磐鍵	pan jian
+磐石精油	pan shi jing you
+潘塔羅涅	pan ta luo nie
+磐陀裂生之花	pan tuo lie sheng zhi hua
+磐巖結綠	pan yan jie lv
+胖胖果	pang pang guo
+龐塞	pang sai
+螃蟹	pang xie
+泡泡桔	pao pao ju
+泡泡舒芙蕾	pao pao shu fu lei
+泡泡雄海馬	pao pao xiong hai ma
+炮魨	pao tun
+佩爾曼雅	pei er man ya
+佩夫佐娃	pei fu zuo wa
+佩拉格婭	pei la ge ya
+佩蕾·努伊	pei lei nu yi
+佩露薇利	pei lu wei li
+裴倫埃裡	pei lun ai li
+帔髦獾	pei mao huan
+醅蜜	pei mi
+佩佩	pei pei
+佩切爾斯卡婭	pei qie er si ka ya
+佩特莉可	pei te li ke
+佩伊	pei yi
+醅幽蜜庫	pei you mi ku
+膨膨冰淇淋	peng peng bing qi lin
+蓬蓬果	peng peng guo
+砰砰魔球總動員	peng peng mo qiu zong dong yuan
+膨膨泡芙	peng peng pao fu
+膨膨獸	peng peng shou
+蓬普	peng pu
+毗波耶	pi bo ye
+皮拉米達城	pi la mi da cheng
+劈哩啪啦守衛團	pi li pa la shou wei tuan
+霹靂收藏家	pi li shou cang jia
+皮托	pi tuo
+皮希加	pi xi jia
+皮耶羅	pi ye luo
+偏光稜鏡	pian guang leng jing
+片劑深研	pian ji shen yan
+騙騙花	pian pian hua
+騙騙花蜜	pian pian hua mi
+漂浮靈	piao fu ling
+飄浮秘靈	piao fu mi ling
+縹雨一滴	piao yu yi di
+平八	ping ba
+蘋果	ping guo
+蘋果捲捲	ping guo juan juan
+蘋果釀	ping guo niang
+平海砦	ping hai zhai
+萍姥姥	ping lao lao
+平雷之冠	ping lei zhi guan
+平雷之刻	ping lei zhi ke
+平雷之器	ping lei zhi qi
+平雷之心	ping lei zhi xin
+平雷之羽	ping lei zhi yu
+萍溪	ping xi
+平息鳴雷的尊者	ping xi ming lei de zun zhe
+平野	ping ye
+破冰踏雪的迴音	po bing ta xue de hui yin
+破壞的增殖生命體	po huai de zeng zhi sheng ming ti
+迫近的客星	po jin de ke xing
+破舊的刀鐔	po jiu de dao xin
+破爛骨頭商店	po lan gu tou shang dian
+破魔之弓	po mo zhi gong
+破破島	po po dao
+破缺稜晶	po que leng jing
+破碎舊錄之規復	po sui jiu lu zhi gui fu
+破碎之海	po sui zhi hai
+破損的面具	po sun de mian ju
+婆娑一舞	po suo yi wu
+珀西芙	po xi fu
+普爾比魯尼之誡	pu er bi lu ni zhi jie
+普爾希娜光釘	pu er xi na guang ding
+蒲公英酒	pu gong ying jiu
+蒲公英籽	pu gong ying zi
+普克萊	pu ke lai
+普隆尼亞	pu long ni ya
+普瑪	pu ma
+普普通通球	pu pu tong tong qiu
+普契涅拉	pu qi nie la
+僕人	pu ren
+普茹斯蒂司	pu ru si di si
+普薩科	pu sa ke
+蒲燒鰻肉	pu shao man rou
+普斯帕咖啡館	pu si pa ka fei guan
+普通的寶箱	pu tong de bao xiang
+普威則	pu wei ze
+綺燦而神秘的贈禮	qi can er shen mi de zeng li
+奇策	qi ce
+奇策競馳	qi ce jing chi
+戚定	qi ding
+啟封的羊皮卷	qi feng de yang pi juan
+奇鼓跳跳菇	qi gu tiao tiao gu
+奇怪的〇〇	qi guai de ling ling
+奇怪的丘丘人	qi guai de qiu qiu ren
+奇瑰之湯	qi gui zhi tang
+七國之印	qi guo zhi yin
+漆黑的災難	qi hei de zai nan
+漆黑隕鐵的一角	qi hei yun tie de yi jiao
+漆黑隕鐵的一塊	qi hei yun tie de yi kuai
+漆黑隕鐵的一粒	qi hei yun tie de yi li
+漆黑隕鐵的一片	qi hei yun tie de yi pian
+琪花星燭	qi hua xing zhu
+綺繪的蹤緒	qi hui de zong xu
+奇蹟	qi ji
+旗艦	qi jian
+奇境謎丘探幽行	qi jing mi qiu tan you xing
+契科塔	qi ke ta
+奇科婭	qi ke ya
+奇饋寶箱	qi kui bao xiang
+綺良良	qi liang liang
+齊良諾夫	qi liang nuo fu
+麒麟	qi lin
+奇馬利	qi ma li
+奇梅	qi mei
+綺命	qi ming
+棲木	qi mu
+榿木	qi mu
+棲木普	qi mu pu
+齊娜伊達	qi na yi da
+齊諾維奇	qi nuo wei qi
+氣泡酸莓汁	qi pao suan mei zhi
+奇皮茨	qi pi ci
+奇普	qi pu
+七七	qi qi
+琪琪科娃	qi qi ke wa
+齊齊整整	qi qi zheng zheng
+奇巧秘器的殘件	qi qiao mi qi de can jian
+奇巧秘器的繼業	qi qiao mi qi de ji ye
+奇巧秘器的模本	qi qiao mi qi de mo ben
+奇巧秘器的真願	qi qiao mi qi de zhen yuan
+崎嶇石廳	qi qu shi ting
+七色悠悠像	qi se you you xiang
+七聖召喚	qi sheng zhao huan
+啟聖之塵	qi sheng zhi chen
+騎士的劍影	qi shi de jian ying
+奇石歷險記	qi shi li xian ji
+騎士染血之時	qi shi ran xue zhi shi
+騎士團手冊問答	qi shi tuan shou ce wen da
+奇斯佳科夫	qi si jia ke fu
+七嗣之蟲	qi si zhi chong
+齊索斯琳娜	qi suo si lin na
+奇特的零件	qi te de ling jian
+奇特的羽毛	qi te de yu mao
+七天神像	qi tian shen xiang
+祈望之心	qi wang zhi xin
+奇械發條備件·歌裴莉婭	qi xie fa tiao bei jian ge pei li ya
+奇械發條備件·科培琉司	qi xie fa tiao bei jian ke pei liu si
+奇械公	qi xie gong
+奇械機芯齒輪	qi xie ji xin chi lun
+綺筵之鼓	qi yan zhi gu
+七葉寂照秘密主	qi ye ji zhao mi mi zhu
+七夜由美	qi ye you mei
+奇逸角技隆隆擂臺	qi yi jiao ji long long lei tai
+鰭游龍	qi you long
+鰭游龍武士·穿浪之梭	qi you long wu shi chuan lang zhi suo
+鰭游龍武士·裂礁之濤	qi you long wu shi lie jiao zhi tao
+鰭游龍小玩偶	qi you long xiao wan ou
+啟喻鳥之章	qi yu niao zhi zhang
+祈願	qi yuan
+起源綠洲的守望者	qi yuan lv zhou de shou wang zhe
+契約	qi yue
+岐之試煉	qi zhi shi lian
+棋子	qi zi
+恰金娜	qia jin na
+恰斯卡	qia si ka
+恰伊卡	qia yi ka
+千步攔射角分間	qian bu lan she jiao fen jian
+千層蜂蜜糕	qian ceng feng mi gao
+千層酥酥	qian ceng su su
+千朵玫瑰帶來的黎明	qian duo mei gui dai lai de li ming
+千風佳釀	qian feng jia niang
+千風神殿	qian feng shen dian
+嵌合角熊	qian he jiao xiong
+嵌合鍪甲獸	qian he mou jia shou
+千壑沙地	qian he sha di
+嵌合梭地獸	qian he suo di shou
+嵌合翼駿獅	qian he yi jun shi
+嵌合翼象獸	qian he yi xiang shou
+嵌合種	qian he zhong
+前進測繪員	qian jin ce hui yuan
+乾坤摩拉肉	qian kun mo la rou
+千來神祠	qian lai shen ci
+淺瀨神社	qian lai shen she
+千籟至音·繆繞	qian lai zhi yin mou rao
+千籟至音·颻揚	qian lai zhi yin yao yang
+千里之信	qian li zhi xin
+千靈慕斯	qian ling mu si
+千門虛舟	qian men xu zhou
+千年珍珠駿麟	qian nian zhen zhu jun lin
+茜涅特	qian nie te
+千奇核心	qian qi he xin
+前哨龍跡	qian shao long ji
+千世	qian shi
+千手百眼神像	qian shou bai yan shen xiang
+茜斯柯	qian si ke
+錢湯饅頭	qian tang man tou
+茜特菈莉	qian te la li
+千岩長槍	qian yan chang qiang
+錢眼兒	qian yan er
+千岩古劍	qian yan gu jian
+千岩軍	qian yan jun
+千巖牢固	qian yan lao gu
+千巖團	qian yan tuan
+千葉	qian ye
+千夜浮夢	qian ye fu meng
+千夜故事集	qian ye gu shi ji
+千音雅集	qian yin ya ji
+倩影遊俠	qian ying you xia
+千織	qian zhi
+千織屋	qian zhi wu
+千柱的花園	qian zhu de hua yuan
+乾子	qian zi
+熗炒肉片	qiang chao rou pian
+槍彈與絲線的合圍	qiang dan yu si xian de he wei
+強風猛進之述演	qiang feng meng jin zhi shu yan
+錆假龍	qiang jia long
+強能之雷	qiang neng zhi lei
+薔薇奶糊	qiang wei nai hu
+薔薇與銃槍	qiang wei yu chong qiang
+薔薇再開時	qiang wei zai kai shi
+強者之道	qiang zhe zhi dao
+喬爾	qiao er
+喬甘	qiao gan
+巧克力	qiao ke li
+蕎麥麵	qiao mai mian
+巧瞞七星解磐鍵	qiao man qi xing jie pan jian
+橋橋	qiao qiao
+喬瑟夫	qiao se fu
+喬瑟夫斯	qiao se fu si
+巧像摹刻	qiao xiang mo ke
+巧像入幀	qiao xiang ru zhen
+喬姨	qiao yi
+翹英莊	qiao ying zhuang
+翹枝崖	qiao zhi ya
+切爾托娃	qie er tuo wa
+竊火者密島	qie huo zhe mi dao
+切落之羽	qie luo zhi yu
+切片轄域·陶	qie pian xia yu tao
+切片轄域尋寶羅盤	qie pian xia yu xun bao luo pan
+切瑟爾	qie se er
+鍥紋的橫脊	qie wen de heng ji
+切夏斯卡婭	qie xia si ka ya
+且住亭御咄	qie zhu ting yu duo
+秦夫人	qin fu ren
+琴·古恩希爾德	qin gu en xi er de
+秦克胡	qin ke hu
+秦庫馬	qin ku ma
+禽肉	qin rou
+侵蝕	qin shi
+琴師的箭羽	qin shi de jian yu
+欽特利	qin te li
+擒霞客	qin xia ke
+寢正月初晴	qin zheng yue chu qing
+寢子	qin zi
+寢子是隻貓	qin zi shi zhi mao
+清白餌	qing bai er
+情報交易	qing bao jiao yi
+輕策家常菜	qing ce jia chang cai
+輕策農家菜	qing ce nong jia cai
+輕策莊	qing ce zhuang
+清炒蝦仁	qing chao xia ren
+慶次郎	qing ci lang
+感情支持	qing gan zhi chi
+清幻劑	qing huan ji
+青頸長翎䴉	qing jing zhang ling huan
+清籟島	qing lai dao
+清籟舊寶	qing lai jiu bao
+清籟舊憶	qing lai jiu yi
+清籟逐雷記	qing lai zhu lei ji
+青浪翻車魨	qing lang fan che tun
+青雷鼬	qing lei you
+青蓮	qing lian
+清露泡沫	qing lu pao mo
+傾落伽藍	qing luo qie lan
+青蜜莓	qing mi mei
+輕飄飄的花與芙蘿拉	qing piao piao de hua yu fu luo la
+清泉鎮	qing quan zhen
+清水玉	qing shui yu
+青霆	qing ting
+傾聽木簧笛的八音曲	qing ting mu huang di de ba yin qu
+請仙	qing xian
+磬弦奏華夜	qing xian zou hua ye
+清心	qing xin
+清心花餅	qing xin hua bing
+青墟浦	qing xu pu
+晴雨的經緯	qing yu de jing wei
+慶雲頂	qing yun ding
+清晝	qing zhou
+瓊璣野	qiong ji ye
+穹境示現之夜	qiong jing shi xian zhi ye
+窮寇猛追	qiong kou meng zhui
+琼斯	qiong si
+瓊玉果湯	qiong yu guo tang
+丘爾德里克	qiu er de li ke
+丘爾卡圖林	qiu er ka tu lin
+秋分山	qiu fen shan
+秋分山東側	qiu fen shan dong ce
+秋分山西側	qiu fen shan xi ce
+秋津森夜試膽會	qiu jin sen ye shi dan hui
+秋津羽球二重夢	qiu jin yu qiu er chong meng
+丘林	qiu lin
+秋暮之炎	qiu mu zhi yan
+球球	qiu qiu
+丘丘暴徒	qiu qiu bao tu
+丘丘風行遊俠	qiu qiu feng xing you xia
+丘丘雷兜王	qiu qiu lei dou wang
+丘丘人	qiu qiu ren
+丘丘人的一小步	qiu qiu ren de yi xiao bu
+丘丘薩滿	qiu qiu sa man
+丘丘霜鎧王	qiu qiu shuang kai wang
+丘丘水行遊俠	qiu qiu shui xing you xia
+丘丘王	qiu qiu wang
+丘丘巖盔王	qiu qiu yan kui wang
+丘丘遊俠	qiu qiu you xia
+丘丘語詩歌試作	qiu qiu yu shi ge shi zuo
+球球章魚	qiu qiu zhang yu
+秋絨鴨	qiu rong ya
+秋沙錢湯	qiu sha qian tang
+秋特切娃	qiu te qie wa
+求學漫漫路	qiu xue man man lu
+秋野防災記	qiu ye fang zai ji
+秋月	qiu yue
+管道聯絡人	qu dao lian luo ren
+曲徑通幽之處	qu jing tong you zhi chu
+麴生酌微夢	qu sheng zhuo wei meng
+拳力鬥技	quan li dou ji
+拳力鬥技場	quan li dou ji chang
+權能	quan neng
+全能美食隊	quan neng mei shi dui
+全能美食隊·吃飽的重要性	quan neng mei shi dui chi bao de zhong yao xing
+全能美食隊·廚道的極意	quan neng mei shi dui chu dao de ji yi
+全能美食隊·美食小問答	quan neng mei shi dui mei shi xiao wen da
+全能美食隊·烹飪對決	quan neng mei shi dui peng ren dui jue
+全能美食隊·收束	quan neng mei shi dui shou shu
+全能美食隊·尋食之旅	quan neng mei shi dui xun shi zhi lv
+全能美食隊·職責之內	quan neng mei shi dui zhi ze zhi nei
+泉有重噴日	quan you zhong pen ri
+權杖廳	quan zhang ting
+泉之境	quan zhi jing
+卻砂木	que sha mu
+卻之	que zhi
+群山的影子	qun shan de ying zi
+群玉閣	qun yu ge
+燃爆木	ran bao mu
+染境	ran jing
+燃燒	ran shao
+燃素	ran su
+燃素開採研究所	ran su kai cai yan jiu suo
+燃素蜜蟲	ran su mi chong
+染血的黑之羽	ran xue de hei zhi yu
+染血的騎士道	ran xue de qi shi dao
+染血的騎士之杯	ran xue de qi shi zhi bei
+染血的鐵假面	ran xue de tie jia mian
+染血的鐵之心	ran xue de tie zhi xin
+燃願瑪瑙	ran yuan ma nao
+燃願瑪瑙斷片	ran yuan ma nao duan pian
+燃願瑪瑙塊	ran yuan ma nao kuai
+燃願瑪瑙碎屑	ran yuan ma nao sui xie
+穰穰瑞雪糕	rang rang rui xue gao
+熱誠之火	re cheng zhi huo
+熱鬥模式	re dou mo shi
+熱乎乎的鰭遊	re hu hu de qi you
+若陀龍王	re tuo long wang
+熱舞樂臺	re wu le tai
+熱源	re yuan
+忍冬之果	ren dong zhi guo
+忍冬之樹	ren dong zhi shu
+人間百態	ren jian bai tai
+刃連島	ren lian dao
+人生的波峰與波谷	ren sheng de bo feng yu bo gu
+日輪與菅名山	ri lun yu jian ming shan
+日落鯛魚燒	ri luo diao yu shao
+日落果	ri luo guo
+日落莓莓茶	ri luo mei mei cha
+日月前事	ri yue qian shi
+榮光之風	rong guang zhi feng
+融化	rong hua
+榮花競捷之爭	rong hua jing jie zhi zheng
+榮花演武	rong hua yan wu
+榮花與炎日之途	rong hua yu yan ri zhi tu
+熔燬之刻	rong hui zhi ke
+茸茸城堡大喵險	rong rong cheng bao da miao xian
+絨絨大王花	rong rong da wang hua
+茸茸獾	rong rong huan
+溶水域	rong shui yu
+熔鐵的孤塞	rong tie de gu sai
+茸蕈窟	rong xun ku
+熔岩輝龍像	rong yan hui long xiang
+熔岩遊像·流燃體	rong yan you xiang liu ran ti
+熔岩遊像·蝕土者	rong yan you xiang shi tu zhe
+絨翼龍	rong yi long
+絨翼龍武士·長空明焰	rong yi long wu shi chang kong ming yan
+絨翼龍武士·膛星之錘	rong yi long wu shi tang xing zhi chui
+榮譽騎士	rong yu qi shi
+榮譽騎士哥哥	rong yu qi shi ge ge
+榮譽騎士姐姐	rong yu qi shi jie jie
+柔燈港	rou deng gang
+柔燈鈴	rou deng ling
+柔燈輓歌	rou deng wan ge
+肉醬千層麵	rou jiang qian ceng mian
+肉龍掌	rou long zhang
+肉滿滿壽司	rou man man shou si
+肉末釀豆腐	rou mo niang dou fu
+肉肉烤蘑菇披薩	rou rou kao mo gu pi sa
+肉肉盛宴餐	rou rou sheng yan can
+柔柔小章	rou rou xiao zhang
+柔柔羊	rou rou yang
+肉餡黑麥包	rou xian hei mai bao
+如伴雷電	ru ban lei dian
+蠕蟲假餌	ru chong jia er
+如逢露水	ru feng lu shui
+茹果食補大調查	ru guo shi bu da diao yan
+如見泡影	ru jian pao ying
+茹拉廖夫	ru la liao fu
+如雷的盛怒	ru lei de sheng nu
+如迷宮囚禁她的奴僕	ru mi gong qiu jin ta de nu pu
+如入幻夢	ru ru huan meng
+如汐歌幽訴之地	ru xi ge you su zhi di
+如意鬥彩	ru yi dou cai
+如意祝柬	ru yi zhu jian
+軟蝟獸	ruan wei shou
+瑞安維爾	rui an wei er
+銳利的箭簇	rui li de jian cu
+瑞獸歡躍	rui shou huan yue
+若雷結界	ruo lei jie jie
+若雷石	ruo lei shi
+若娜瓦	ruo na wa
+若你遺忘夢的入口	ruo ni yi wang meng de ru kou
+若水	ruo shui
+若我們再次相見	ruo wo men zai ci xiang jian
+若心	ruo xin
+若竹煮	ruo zhu zhu
+若紫	ruo zi
+薩巴桑炸角	sa ba sang zha jiao
+薩博蘭	sa bo lan
+薩爾特科夫	sa er te ke fu
+薩爾沃夫	sa er wo fu
+薩法諾夫	sa fa nuo fu
+薩夫羅夫	sa fu luo fu
+薩赫哈蒂	sa he ha di
+薩基	sa ji
+薩林	sa lin
+薩瑪琳娜	sa ma lin na
+薩梅爾	sa mei er
+薩米爾	sa mi er
+薩米爾卡	sa mi er ka
+薩齊因	sa qi yin
+薩莎	sa sha
+薩塔賈卡	sa ta jia ka
+薩瓦	sa wa
+薩維利	sa wei li
+薩維特	sa wei te
+撒亞贊鐸	sa ya zan duo
+薩伊德	sa yi de
+賽巴斯	sai ba si
+賽達菲	sai da fei
+塞德娜	sai de na
+塞雷達	sai lei da
+塞琉斯	sai liu si
+賽路吉	sai lu ji
+塞洛海原	sai luo hai yuan
+賽諾	sai nuo
+塞薩爾	sai sa er
+賽索斯	sai suo si
+塞塔蕾	sai ta lei
+塞西莉亞花	sai xi li ya hua
+塞西莉亞苗圃	sai xi li ya miao pu
+散兵	san bing
+三彩糰子	san cai tuan zi
+三乘種子	san cheng zhong zi
+三川花祭	san chuan hua ji
+三川遊藝綺夢譚	san chuan you yi qi meng tan
+三奉行	san feng xing
+傘蓋的廕庇	san gai de yin bi
+三河茜	san he qian
+三界路饗祭	san jie lu xiang ji
+叄零式·便攜營養袋	san ling shi bian xie ying yang dai
+傘雀	san que
+三色檔案	san se dang an
+散失的草神瞳	san shi de cao shen tong
+散失的風神瞳	san shi de feng shen tong
+散失的火神瞳	san shi de huo shen tong
+散失的雷神瞳	san shi de lei shen tong
+散失的水神瞳	san shi de shui shen tong
+散失的岩神瞳	san shi de yan shen tong
+散失的月神瞳	san shi de yue shen tong
+三十人團	san shi ren tuan
+三田	san tian
+三碗不過港	san wan bu guo gang
+三相眾物	san xiang zhong wu
+三眼五顯仙人	san yan wu xian xian ren
+散於晨霧的月芒	san yu chen wu de yue mang
+三隅道大演武	san yu dao da yan wu
+三月女神	san yue nv shen
+桑多涅	sang duo nie
+桑哈傑	sang ha jie
+桑哈傑·康波雷	sang ha jie kang bo lei
+桑娜妲	sang na da
+桑尼	sang ni
+瑟雷恩	se lei en
+瑟米安	se mi an
+瑟琪	se qi
+森林書	sen lin shu
+森林王器	sen lin wang qi
+森鬱花繁之翼	sen yu hua fan zhi yi
+莎邦之息	sha bang zhi xi
+沙蟲	sha chong
+沙蟲隧道	sha chong sui dao
+莎茨卡婭	sha ci ka ya
+沙爾·芬德尼爾	sha er fen de ni er
+莎凡娜	sha fan na
+莎戈娃	sha ge wa
+莎赫斯卡婭	sha he si ka ya
+沙基爾	sha ji er
+莎拉	sha la
+莎萊卡	sha lai ka
+莎蘭樹	sha lan shu
+砂流之庭	sha liu zhi ting
+沙龍成員	sha long cheng yuan
+沙漏之章	sha lou zhi zhang
+莎洛娃	sha luo wa
+沙漠子民	sha mo zi min
+杉木	sha mu
+莎尼科娃	sha ni ke wa
+莎普林娜	sha pu lin na
+莎莎	sha sha
+鯊鯊衝浪板	sha sha chong lang ban
+沙上花	sha shang hua
+砂上樓閣	sha shang lou ge
+沙上樓閣史話	sha shang lou ge shi hua
+砂糖	sha tang
+沙扎曼·呼瑪伊	sha zha man hu ma yi
+沙之眼	sha zhi yan
+沙脂蛹	sha zhi yong
+沙中故里	sha zhong gu li
+沙中花	sha zhong hua
+沙中偉賢的對答	sha zhong wei xian de dui da
+紗中幽蘭	sha zhong you lan
+山城健太	shan cheng jian tai
+善惡的赫瓦雷納	shan e de he wa lei na
+山風的荊冕	shan feng de jing mian
+山海八所巡禮	shan hai ba suo xun li
+善後工作	shan hou gong zuo
+珊瑚	shan hu
+珊瑚蝶	shan hu die
+珊瑚宮	shan hu gong
+珊瑚宮記	shan hu gong ji
+珊瑚宮心海	shan hu gong xin hai
+珊瑚真珠	shan hu zhen zhu
+山脊守望	shan ji shou wang
+山家燒	shan jia shao
+善見地	shan jian di
+山藍琵鷺	shan lan pi lu
+善良促銷	shan liang cu xiao
+閃亮的鬥士們登場	shan liang de dou shi men deng chang
+山脈的橫裂	shan mai de heng lie
+閃閃禮蛋·飛瀾鯊鯊	shan shan li dan fei lan sha sha
+閃閃禮蛋·菲耶蒂娜	shan shan li dan fei ye di na
+閃閃禮蛋·山之血	shan shan li dan shan zhi xue
+閃閃禮蛋·聖龍君臨	shan shan li dan sheng long jun lin
+閃閃禮蛋·太陽的轟鳴	shan shan li dan tai yang de hong ming
+閃閃禮蛋·獻給小酒杯	shan shan li dan xian gei xiao jiu bei
+山上	shan shang
+膳食均衡餐	shan shi jun heng can
+山田	shan tian
+山王	shan wang
+山王長牙	shan wang zhang ya
+山下	shan xia
+閃耀協奏	shan yao xie zou
+山有林豬粗嗅花	shan you lin zhu cu xiu hua
+山珍涼滷麵	shan zhen liang lu mian
+山珍熱滷麵	shan zhen re lu mian
+山中之物	shan zhong zhi wu
+上風蝕地	shang feng shi di
+傷害	shang hai
+上杉	shang shan
+尚未結束的故事	shang wei jie shu de gu shi
+梢	shao
+韶光撫月	shao guang fu yue
+少女	shao nv
+少女苦短的良辰	shao nv ku duan de liang chen
+少女連環失蹤案	shao nv lian huan shi zong an
+少女片刻的閒暇	shao nv pian ke de xian xia
+少女飄搖的思念	shao nv piao yao de si nian
+少女易逝的芳顏	shao nv yi shi de fang yan
+蛇腸之道	she chang zhi dao
+社奉行	she feng xing
+蛇骨礦洞	she gu kuang dong
+捨身步道	she shen bu dao
+捨身陷坑	she shen xian keng
+蛇神之首	she shen zhi shou
+射手丘丘人	she shou qiu qiu ren
+射術反應戰	she shu fan ying zhan
+蛇心的叩問	she xin de kou wen
+蛇心之地	she xin zhi di
+赦罪	she zui
+深黯釣客	shen an diao ke
+深黯魘語之主	shen an yan yu zhi zhu
+深潮的餘響	shen chao de yu xiang
+深赤之石	shen chi zhi shi
+神工天巧	shen gong tian qiao
+神工天巧·寶錄之章	shen gong tian qiao bao lu zhi zhang
+深古瞭望所	shen gu liao wang suo
+深谷之劍·柯塔娜	shen gu zhi jian ke ta na
+深谷之劍·繆格雷	shen gu zhi jian mou ge lei
+深海龍蜥	shen hai long xi
+深海龍蜥·齧冰	shen hai long xi nie bing
+深海龍蜥·吞雷	shen hai long xi tun lei
+深海龍蜥·原種	shen hai long xi yuan zhong
+深海龍蜥之群	shen hai long xi zhi qun
+深海舌鮃魚	shen hai she ping yu
+深海髓礦	shen hai sui kuang
+申鶴	shen he
+神合秘煙的啟示	shen he mi yan de qi shi
+神合秘煙的思緒	shen he mi yan de si xu
+神合秘煙的預感	shen he mi yan de yu gan
+神合秘煙的徵兆	shen he mi yan de zheng zhao
+身後事·歸於山中	shen hou shi gui yu shan zhong
+身後事·銅雀之跡	shen hou shi tong que zhi ji
+身後事·諸事平安	shen hou shi zhu shi ping an
+深境迴廊	shen jing hui lang
+蜃景祭場	shen jing ji chang
+深境螺旋	shen jing luo xuan
+深廊終曲	shen lang zhong qu
+神樂之真意	shen le zhi zhen yi
+神里家	shen li jia
+神里家家政官	shen li jia jia zheng guan
+神里綾華	shen li ling hua
+神里綾人	shen li ling ren
+神里屋敷	shen li wu fu
+深林的記憶	shen lin de ji yi
+蜃樓之獲	shen lou zhi huo
+莘露的贈禮	shen lu de zeng li
+審美力批判·美學原理批判	shen mei li pi pan mei xue yuan li pi pan
+審美力批判·實踐創作批判	shen mei li pi pan shi jian chuang zuo pi pan
+審美力批判·自我批判	shen mei li pi pan zi wo pi pan
+什梅利娃	shen mei li wa
+神秘的核心	shen mi de he xin
+神秘的肉	shen mi de rou
+神秘的書頁	shen mi de shu ye
+深秘聖物匣	shen mi sheng wu xia
+神秘武學的召喚	shen mi wu xue de zhao huan
+深秘院	shen mi yuan
+神明的視線	shen ming de shi xian
+神明罐裝知識	shen ming guan zhuang zhi shi
+深泥奇譚	shen ni qi tan
+神女劈觀	shen nv pi guan
+審判	shen pan
+審判的晚宴	shen pan de wan yan
+審判火焰菇	shen pan huo yan gu
+神奇的沉浮球	shen qi de chen fu qiu
+神奇的霍普金斯	shen qi de huo pu jin si
+神棄殿閣	shen qi dian ge
+深潛鬥士急流魚	shen qian dou shi ji liu yu
+申請加入	shen qing jia ru
+神社大掃除	shen she da sao chu
+神射手之誓	shen she shou zhi shi
+紳士犬	shen shi quan
+神守柏之章	shen shou bai zhi zhang
+深邃糾纏的凝視	shen sui jiu chan de ning shi
+深邃摹結株	shen sui mo jie zhu
+深邃擬覆葉	shen sui ni fu ye
+伸縮風蕈獸	shen suo feng xun shou
+伸縮火蕈獸	shen suo huo xun shou
+伸縮巖蕈獸	shen suo yan xun shou
+神王之遺	shen wang zhi yi
+神無冢	shen wu zhong
+神像的恩澤	shen xiang de en ze
+審議之庭	shen yi zhi ting
+神櫻	shen ying
+神櫻大祓	shen ying da fu
+神輿之轡	shen yu zhi pei
+深淵法師	shen yuan fa shi
+深淵教團	shen yuan jiao tuan
+深淵使徒·激流	shen yuan shi tu ji liu
+深淵使徒·霜落	shen yuan shi tu shuang luo
+深淵詠者·淵火	shen yuan yong zhe yuan huo
+深淵詠者·紫電	shen yuan yong zhe zi dian
+神之心	shen zhi xin
+神之眼	shen zhi yan
+神鑄賦形	shen zhu fu xing
+深罪浸禮者	shen zui jin li zhe
+生不出的花	sheng bu chu de hua
+生存的方式	sheng cun de fang shi
+聖殿的一日春秋	sheng dian de yi ri chun qiu
+盛典與慧業	sheng dian yu hui ye
+勝過白銀與精金	sheng guo bai yin yu jing jin
+聖骸赤鷲	sheng hai chi jiu
+聖骸毒蠍	sheng hai du xie
+聖骸飛蛇	sheng hai fei she
+聖骸角鱷	sheng hai jiao e
+聖骸獸	sheng hai shou
+聖骸牙獸	sheng hai ya shou
+昇華之后	sheng hua zhi hou
+聖火競技場	sheng huo jing ji chang
+聖火競技場·楚汶市集	sheng huo jing ji chang chu wen shi ji
+聖火競技場·帕克斯神廟	sheng huo jing ji chang pa ke si shen miao
+聖潔之花	sheng jie zhi hua
+聖金蟲	sheng jin chong
+升空儀式	sheng kong yi shi
+升煉研巧萬策金	sheng lian yan qiao wan ce jin
+盛露廳	sheng lu ting
+生命萬歳	sheng ming wan sui
+生命之殿	sheng ming zhi dian
+生命之契	sheng ming zhi qi
+生棲樹沼	sheng qi shu zhao
+生日快樂	sheng ri kuai le
+生肉塔塔	sheng rou ta ta
+盛世太平	sheng shi tai ping
+聖樹	sheng shu
+聲望任務	sheng wang ren wu
+聖物	sheng wu
+聖顯稜柱	sheng xian leng zhu
+聖顯廳	sheng xian ting
+聖顯之鑰	sheng xian zhi yao
+升揚樣本·騎士	sheng yang yang ben qi shi
+升揚樣本·王族	sheng yang yang ben wang zu
+升揚樣本·戰車	sheng yang yang ben zhan che
+昇揚之王	sheng yang zhi wang
+聖夜旅織	sheng ye lv zhi
+聖遺物	sheng yi wu
+生長碧翡	sheng zhang bi fei
+生長碧翡斷片	sheng zhang bi fei duan pian
+生長碧翡塊	sheng zhang bi fei kuai
+生長碧翡碎屑	sheng zhang bi fei sui xie
+聖章石	sheng zhang shi
+生長天地之蕨草	sheng zhang tian di zhi jue cao
+生之花	sheng zhi hua
+生之火光	sheng zhi huo guang
+生之執政	sheng zhi zhi zheng
+生之燭	sheng zhi zhu
+獅獒護衛	shi ao hu wei
+識藏日	shi cang ri
+時常於水波之下	shi chang yu shui bo zhi xia
+式大將	shi da jiang
+史蒂文斯	shi di wen si
+石墩兒	shi dun er
+失而復得者一同歡喜	shi er fu de zhe yi tong huan xi
+士官的徽記	shi guan de hui ji
+失光塊骨	shi guang kuai gu
+石化的骨片	shi hua de gu pian
+拾慧鑄熔	shi hui zhu rong
+失活菌核	shi huo jun he
+石火墜隕處	shi huo zhui yun chu
+始基礦	shi ji kuang
+始基力	shi ji li
+事件牌	shi jian pai
+時間之執政	shi jian zhi zhi zheng
+世界等級	shi jie deng ji
+世界任務	shi jie ren wu
+世界式	shi jie shi
+世界樹	shi jie shu
+什錦炒麵	shi jin chao mian
+飾金胸花	shi jin xiong hua
+飾金之夢	shi jin zhi meng
+市井雜煮	shi jing za zhu
+施拉姆	shi la mu
+史萊姆	shi lai mu
+史萊姆凝液	shi lai mu ning ye
+史萊姆清	shi lai mu qing
+史萊姆原漿	shi lai mu yuan jiang
+嗜雷·獸境獵犬	shi lei shou jing lie quan
+嗜雷·獸境幼獸	shi lei shou jing you shou
+食蓮者	shi lian zhe
+石榴	shi liu
+十六倍曼陀草	shi liu bei man tuo cao
+失落的苗圃	shi luo de miao pu
+失落的月庭	shi luo de yue ting
+飾貓之法	shi mao zhi fa
+石門	shi men
+失夢的國土	shi meng de guo tu
+失夢的苗圃	shi meng de miao pu
+蝕滅的鱗羽	shi mie de lin yu
+蝕滅的靈犀	shi mie de ling xi
+蝕滅的陽焰	shi mie de yang yan
+蝕滅的源焰之主	shi mie de yuan yan zhi zhu
+勢能球	shi neng qiu
+石珀	shi po
+施芮婭	shi rui ya
+失色的焰劍	shi se de yan jian
+矢田幸喜	shi tian xing xi
+飾鐵之花	shi tie zhi hua
+石頭	shi tou
+時限二十四小時	shi xian er shi si xiao shi
+獅牙鬥士的枷鎖	shi ya dou shi de jia suo
+獅牙鬥士的理想	shi ya dou shi de li xiang
+獅牙鬥士的鐐銬	shi ya dou shi de liao kao
+獅牙鬥士的鐵鏈	shi ya dou shi de tie lian
+獅牙輝影疾鬥	shi ya hui ying ji dou
+誓言岬	shi yan jia
+嗜巖·獸境獵犬	shi yan shou jing lie quan
+嗜巖·獸境幼獸	shi yan shou jing you shou
+實驗性場力發生裝置	shi yan xing chang li fa sheng zhuang zhi
+試驗型超燃燈	shi yan xing chao ran deng
+食巖之罰	shi yan zhi fa
+食鹽之罰	shi yan zhi fa
+事猶未了	shi you wei liao
+時與風	shi yu feng
+時與風的故事	shi yu feng de gu shi
+食與學	shi yu xue
+時之沙	shi zhi sha
+拾枝者	shi zhi zhe
+識主	shi zhu
+時裝秀	shi zhuang xiu
+獅子奮迅	shi zi fen xun
+十字鈴蘭秘寶	shi zi ling lan mi bao
+十字鈴蘭學會	shi zi ling lan xue hui
+試作澹月	shi zuo dan yue
+試作古華	shi zuo gu hua
+試作金珀	shi zuo jin po
+試作星鐮	shi zuo xing lian
+試作斬岩	shi zuo zhan yan
+獸	shou
+守村人	shou cun ren
+手島	shou dao
+獸骨拉麵	shou gu la mian
+獸怪	shou guai
+獸怪捷掠者	shou guai jie lve zhe
+獸怪瞄擊者	shou guai miao ji zhe
+獸怪敲打者	shou guai qiao da zhe
+獸怪投擲者	shou guai tou zhi zhe
+售後服務	shou hou fu wu
+守候之翼	shou hou zhi yi
+守護的增殖生命體	shou hu de zeng zhi sheng ming ti
+守護之心	shou hu zhi xin
+獸境的裂隙	shou jing de lie xi
+獸境獵犬	shou jing lie quan
+獸境王器	shou jing wang qi
+獸境幼獸	shou jing you shou
+獸境之狼	shou jing zhi lang
+狩獵陷阱	shou lie xian jing
+獸米香香	shou mi xiang xiang
+獸肉	shou rou
+獸肉薄荷卷	shou rou bo he juan
+獸肉旋風	shou rou xuan feng
+守誓者的聖所	shou shi zhe de sheng suo
+守望者·堕天	shou wang zhe duo tian
+首席鍊金術士	shou xi lian jin shu shi
+狩野	shou ye
+狩夜者戰爭	shou ye zhe zhan zheng
+獸有失蹄	shou you shi ti
+守獄犬之章	shou yu quan zhi zhang
+受祝所縛之印	shou zhu suo fu zhi yin
+蔬菜罐罐湯	shu cai guan guan tang
+舒茨	shu ci
+舒當	shu dang
+書抵萬金	shu di wan jin
+曙光餐廳	shu guang can ting
+曙光車站	shu guang che zhan
+曙光的一縷	shu guang de yi lv
+曙紅即興詩	shu hong ji xing shi
+舒金娜	shu jin na
+熟練度	shu lian du
+樹莓	shu mei
+樹莓水饅頭	shu mei shui man tou
+熟能生巧	shu neng sheng qiao
+淑女犬	shu nv quan
+淑女的邀	shu nv zhi yao
+熟是生非	shu shi sheng fei
+樹王聖體菇	shu wang sheng ti gu
+戍望謠歌	shu wang yao ge
+樹下研討會	shu xia yan tao hui
+殊形之龍參尋戰記	shu xing zhi long can xun zhan ji
+樹妖	shu yao
+樹蔭下的虹彩	shu yin xia de hong cai
+漱玉	shu yu
+漱玉工奇鬥蟲大玄境	shu yu gong qi dou chong da xuan jing
+恕筠	shu yun
+淑之	shu zhi
+雙果捲	shuang guo juan
+雙果清露	shuang guo qing lu
+雙輝長翎䴉	shuang hui zhang ling huan
+霜殛寒峰	shuang ji han feng
+雙角的花冠	shuang jiao de hua guan
+霜結的誓金枝	shuang jie de shi jin zhi
+霜劫精油	shuang jie jing you
+霜精	shuang jing
+霜精的村落	shuang jing de cun luo
+霜鐫的執憑	shuang juan de zhi ping
+霜凝的機樞	shuang ning de ji shu
+霜鰭鯨	shuang qi jing
+雙生妖精騎士·安潔莉卡	shuang sheng yao jing qi shi an jie li ka
+雙生妖精騎士·彌多洛	shuang sheng yao jing qi shi mi duo luo
+雙手劍	shuang shou jian
+雙雙島	shuang shuang dao
+霜仙花	shuang xian hua
+霜雪誓約	shuang xue shi yue
+雙葉	shuang ye
+霜夜的殘照	shuang ye de can zhao
+霜夜的煌榮	shuang ye de huang rong
+霜夜的柔輝	shuang ye de rou hui
+霜夜巡天靈主	shuang ye xun tian ling zhu
+霜役人	shuang yi ren
+霜月	shuang yue
+霜月之坊	shuang yue zhi fang
+霜月之子	shuang yue zhi zi
+霜盞花	shuang zhan hua
+水底的日子	shui di de ri zi
+水晶蝶	shui jing die
+水晶浮游花	shui jing fu you hua
+水晶浮游平臺	shui jing fu you ping tai
+水晶塊	shui jing kuai
+水晶稜鏡	shui jing leng jing
+水晶蝦	shui jing xia
+水晶宴	shui jing yan
+睡蓮之章	shui lian zhi zhang
+水量偵測晶體	shui liang zhen ce jing ti
+水炮	shui pao
+水泡陣地	shui pao zhen di
+水漂浮靈	shui piao fu ling
+睡前故事	shui qian gu shi
+水丘丘薩滿	shui qiu qiu sa man
+水色潮痕	shui se chao hen
+水神	shui shen
+水神瞳共鳴石	shui shen tong gong ming shi
+水深淵法師	shui shen yuan fa shi
+水史萊姆	shui shi lai mu
+水天叢林	shui tian cong lin
+水仙的安	shui xian de an
+水仙的追跡	shui xian de zhui ji
+水仙十字結社	shui xian shi zi jie she
+水仙十字院	shui xian shi zi yuan
+水仙十字之劍	shui xian shi zi zhi jian
+水仙之夢	shui xian zhi meng
+水鄉肉凍	shui xiang rou dong
+水形幻靈	shui xing huan ling
+水形幻人	shui xing huan ren
+水螢	shui ying
+水月池	shui yue chi
+水月俠行記	shui yue xia xing ji
+水之核	shui zhi he
+水之尋寶羅盤	shui zhi xun bao luo pan
+水之印	shui zhi yin
+水中耐力	shui zhong nai li
+水種子	shui zhong zi
+水煮黑背鱸	shui zhu hei bei lu
+順吉	shun ji
+瞬影旅集	shun ying lv ji
+鑠石之丘	shuo shi zhi qiu
+斯巴達克	si ba da ke
+四處搗亂球	si chu dao luan qiu
+四方八方之網	si fang ba fang zhi wang
+四方和平	si fang he ping
+斯偑蘭扎	si feng lan zha
+四風守護	si feng shou hu
+四風原典	si feng yuan dian
+死魂靈的夜曲	si hun ling de ye qu
+斯嘉莉	si jia li
+斯捷潘	si jie pan
+斯捷潘尼揚	si jie pan ni yang
+斯卡拉姆齊	si ka la mu qi
+斯科爾娜婭	si ke er na ya
+斯克弗努格	si ke fu nu ge
+絲柯克	si ke ke
+斯庫拉	si ku la
+斯露莎	si lu sha
+斯露莎大人	si lu sha da ren
+斯米爾諾夫	si mi er nuo fu
+斯米爾諾娃	si mi er nuo wa
+斯彭西安號	si peng xi an hao
+絲切鋏之章	si qie jia zhi zhang
+司頌之章	si song zhi zhang
+斯塔杜歐	si ta du ou
+斯坦利	si tan li
+斯特里諾夫	si te li nuo fu
+斯特魯日娜	si te lu ri na
+斯萬	si wan
+四喜圓滿	si xi yuan man
+四葉草之章	si ye cao zhi zhang
+四葉印	si ye yin
+死域	si yu
+死域瘤	si yu liu
+死域枝節	si yu zhi jie
+死兆星號	si zhao xing hao
+死兆星級二號艦	si zhao xing ji er hao jian
+死之羽	si zhi yu
+絲織之羽	si zhi zhi yu
+死之執政	si zhi zhi zheng
+松本	song ben
+松川宗全	song chuan zong quan
+松伽塔	song ga ta
+送給哥倫比婭的賀卡	song gei ge lun bi ya de he ka
+送給孩子們的禮物	song gei hai zi men de li wu
+松果	song guo
+松籟響起之時	song lai xiang qi zhi shi
+松木	song mu
+松潘特利	song pan te li
+松珀香	song po xiang
+松茸釀肉卷	song rong niang rou juan
+松鼠魚	song shu yu
+送仙典儀	song xian dian yi
+素鮑魚	su bao yu
+蘇二娘	su er niang
+蘇爾特洛奇	su er te luo qi
+蘇法什	su fa shen
+蘇赫拉布	su he la bu
+溯火而歸的終局	su huo er gui de zhong ju
+蘇霍維赫	su huo wei he
+蘇里科夫	su li ke fu
+蘇里奎	su li kui
+溯流·大靈顯化身	su liu da ling xian hua shen
+溯流的變奏曲	su liu de bian zou qu
+蘇瑪克	su ma ke
+肅清邪物反擊戰	su qing xie wu fan ji zhan
+蘇珊	su shan
+速攝快鏡	su she kuai jing
+蘇生之轡	su sheng zhi pei
+素素凶凶鯊	su su xiong xiong sha
+酥酥羊角包	su su yang jiao bao
+蘇圖拉	su tu la
+蘇西	su xi
+宿雪桃紅	su xue tao hong
+酸桔餌	suan ju er
+蒜香麵包棍	suan xiang mian bao gun
+酸汁醃魚	suan zhi yan yu
+碎鏈	sui lian
+碎裂的積木礦窟	sui lie de ji mu kuang ku
+碎石隙境原體	sui shi xi jing yuan ti
+歲時之晷	sui shi zhi gui
+隨水而來的煩惱	sui shui er lai de fan nao
+歲夜歡譁	sui ye huan hua
+索貝克	suo bei ke
+索博列夫	suo bo lie fu
+索布列娃	suo bu lie wa
+索爾頓	suo er dun
+索菲亞	suo fei ya
+鎖國令	suo guo ling
+索凱爾	suo kai er
+索拉雅	suo la ya
+索林	suo lin
+索琳蒂絲	suo lin di si
+索洛維	suo luo wei
+索鳥娜	suo niao na
+索希	suo xi
+索西	suo xi
+踏鞴砂	ta bei sha
+踏鞴物語	ta bei wu yu
+她的宮殿正坍塌向風雪	ta de gong dian zheng tan ta xiang feng xue
+她的過去	ta de guo qu
+塔德菈	ta de la
+塔爾科	ta er ke
+塔爾諾	ta er nuo
+塔拉利欣	ta la li xin
+塔拉內	ta la nei
+塔拉塔海谷	ta la ta hai gu
+獺懶羊	ta lan yang
+塔勒特	ta lei te
+塔利雅	ta li ya
+塔里婭	ta li ya
+塔列辛	ta lie xin
+塔盧加	ta lu jia
+塔羅夫	ta luo fu
+他們的童年	ta men de tong nian
+他們的童年·好時光	ta men de tong nian hao shi guang
+他們的童年·某一篇章	ta men de tong nian mou yi pian zhang
+他們的童年·時光不等人	ta men de tong nian shi guang bu deng ren
+他們的童年·遊城記	ta men de tong nian you cheng ji
+塔莫蕾	ta mo lei
+塔尼特部族	ta ni te bu zu
+塔尼特露營地	ta ni te lu ying di
+塔佩茲尼科夫	ta pei zi ni ke fu
+踏破礦賊結新緣	ta po kuang zei jie xin yuan
+塔塞斯雜燴	ta sai si za hui
+塔詩佳	ta shi jia
+塔塔可	ta ta ke
+塔西婭	ta xi ya
+塔伊希婭	ta yi xi ya
+苔骨荒原	tai gu huang yuan
+太郎丸	tai lang wan
+太山府	tai shan fu
+臺上臺下	tai shang tai xia
+太田太郎	tai tian tai lang
+太威儀盤	tai wei yi pan
+太陽	tai yang
+太陽蟹	tai yang xie
+太陽之子	tai yang zhi zi
+貪食匿葉龍山王	tan shi ni ye long shan wang
+探索度	tan suo du
+探索劍冢封印	tan suo jian zhong feng yin
+探索派遣	tan suo pai qian
+探險家傑克的困境	tan xian jia jie ke de kun jing
+探尋靈感	tan xun ling gan
+探長	tan zhang
+糖雕·愛諾	tang diao ai nuo
+糖雕·菲林斯	tang diao fei lin si
+糖雕·哥倫比婭	tang diao ge lun bi ya
+糖雕·海崖鸚	tang diao hai ya ying
+糖雕·菈烏瑪	tang diao la wu ma
+糖雕·莉奈婭	tang diao li nai ya
+糖雕·凜角鹿	tang diao lin jiao lu
+糖雕·奈芙爾	tang diao nai fu er
+糖雕·帔髦獾	tang diao pei mao huan
+糖雕·雙輝長翎䴉	tang diao shuang hui zhang ling huan
+糖雕·霜鰭鯨	tang diao shuang qi jing
+糖雕·雅珂達	tang diao ya ke da
+糖雕·葉洛亞	tang diao ye luo ya
+糖雕·伊涅芙	tang diao yi nie fu
+糖雕·月靈	tang diao yue ling
+唐杜爾烤雞	tang du er kao ji
+唐娜	tang na
+湯雯	tang wen
+湯義剛	tang yi gang
+桃都	tao dou
+討伐懸賞	tao fa xuan shang
+討龍英傑譚	tao long ying jie tan
+桃椰子木	tao ye zi mu
+桃源逗留記	tao yuan dou liu ji
+特阿墨	te a mo
+特別的御神籤	te bie de yu shen qian
+特定的道路	te ding de dao lu
+特爾克西	te er ke xi
+特爾克西的奇幻歷險	te er ke xi de qi huan li xian
+特工祭刀	te gong ji dao
+特拉波	te la bo
+特拉佐莉	te la zuo li
+特雷斯	te lei si
+特立尼達	te li ni da
+特魯寧	te lu ning
+特羅皮娜	te luo pi na
+特馬喬	te ma qiao
+特納	te na
+特鳥茲特利	te niao zi te li
+特諾奇茲托克	te nuo qi zi tuo ke
+特諾切	te nuo qie
+特帕爾	te pa er
+特殊分析變焦鏡頭	te shu fen xi bian jiao jing tou
+特殊料理	te shu liao li
+特瓦林	te wa lin
+特轄地研究所	te xia di yan jiu suo
+特許券	te xu quan
+特許食堂	te xu shi tang
+特巡隊	te xun dui
+特戰隊	te zhan dui
+藤兜砦	teng dou zhai
+藤壺子彈	teng hu zi dan
+藤人	teng ren
+騰蛇太元帥	teng she tai yuan shuai
+笹百合	ti bai he
+薙草之稻光	ti cao zhi dao guang
+提爾扎德	ti er zha de
+提克里蒂	ti ke li di
+緹拉	ti la
+提米	ti mi
+提莫爾	ti mo er
+提納勒人	ti na lei ren
+提納里	ti na li
+提納裡師父	ti na li shi fu
+提神醒腦披薩	ti shen xing nao pi sa
+提提島	ti ti dao
+提提奇遇	ti ti qi yu
+提瓦特	ti wa te
+提瓦特煎蛋	ti wa te jian dan
+提瓦特焦蛋	ti wa te jiao dan
+提瓦特憶冊	ti wa te yi ce
+提瓦特憶畫	ti wa te yi hua
+提瓦特憶畫·雪幕前事	ti wa te yi hua xue mu qian shi
+提瓦特遊覽指南	ti wa te you lan zhi nan
+笹野	ti ye
+天臂池	tian bi chi
+天頂屋	tian ding wu
+天賦	tian fu
+天工峽	tian gong xia
+天光的紡琴	tian guang de fang qin
+天衡山	tian heng shan
+天火之冠	tian huo zhi guan
+天空島	tian kong dao
+天空紀行	tian kong ji xing
+天空之傲	tian kong zhi ao
+天空之脊	tian kong zhi ji
+天空之卷	tian kong zhi juan
+天空之琴	tian kong zhi qin
+天空之刃	tian kong zhi ren
+天空之翼	tian kong zhi yi
+天狼之章	tian lang zhi zhang
+天領奉行	tian ling feng xing
+天目鍛冶屋	tian mu duan ye wu
+天目流	tian mu liu
+天目十五	tian mu shi wu
+天目影打刀	tian mu ying da dao
+天牛之章	tian niu zhi zhang
+天遒寶跡	tian qiu bao ji
+天遒谷	tian qiu gu
+天權	tian quan
+天使的饋贈	tian shi de kui zeng
+天使海兔	tian shi hai tu
+天叔	tian shu
+天樞	tian shu
+天樞肉	tian shu rou
+天隼之章	tian sun zhi zhang
+天堂	tian tang
+甜甜	tian tian
+甜甜花	tian tian hua
+甜甜花鱂	tian tian hua jiang
+甜甜花釀雞	tian tian hua niang ji
+田鐵嘴	tian tie zui
+天下人之章	tian xia ren zhi zhang
+甜蝦壽司	tian xia shou si
+天野	tian ye
+天雲草實	tian yun cao shi
+天雲峠	tian yun qia
+天之美賜	tian zhi mei ci
+鐵蜂刺	tie feng ci
+鐵甲熔火帝皇	tie jia rong huo di huang
+鐵尖槍	tie jian qiang
+鐵塊	tie kuai
+鐵塊兒	tie kuai er
+鐵穆山	tie mu shan
+鐵皮子爵	tie pi zi jue
+鐵錢	tie qian
+鐵鬚	tie xu
+鐵亦無用	tie yi wu yong
+鐵影闊劍	tie ying kuo jian
+鐵之助	tie zhi zhu
+停擺之刻	ting bai zhi ke
+廷區水道樞紐	ting qu shui dao shu niu
+婷婷	ting ting
+通路計劃	tong lu ji hua
+統律之心	tong lv zhi xin
+童夢的切片	tong meng de qie pian
+銅雀	tong que
+同澤之槍	tong ze zhi qiang
+頭暈迴避術·改	tou yun hui bi shu gai
+投資券	tou zi quan
+圖比昂裝置	tu bi ang zhuang zhi
+圖達瑪	tu da ma
+土豆船	tu dou chuan
+荼訶	tu he
+荼訶落谷	tu he luo gu
+荼訶之座	tu he zhi zuo
+圖加林	tu jia lin
+突角龍	tu jiao long
+突角龍武士·破空轟動	tu jiao long wu shi po kong hong dong
+突角龍武士·追緝靈光	tu jiao long wu shi zhui ji ling guang
+圖萊杜拉	tu lai du la
+圖萊杜拉的回憶	tu lai du la de hui yi
+土門	tu men
+圖娜卡	tu na ka
+荼泥黑淵	tu ni hei yuan
+圖尼娜	tu ni na
+圖帕克	tu pa ke
+突破	tu po
+圖特	tu te
+兔兔伯爵	tu tu bo jue
+禿禿豆	tu tu dou
+圖瓦哈克	tu wa ha ke
+圖形對抗實驗錄	tu xing dui kang shi yan lu
+圖形樣本留影機	tu xing yang ben liu ying ji
+塗鴉留影機	tu ya liu ying ji
+圖伊佳	tu yi jia
+團結之魔法	tuan jie zhi mo fa
+湍流疾行衝鋒賽	tuan liu ji xing chong feng sai
+團雀還會最可愛	tuan que hai hui zui ke ai
+團團	tuan tuan
+團團月桂手牽手	tuan tuan yue gui shou qian shou
+糰子牛奶	tuan zi niu nai
+褪色的劇場	tui shai de ju chang
+褪色古堡	tui shai gu bao
+褪色古堡的崩塌	tui shai gu bao de beng ta
+褪色紅綢	tui shai hong chou
+推數機	tui shu ji
+吞金和蓄財	tun jin he xu cai
+豚獸	tun shou
+豚獸大王贈與的閃閃禮蛋	tun shou da wang zeng yu de shan shan li dan
+吞天之鯨·只角	tun tian zhi jing zhi jiao
+吞星之鯨	tun xing zhi jing
+吞羊巖	tun yang yan
+托爾芬	tuo er fen
+托爾戈夫	tuo er ge fu
+托爾特克	tuo er te ke
+托克	tuo ke
+托馬	tuo ma
+托明娜	tuo ming na
+託皮婭	tuo pi ya
+托奇特莉	tuo qi te li
+托薩利斯	tuo sa li si
+陀裟多	tuo sha duo
+馱獸	tuo shou
+馱獸大王	tuo shou da wang
+託泰克	tuo tai ke
+託佐茲之島	tuo zuo zi zhi dao
+瓦阿吉	wa a ji
+瓦蒂姆	wa di mu
+瓦格納	wa ge na
+瓦加勞	wa jia lao
+瓦潔絲卡婭	wa jie si ka ya
+瓦凱·努伊	wa kai nu yi
+瓦樂瑞娜	wa le rui na
+瓦雷莎	wa lei sha
+瓦列里	wa lie li
+瓦柳希娜	wa liu xi na
+瓦納格姆	wa na ge mu
+瓦娜娜	wa na na
+瓦努卡	wa nu ka
+瓦薩克拉胡巴肯	wa sa ke la hu ba ken
+瓦薩里迴廊	wa sa li hui lang
+瓦沙嘉	wa sha jia
+瓦斯卡爾	wa si ka er
+瓦希德	wa xi de
+瓦謝	wa xie
+瓦伊納	wa yi na
+瓦伊諾	wa yi nuo
+外包的保密事項	wai bao de bao mi shi xiang
+外世突觸	wai shi tu chu
+萬端珊瑚事件簿·合適的身份	wan duan shan hu shi jian bu he shi de shen fen
+萬端珊瑚事件簿·結案時刻	wan duan shan hu shi jian bu jie an shi ke
+萬端珊瑚事件簿·迷惑行動	wan duan shan hu shi jian bu mi huo xing dong
+萬端珊瑚事件簿·犬武者	wan duan shan hu shi jian bu quan wu zhe
+萬端珊瑚事件簿·搜索工作	wan duan shan hu shi jian bu sou suo gong zuo
+萬端珊瑚偵探社	wan duan shan hu zhen tan she
+晚風圓號	wan feng yuan hao
+萬風逐花	wan feng zhu hua
+萬國諸海圖譜	wan guo zhu hai tu pu
+萬火歸一	wan huo gui yi
+萬火之甌	wan huo zhi ou
+萬傑魯	wan jie lu
+萬劫之真意	wan jie zhi zhen yi
+完美留影	wan mei liu ying
+萬民堂	wan min tang
+萬民堂水煮魚	wan min tang shui zhu yu
+萬能鑰匙	wan neng yao shi
+萬尼亞	wan ni ya
+萬世流湧大典	wan shi liu yong da dian
+萬水之源·大楓丹湖	wan shui zhi yuan da feng dan hu
+萬文集舍	wan wen ji she
+晚霞翻車魨	wan xia fan che tun
+萬象風角靈官	wan xiang feng jiao ling guan
+萬相石	wan xiang shi
+萬有涅槃縛境	wan you nie pan fu jing
+萬有鋪子	wan you pu zi
+萬種母樹	wan zhong mu shu
+忘川之水	wang chuan zhi shui
+望風角	wang feng jiao
+望風山地	wang feng shan di
+亡國的美奈姬	wang guo de mei nai ji
+望瀧村	wang long cun
+往冥府的安魂歌	wang ming fu de an hun ge
+妄念的創痕	wang nian de chuang hen
+王平安	wang ping an
+忘卻之峽	wang que zhi xia
+王山廳	wang shan ting
+往生堂	wang sheng tang
+望舒客棧	wang shu ke zhan
+王樹瑞佑	wang shu rui you
+往昔的桓那蘭那	wang xi de huan na lan na
+王下近侍	wang xia jin shi
+望崖營壁	wang ya ying bi
+忘憂燈塔	wang you deng ta
+望月者號	wang yue zhe hao
+亡者狹廊	wang zhe xia lang
+微暗之火	wei an zhi huo
+衛兵犬	wei bing quan
+味噌湯	wei ceng tang
+維查瑪	wei cha ma
+未吹響的號角	wei chui xiang de hao jiao
+衛從的木哨	wei cong de mu shao
+偉大的心鎖於纖細之鏈	wei da de xin suo yu xian xi zhi lian
+維道塔什	wei dao ta shen
+韋德林	wei de lin
+維多利亞	wei duo li ya
+維多梅克	wei duo mei ke
+薇恩狄婭	wei en di ya
+維恩歌萊號	wei en ge lai hao
+威爾	wei er
+薇爾	wei er
+薇爾妲	wei er da
+維爾芒	wei er mang
+薇爾米娜	wei er mi na
+韋爾納	wei er na
+薇爾琪塔	wei er qi ta
+韋爾賽	wei er sai
+尉官的徽記	wei guan de hui ji
+微光花蜜	wei guang hua mi
+微光角菌	wei guang jiao jun
+葦海信標	wei hai xin biao
+維赫洛夫	wei he luo fu
+維護機關·白金典藏型	wei hu ji guan bai jin dian cang xing
+維護機關·澄金領隊型	wei hu ji guan cheng jin ling dui xing
+維護機關·初始能力型	wei hu ji guan chu shi neng li xing
+維護機關頻閃誘餌	wei hu ji guan pin shan you er
+維護機關·態勢控制者	wei hu ji guan tai shi kong zhi zhe
+維吉爾	wei ji er
+危機四伏的楓丹廷	wei ji si fu de feng dan ting
+帷間夜曲	wei jian ye qu
+未竟的遐思	wei jing de xia si
+維卡拉商棧	wei ka la shang zhan
+維克多	wei ke duo
+維克拉姆	wei ke la mu
+威拉格	wei la ge
+維蘭德	wei lan de
+為了龍夥伴	wei le long huo ban
+為了沒有眼淚的明天	wei le mei you yan lei de ming tian
+為了納塔	wei le na ta
+薇蕾娜妲	wei lei na da
+維李米爾	wei li mi er
+薇莉亞娜	wei li ya na
+維洛拉	wei luo la
+薇羅妮卡	wei luo ni ka
+韋呂	wei lv
+維摩莊	wei mo zhuang
+維娜	wei na
+維納亞克	wei na ya ke
+未能達成超越之水	wei neng da cheng chao yue zhi shui
+維尼皮	wei ni pi
+薇涅爾	wei nie er
+薇涅茲卡	wei nie zi ka
+維奇琳	wei qi lin
+維熱	wei re
+薇若妮卡	wei ruo ni ka
+維瑟弗尼爾	wei se fu ni er
+未熟之玉	wei shu zhi yu
+維斯菈娃	wei si la wa
+薇斯納	wei si na
+為她所頌輕柔之歌	wei ta suo song qing rou zhi ge
+維特魯威	wei te lu wei
+危途疑蹤	wei tu yi zong
+委託任務	wei tuo ren wu
+危危島	wei wei dao
+未熄的劍柄	wei xi de jian bing
+韋西雞	wei xi ji
+危險運輸現象	wei xian yun shu xian xiang
+韋謝洛夫	wei xie luo fu
+未謝幕者	wei xie mu zhe
+為尋一塊冰鏡的碎片	wei xun yi kuai bing jing de sui pian
+惟耶之實	wei ye zhi shi
+唯一的真相	wei yi de zhen xiang
+偽裝鯊鯊獨角魚	wei zhuang sha sha du jiao yu
+韋茲季娜	wei zi ji na
+溫迪	wen di
+溫弗里德	wen fu li de
+溫火餌	wen huo er
+文火慢燉醃篤鮮	wen huo man dun yan du xian
+聞冀	wen ji
+溫妮莎	wen ni sha
+溫妮莎傳奇	wen ni sha chuan qi
+溫暖仙靈	wen nuan xian ling
+溫泉時光	wen quan shi guang
+溫斯洛	wen si luo
+問題分類機器人	wen ti fen jian ji qi ren
+問題美露莘與答案機器人	wen ti mei lu shen yu da an ji qi ren
+文心豆腐	wen xin dou fu
+文尋	wen xun
+文仔	wen zai
+沃爾格斯卡婭	wo er ge si ka ya
+沃爾塔寧	wo er ta ning
+沃克列先斯基	wo ke lie xian si ji
+沃陸果飲	wo lu guo yin
+我們終將重逢	wo men zhong jiang chong feng
+沃摩延	wo mo yan
+沃潘斯基	wo pan si ji
+沃瑟博爾	wo se bo er
+沃特林	wo te lin
+沃特蒙泰涅	wo te meng tai nie
+沃雅妮莎	wo ya ni sha
+沃伊圖	wo yi tu
+五百藏	wu bai zang
+五寶醃菜	wu bao yan cai
+無常之面	wu chang zhi mian
+吳船長	wu chuan zhang
+無槌敲菇法	wu chui qiao gu fa
+伍德	wu de
+烏冬麵	wu dong mian
+烏爾班	wu er ban
+烏爾法	wu er fa
+烏爾麗克	wu er li ke
+烏爾曼	wu er man
+無法反駁的命題	wu fa fan bo de ming ti
+無鋒劍	wu feng jian
+無格律自由詩	wu ge lv zi you shi
+無工之劍	wu gong zhi jian
+無垢之海的金盃	wu gou zhi hai de jin bei
+無垢之海的酒盞	wu gou zhi hai de jiu zhan
+無垢之海的苦盞	wu gou zhi hai de ku zhan
+無垢之海的銀盃	wu gou zhi hai de yin bei
+無垢之花	wu gou zhi hua
+無光的深都	wu guang de shen dou
+無光絲線	wu guang si xian
+無光渦眼	wu guang wo yan
+無光質塊	wu guang zhi kuai
+物歸原主	wu gui yuan zhu
+霧海紀行	wu hai ji xing
+霧海與樹之祭	wu hai yu shu zhi ji
+霧海雲間的汞丹	wu hai yun jian de gong dan
+霧海雲間的金丹	wu hai yun jian de jin dan
+霧海雲間的鉛丹	wu hai yun jian de qian dan
+霧海雲間的轉還	wu hai yun jian de zhuan hai
+午後閒茶	wu hou xian cha
+汙穢的面具	wu hui de mian ju
+無穢的月鐵	wu hui de yue tie
+汙穢逆位神像	wu hui ni wei shen xiang
+烏吉恩圈	wu ji en quan
+無極限超激格鬥賽	wu ji xian chao ji ge dou sai
+無盡驟戰	wu jin zhou zhan
+伍玖叄式營養餐	wu jiu san shi ying yang can
+武卡	wu ka
+舞空羽騎士	wu kong yu qi shi
+烏昆博庫	wu kun bo ku
+烏蘭塔	wu lan ta
+五郎	wu lang
+物理	wu li
+烏利亞娜	wu li ya na
+武煉之魂·孤影	wu lian zhi hun gu ying
+霧靈渚	wu ling zhu
+無留陀	wu liu tuo
+無留陀的化身	wu liu tuo de hua shen
+烏魯班巴	wu lu ban ba
+烏魯索夫	wu lu suo fu
+烏洛	wu luo
+五綠洲之殿堂	wu lv zhou zhi dian tang
+烏帽子	wu mao zi
+無名	wu ming
+無名冒險家的筆記	wu ming mao xian jia de bi ji
+無名遺蹟	wu ming yi ji
+無明砦	wu ming zhai
+烏娜亞塔	wu na ya ta
+巫婆	wu po
+無奇巨斧魚	wu qi ju fu yu
+霧切之回光	wu qie zhi hui guang
+汙染菌毯	wu ran jun tan
+武人	wu ren
+武人的酒杯	wu ren de jiu bei
+無人的庭園	wu ren de ting yuan
+武人的羽飾	wu ren de yu shi
+烏薩	wu sa
+烏瑟勳爵	wu se xun jue
+烏沙博蒂	wu sha bo di
+無神憐愛的雪國	wu shen lian ai de xue guo
+無聲劇場	wu sheng ju chang
+伍式日落果改陸叄號四倍甜版	wu shi ri luo guo gai lu san hao si bei tian ban
+霧凇秋分	wu song qiu fen
+烏蘇拉	wu su la
+武田	wu tian
+無頭的科奎塔奧	wu tou de ke kui ta ao
+烏瓦羅夫	wu wa luo fu
+無妄坡	wu wang po
+無妄童子	wu wang tong zi
+無妄引咎密宮	wu wang yin jiu mi gong
+烏威佐	wu wei zuo
+烏烏黑蛋	wu wu hei dan
+嗚嗚葡萄	wu wu pu tao
+無想的一刀	wu xiang de yi dao
+無相交響詩·離調樂段	wu xiang jiao xiang shi li diao le duan
+無想刃狹間	wu xiang ren xia jian
+無相之冰	wu xiang zhi bing
+無相之草	wu xiang zhi cao
+無相之風	wu xiang zhi feng
+無相之火	wu xiang zhi huo
+無想之間	wu xiang zhi jian
+無相之雷	wu xiang zhi lei
+無相之水	wu xiang zhi shui
+無相之岩	wu xiang zhi yan
+無心的淵鏡	wu xin de yuan jing
+無信者的使徒	wu xin zhe de shi tu
+霧虛草囊	wu xu cao nang
+霧虛燈芯	wu xu deng xin
+霧虛花粉	wu xu hua fen
+無垠蔚藍之歌	wu yin wei lan zhi ge
+無憂節	wu you jie
+烏有亭	wu you ting
+無憂無慮大雪仗	wu you wu lv da xue zhang
+無鬱稠林	wu yu chou lin
+無鬱夷摩	wu yu yi mo
+無園丁的幼苗	wu yuan ding de you miao
+武者的宿命	wu zhe de su ming
+無主的命星	wu zhu de ming xing
+無主的星塵	wu zhu de xing chen
+無主的星輝	wu zhu de xing hui
+希奧多	xi ao duo
+希巴拉克	xi ba la ke
+希丁芭	xi ding ba
+喜多院十文字	xi duo yuan shi wen zi
+喜兒	xi er
+西爾弗	xi er fu
+希爾萬	xi er wan
+席尓萬	xi er wan
+希菲爾德	xi fei er de
+西風長槍	xi feng chang qiang
+西風大劍	xi feng da jian
+西風大教堂	xi feng da jiao tang
+西風劍	xi feng jian
+西風教會	xi feng jiao hui
+西風獵弓	xi feng lie gong
+西風秘典	xi feng mi dian
+西風騎士團	xi feng qi shi tuan
+西風戍壘	xi feng shu lei
+西風迅鷹偵戰錄	xi feng xun ying zhen zhan lu
+西風之鷹的廟宇	xi feng zhi ying de miao yu
+西福斯的月光	xi fu si de yue guang
+西格德	xi ge de
+汐歌洞窟	xi ge dong ku
+希格雯	xi ge wen
+希古居	xi gu ju
+稀光遺骼	xi guang yi ge
+隙間之核	xi jian zhi he
+隙境原體	xi jing yuan ti
+西口	xi kou
+西拉傑	xi la jie
+洗理嵴鋒	xi li ji feng
+洗理嵴鋒·新奇食物	xi li ji feng xin qi shi wu
+洗理嵴鋒·修鋒	xi li ji feng xiu feng
+西芒	xi mang
+西梅	xi mei
+西蒙·佩奇	xi meng pei qi
+西摩爾	xi mo er
+西摩格	xi mo ge
+希穆蘭卡	xi mu lan ka
+希諾寧	xi nuo ning
+西帕克	xi pa ke
+溪泉	xi quan
+昔日宗室之儀	xi ri zong shi zhi yi
+希什金	xi shen jin
+希什金娜	xi shen jin na
+昔時之歌	xi shi zhi ge
+洗刷恥辱的一戰	xi shua chi ru de yi zhan
+戲水危險	xi shui wei xian
+西斯里	xi si li
+息燧之笛	xi sui zhi di
+希特羅夫	xi te luo fu
+西廷	xi ting
+希望之壁	xi wang zhi bi
+希望之路	xi wang zhi lu
+西西	xi xi
+希汐島	xi xi dao
+悉心一作	xi xin yi zuo
+希亞赫	xi ya he
+希伊	xi yi
+希伊亞	xi yi ya
+細雨將至	xi yu jiang zhi
+息災	xi zai
+汐藻	xi zao
+溪舟的尾波	xi zhou de wei bo
+夏安卡	xia an ka
+下風蝕地	xia feng shi di
+夏芙米婭	xia fu mi ya
+夏槲蛋糕	xia hu dan gao
+夏槲果	xia hu guo
+夏祭水玉	xia ji shui yu
+夏祭游魚	xia ji you yu
+夏祭之花	xia ji zhi hua
+夏祭之刻	xia ji zhi ke
+夏祭之面	xia ji zhi mian
+夏祭終末	xia ji zhong mo
+狹間的叩問	xia jian de kou wen
+狹間之街	xia jian zhi jie
+匣裡龍吟	xia li long yin
+匣裡滅辰	xia li mie chen
+匣裡日月	xia li ri yue
+夏洛蒂	xia luo di
+下落攻擊	xia luo gong ji
+夏姆	xia mu
+夏諾蒂拉	xia nuo di la
+蝦肉濃湯	xia rou nong tang
+霞色寶珠	xia se bao zhu
+峽灣長歌	xia wan zhang ge
+霞蔚徵濤記	xia wei zheng tao ji
+夏溫	xia wen
+夏沃蕾	xia wo lei
+先成圖	xian cheng tu
+獻給某人的薔薇·度過長日的方式	xian gei mou ren de qiang wei du guo zhang ri de fang shi
+獻給某人的薔薇·如荊棘一般多刺	xian gei mou ren de qiang wei ru jing ji yi ban duo ci
+閒鶴之章	xian he zhi zhang
+仙狐之章	xian hu zhi zhang
+仙家符籙	xian jia fu lu
+險境征者競鋒大賽	xian jing zheng zhe jing feng da sai
+仙力	xian li
+仙麟之章	xian lin zhi zhang
+仙靈	xian ling
+仙靈之庭	xian ling zhi ting
+仙茗酥	xian ming su
+鮮奶油鮭魚湯	xian nai you gui yu tang
+鮮奶珠珠派	xian nai zhu zhu pai
+先驅秘源統轄陣列	xian qu mi yuan tong xia zhen lie
+仙人	xian ren
+現人神巫女	xian ren shen wu nv
+仙速瓶	xian su ping
+仙跳牆	xian tiao qiang
+險途勘探	xian tu kan tan
+鮮蝦脆薯盞	xian xia cui shu zhan
+仙像	xian xiang
+閒敘邀佳酌	xian xu yao jia zhuo
+賢醫的假面	xian yi de jia mian
+賢醫之羽	xian yi zhi yu
+銜勇誠礪之證	xian yong cheng li zhi zheng
+鮮魚燉蘿蔔	xian yu dun luo bo
+閒雲	xian yun
+現在不是撒嬌哭泣的時候	xian zai bu shi sa jiao ku qi de shi hou
+賢者	xian zhe
+銜珠海皇	xian zhu hai huang
+仙祖法蛻	xian zu fa tui
+香柏木	xiang bai mu
+鑲邊紅綢	xiang bian hong chou
+祥草楊枝	xiang cao yang zhi
+向冬日迴歸	xiang dong ri hui gui
+香氛瓶之章	xiang fen ping zhi zhang
+香馥繁味	xiang fu fan wei
+香糕塔之章	xiang gao ta zhi zhang
+香料蜂蜜飲	xiang liao feng mi yin
+香菱	xiang ling
+香嫩椒椒雞	xiang nen jiao jiao ji
+香濃土豆泥	xiang nong tu dou ni
+香氣四溢的〇〇	xiang qi si yi de ling ling
+向沙中去	xiang sha zhong qu
+向深水中的晨星	xiang shen shui zhong de chen xing
+翔太	xiang tai
+香辛果	xiang xin guo
+香辛料	xiang xin liao
+向星星許願	xiang xing xing xu yuan
+像一個雪球一樣	xiang yi ge xue qiu yi yang
+相遇之緣	xiang yu zhi yuan
+香韻奏者	xiang yun zou zhe
+香炸春捲	xiang zha chun juan
+香醉坡	xiang zui po
+魈	xiao
+小白	xiao bai
+小倉澪	xiao cang ling
+小倉屋	xiao cang wu
+小春	xiao chun
+霄燈	xiao deng
+小燈草	xiao deng cao
+小杜林	xiao du lin
+宵宮	xiao gong
+銷虹霽雨真君	xiao hong ji yu zhen jun
+小狐狸的白日夢	xiao hu li de bai ri meng
+小吉	xiao ji
+小機器人	xiao ji qi ren
+小吉祥草王	xiao ji xiang cao wang
+小姐	xiao jie
+小可愛	xiao ke ai
+小狼	xiao lang
+小狼之章	xiao lang zhi zhang
+小林	xiao lin
+小六	xiao liu
+小露米埃爾	xiao lu mi ai er
+小綠	xiao lv
+小瑪麗安·吉約丹	xiao ma li an ji yue dan
+小麥	xiao mai
+小茂	xiao mao
+小猛	xiao meng
+小魔女辭典	xiao mo nv ci dian
+小魔女與不熄滅的火	xiao mo nv yu bu xi mie de huo
+效能模擬實戰環	xiao neng mo ni shi zhan huan
+肖諾	xiao nuo
+小茜	xiao qian
+小雀兒	xiao que er
+銷聲匿跡的懸賞對象	xiao sheng ni ji de xuan shang dui xiang
+小水珠	xiao shui zhu
+小畑	xiao tian
+小兔之章	xiao tu zhi zhang
+小威	xiao wei
+小委託	xiao wei tuo
+小嗚斯	xiao wu si
+小小阿夏包	xiao xiao a xia bao
+小小的遠行·常備藥	xiao xiao de yuan xing chang bei yao
+小小的遠行·非應急食物	xiao xiao de yuan xing fei ying ji shi wu
+小小靈蕈	xiao xiao ling xun
+小小靈蕈大幻戲	xiao xiao ling xun da huan xi
+小焔	xiao yan
+小野寺	xiao ye si
+小右	xiao you
+小羽	xiao yu
+小雨	xiao yu
+小月	xiao yue
+篠塚	xiao zhong
+謝貝蕾妲小姐	xie bei lei da xiao jie
+褻瀆的新芽	xie du de xin ya
+邪惡的擴張	xie e de kuo zhang
+邪惡的遊蕩	xie e de you dang
+謝爾巴托夫	xie er ba tuo fu
+謝赫祖拜爾	xie he zu bai er
+邂逅總在悠閒時	xie hou zong zai you xian shi
+蟹黃豆腐	xie huang dou fu
+蟹黃火腿焗時蔬	xie huang huo tui ju shi shu
+蟹黃殼殼燒	xie huang ke ke shao
+鞋匠的孩子總是光脚	xie jiang de hai zi zong shi guang jiao
+謝列布羅夫	xie lie bu luo fu
+諧律簧管	xie lv huang guan
+諧律異想斷章	xie lv yi xiang duan zhang
+諧律院	xie lv yuan
+謝米亞金	xie mi ya jin
+謝斯芬赫	xie si fen he
+蠍尾鬃獅之章	xie wei zong shi zhi zhang
+歇息處的入口	xie xi chu de ru kou
+邪眼	xie yan
+歇止一刻	xie zhi yi ke
+蟹之主的宮殿	xie zhi zhu de gong dian
+新兵的徽記	xin bing de hui ji
+辛查	xin cha
+新楓丹科學院	xin feng dan ke xue yuan
+信風舞姬	xin feng wu ji
+新六狐傳	xin liu hu chuan
+辛努海	xin nu hai
+信盛	xin sheng
+信使	xin shi
+新式終端浮葉型	xin shi zhong duan fu ye xing
+新手長槍	xin shou chang qiang
+新手盜寶鼬	xin shou dao bao you
+新型虛空終端	xin xing xu kong zhong duan
+新芽相助·初探雪原	xin ya xiang zhu chu tan xue yuan
+辛焱	xin yan
+心與月藍色的思念	xin yu yue lan se de si nian
+心猿大將	xin yuan da jiang
+新月神像	xin yue shen xiang
+新月軒	xin yue xuan
+新之丞	xin zhi cheng
+興邦	xing bang
+刑部小判	xing bu xiao pan
+星超導	xing chao dao
+星鋒劍	xing feng jian
+星軌王城	xing gui wang cheng
+星軌王城的試煉	xing gui wang cheng de shi lian
+星輝稜晶	xing hui leng jing
+星火	xing huo
+形跡反常的隱士	xing ji fan chang de yin shi
+星鷲赤羽	xing jiu chi yu
+星螺	xing luo
+星羅圭璧之晷	xing luo gui bi zhi gui
+星落湖	xing luo hu
+行秋	xing qiu
+杏仁	xing ren
+杏仁豆腐	xing ren dou fu
+星砂灘	xing sha tan
+星稀	xing xi
+幸雄	xing xiong
+星蕈	xing xun
+星燕	xing yan
+星銀礦石	xing yin kuang shi
+星熒洞窟	xing ying dong ku
+行於世間的孩子	xing yu shi jian de hai zi
+星與煙帷的夜語	xing yu yan wei de ye yu
+幸運兒	xing yun er
+幸運牌幣	xing yun pai bi
+行者之心	xing zhe zhi xin
+兇將之手眼	xiong jiang zhi shou yan
+兇魁巨怪覘候錄	xiong kui ju guai chan hou lu
+兇猛動物在哪裡	xiong meng dong wu zai na li
+鏽舵	xiu duo
+秀華	xiu hua
+修庫特爾	xiu ku te er
+休眠菌核	xiu mian jun he
+嗅嗅鼹鼠	xiu xiu yan shu
+許伯利翁哀歌	xu bo li weng ai ge
+旭東	xu dong
+虛海望	xu hai wang
+虛界暗塔	xu jie an ta
+虛空	xu kong
+虛空劫灰往世書	xu kong jie hui wang shi shu
+虛空終端	xu kong zhong duan
+須羅蕈	xu luo xun
+須彌	xu mi
+須彌城	xu mi cheng
+須彌教令院	xu mi jiao ling yuan
+須彌薔薇	xu mi qiang wei
+須婆達之彥	xu po da zhi yan
+墟散人離之處	xu san ren li zhi chu
+蓄水階池	xu shui jie chi
+蓄水噴口	xu shui pen kou
+須陀流心	xu tuo liu xin
+虚影	xu ying
+須臾樹脂	xu yu shu zhi
+玄冬林檎	xuan dong lin qin
+懸壺之章	xuan hu zhi zhang
+懸練山	xuan lian shan
+懸鈴木	xuan ling mu
+漩流頌歌	xuan liu song ge
+玄鳥仙子	xuan niao xian zi
+玄文獸	xuan wen shou
+漩渦的餘威	xuan wo de yu wei
+漩渦之魔神	xuan wo zhi mo shen
+玄巖之塔	xuan yan zhi ta
+旋曜玉帛	xuan yao yu bo
+旋翼浮空憩榻	xuan yi fu kong qi ta
+炫音爆光	xuan yin bao guang
+玄玉瑤芳	xuan yu yao fang
+玄月寶箱	xuan yue bao xiang
+旋轉冰蕈獸	xuan zhuan bing xun shou
+旋轉火蕈獸	xuan zhuan huo xun shou
+旋轉雷蕈獸	xuan zhuan lei xun shou
+雪白迷蹤	xue bai mi zong
+雪翅雁童話集	xue chi yan tong hua ji
+雪國冷湯	xue guo leng tang
+雪鶴之章	xue he zhi zhang
+血紅之證	xue hong zhi zheng
+雪後曙光	xue hou shu guang
+血斛	xue hu
+雪狐	xue hu
+雪界訪客	xue jie fang ke
+雪精	xue jing
+雪浪與蒼林之舞	xue lang yu cang lin zhi wu
+雪琳	xue lin
+雪奈茨芙娜	xue nai ci fu na
+雪奈茨維奇	xue nai ci wei qi
+雪球花	xue qiu hua
+血染黑的騎士	xue ran hei de qi shi
+血染荒城	xue ran huang cheng
+雪山大勘測	xue shan da kan ce
+雪山迷蹤	xue shan mi zong
+雪山再勘測	xue shan zai kan ce
+學士	xue shi
+學士的鏡片	xue shi de jing pian
+學士的墨杯	xue shi de mo bei
+學士的時鐘	xue shi de shi zhong
+學士的書籤	xue shi de shu qian
+學士的羽筆	xue shi de yu bi
+學徒筆記	xue tu bi ji
+雪駝鹿	xue tuo lu
+雪隱鼬	xue yin you
+雪隱之翼	xue yin zhi yi
+血玉之枝	xue yu zhi zhi
+學院慶典	xue yuan qing dian
+雪原上的獵手	xue yuan shang de lie shou
+雪原上的雪球花	xue yuan shang de xue qiu hua
+削月筑陽真君	xue yue zhu yang zhen jun
+雪葬的星銀	xue zang de xing yin
+雪葬之都·近郊	xue zang zhi dou jin jiao
+雪葬之都·舊宮	xue zang zhi dou jiu gong
+雪中君	xue zhong jun
+雪豬	xue zhu
+靴子鼬	xue zi you
+尋寶仙靈	xun bao xian ling
+尋寶鴉印	xun bao ya yin
+循察五風	xun cha wu feng
+尋得龍蛇蹤	xun de long she zong
+巡軌船	xun gui chuan
+尋瑰納琦真君	xun gui na qi zhen jun
+循環式軍用月矩核心	xun huan shi jun yong yue ju he xin
+勳績之花	xun ji zhi hua
+迅捷劍之章	xun jie jian zhi zhang
+迅捷之風	xun jie zhi feng
+尋景覓畫	xun jing mi hua
+訓練大劍	xun lian da jian
+巡獵者木屋	xun lie zhe mu wu
+巡林官	xun lin guan
+巡林官精選	xun lin guan jing xuan
+巡林小隊	xun lin xiao dui
+巡陸艇·尖端火力地效型	xun lu ting jian duan huo li di xiao xing
+巡陸艇·尖端全能斥候型	xun lu ting jian duan quan neng chi hou xing
+巡陸艇·尖端全能攻堅型	xun lu ting jian duan quan neng gong jian xing
+巡陸艇·近戰斥候型	xun lu ting jin zhan chi hou xing
+巡陸艇·近戰攻堅型	xun lu ting jin zhan gong jian xing
+巡陸艇·強偵斥候型	xun lu ting qiang zhen chi hou xing
+巡陸艇·強偵地效型	xun lu ting qiang zhen di xiao xing
+巡陸艇·強偵攻堅型	xun lu ting qiang zhen gong jian xing
+燻禽肉	xun qin rou
+蕈獸	xun shou
+蕈獸孢子	xun shou bao zi
+尋溯蜜蟲之寶	xun su mi chong zhi bao
+蕈王鉤喙	xun wang gou hui
+循仙蹤兮天遒	xun xian zong xi tian qiu
+尋星之旅	xun xing zhi lv
+巡夜者戰爭	xun ye zhe zhan zheng
+蕈之賢主	xun zhi xian zhu
+蕈豬	xun zhu
+牙	ya
+雅朵娃	ya duo wa
+雅爾科娃	ya er ke wa
+雅各布·英戈德	ya ge bu ying ge de
+雅古任斯基	ya gu ren si ji
+亞濟科夫	ya ji ke fu
+雅珂達	ya ke da
+雅蕾希	ya lei xi
+雅里	ya li
+亞琉	ya liu
+雅洛	ya luo
+雅羅斯拉夫	ya luo si la fu
+雅洛維婭	ya luo wei ya
+亞洛辛斯基	ya luo xin si ji
+雅努什	ya nu shen
+雅努斯之門	ya nu si zhi men
+雅諾夫	ya nuo fu
+雅諾斯基	ya nuo si ji
+亞日娜	ya ri na
+亞瑟	ya se
+亞瑟先生	ya se xian sheng
+牙獸狂徒	ya shou kuang tu
+亞因	ya yin
+鴉羽弓	ya yu gong
+壓制特化型機關	ya zhi te hua xing ji guan
+彥博	yan bo
+醃篤鮮	yan du xian
+巖盾丘丘暴徒	yan dun qiu qiu bao tu
+巖盾丘丘人	yan dun qiu qiu ren
+嫣朵拉	yan duo la
+胭兒	yan er
+煙緋	yan fei
+巖峰巡歌	yan feng xun ge
+煙硌山峰	yan ge shan feng
+煙海梭巡	yan hai suo xun
+殷紅終夜	yan hong zhong ye
+煙花試玩計劃	yan hua shi wan ji hua
+煙花筒	yan hua tong
+閻迦由瑪	yan jia you ma
+巖晶蝶	yan jing die
+岩居蟹	yan ju xie
+巖牢	yan lao
+巖龍蜥	yan long xi
+湮滅	yan mie
+衍木陣列	yan mu zhen lie
+巖漂浮靈	yan piao fu ling
+巖丘丘薩滿	yan qiu qiu sa man
+岩上茶室	yan shang cha shi
+岩神	yan shen
+岩神瞳共鳴石	yan shen tong gong ming shi
+岩石的重量令人安心	yan shi de zhong liang ling ren an xin
+巖史萊姆	yan shi lai mu
+眼狩令	yan shou ling
+延塔莎	yan ta sha
+岩王帝君	yan wang di jun
+演武傳心	yan wu chuan xin
+言笑	yan xiao
+煙燻魚排	yan xun yu pai
+炎巖之頌	yan yan zhi song
+魘翼枯骸	yan yi ku hai
+焰羽谷	yan yu gu
+贗月的研究所	yan yue de yan jiu suo
+鹽之魔神	yan zhi mo shen
+巖之尋寶羅盤	yan zhi xun bao luo pan
+巖之印	yan zhi yin
+焰中不滅花枝	yan zhong bu mie hua zhi
+岩中幽谷	yan zhong you gu
+巖種子	yan zhong zi
+赝作的树脂	yan zuo de shu zhi
+贗作古典	yan zuo gu dian
+洋蔥尾巴	yang cong wei ba
+洋紅扇尾鴿	yang hong shan wei ge
+洋流	yang liu
+央陸單手劍原胚	yang lu dan shou jian yuan pei
+央陸法器原胚	yang lu fa qi yuan pei
+央陸弓原胚	yang lu gong yuan pei
+央陸雙手劍原胚	yang lu shuang shou jian yuan pei
+央陸長柄武器原胚	yang lu zhang bing wu qi yuan pei
+養育的增殖生命體	yang yu de zeng zhi sheng ming ti
+羊雜哈吉斯	yang za ha ji si
+楊軫	yang zhen
+曜	yao
+藥蝶谷	yao die gu
+瑤光灘	yao guang tan
+搖·滾·雞	yao gun ji
+搖滾團子牛奶	yao gun tuan zi niu nai
+搖撼山嶽之龍	yao han shan yue zhi long
+藥劑應對法	yao ji ying dui fa
+藥君	yao jun
+妖力	yao li
+妖狸	yao li
+瑤露	yao lu
+要求特別多的作家	yao qiu te bie duo de zuo jia
+鑰匙是易丟品	yao shi shi yi diu pin
+曜石圖騰柱	yao shi tu teng zhu
+要事優先	yao shi you xian
+腰痛的痕跡	yao tong de hen ji
+瑤瑤	yao yao
+遙遙同旅	yao yao tong lv
+邀約任務	yao yue ren wu
+餚饌之翼	yao zhuan zhi yi
+夜叉之願	ye cha zhi yuan
+葉德	ye de
+葉爾莫洛夫	ye er mo luo fu
+野伏·火附番	ye fu huo fu fan
+野伏·機巧番	ye fu ji qiao fan
+葉芙琳娜	ye fu lin na
+野伏·陣刀番	ye fu zhen dao fan
+野伏眾	ye fu zhong
+葉戈爾	ye ge er
+野菇雞肉串	ye gu ji rou chuan
+業果木	ye guo mu
+野花記憶的綠野	ye hua ji yi de lv ye
+夜魂	ye hun
+夜魂迸發	ye hun beng fa
+夜魂傳遞	ye hun chuan di
+夜魂加持	ye hun jia chi
+夜魂試煉	ye hun shi lian
+夜魂值	ye hun zhi
+耶嘉	ye jia
+夜角鴞	ye jiao xiao
+葉卡捷琳娜	ye ka jie lin na
+夜蘭	ye lan
+葉里謝耶夫	ye li xie ye fu
+葉利扎羅夫	ye li zha luo fu
+葉蓮娜	ye lian na
+野林豬	ye lin zhu
+野林豬與小魔女	ye lin zhu yu xiao mo nv
+葉洛亞	ye luo ya
+夜泊石	ye po shi
+野薔薇之章	ye qiang wei zhi zhang
+夜色明眼魚	ye se ming yan yu
+夜神	ye shen
+葉什娜	ye shen na
+夜神之國	ye shen zhi guo
+謁聖山峽	ye sheng shan xia
+夜守暖湯	ye shou nuan tang
+謁頌幽境	ye song you jing
+謁頌主	ye song zhu
+謁索雷痕	ye suo lei hen
+椰炭餅	ye tan bing
+夜梟之章	ye xiao zhi zhang
+夜巡的先聲	ye xun de xian sheng
+椰羊	ye yang
+葉隱芳名	ye yin fang ming
+業障	ye zhang
+夜之玉	ye zhi yu
+野豬公主	ye zhu gong zhu
+夜駐月停之翼	ye zhu yue ting zhi yi
+野蹤氣球	ye zong qi qiu
+毅	yi
+伊安珊	yi an shan
+伊比尼伯龍	yi bi ni bo long
+伊比尼伯龍之眼	yi bi ni bo long zhi yan
+一邊是宮殿一邊是陵闕	yi bian shi gong dian yi bian shi ling que
+伊波利特	yi bo li te
+溢彩心念	yi cai xin nian
+一場公差	yi chang gong chai
+一場預期內的謊言	yi chang yu qi nei de huang yan
+伊達	yi da
+伊達的挑戰狀	yi da de tiao zhan zhuang
+伊德里西	yi de li xi
+伊德明娜	yi de ming na
+伊迪婭	yi di ya
+異端的瓶劑	yi duan de ping ji
+伊爾基	yi er ji
+伊爾潔	yi er jie
+伊爾瑪里	yi er ma li
+伊爾明	yi er ming
+伊爾明蘇爾	yi er ming su er
+伊法	yi fa
+伊凡諾維奇	yi fan nuo wei qi
+一份通知	yi fen tong zhi
+一份預期內的計劃	yi fen yu qi nei de ji hua
+一個楓丹人的回憶	yi ge feng dan ren de hui yi
+伊格納特	yi ge na te
+伊格納托夫	yi ge na tuo fu
+熠光雲行	yi guang yun xing
+異海凝珠	yi hai ning zhu
+異海源水	yi hai yuan shui
+異海之塊	yi hai zhi kuai
+伊赫安提	yi he an ti
+遺蹟防衛者	yi ji fang wei zhe
+遺蹟機兵	yi ji ji bing
+遺蹟殲擊者	yi ji jian ji zhe
+遺蹟巨蛇	yi ji ju she
+遺蹟巨像	yi ji ju xiang
+遺蹟獵者	yi ji lie zhe
+遺蹟龍獸	yi ji long shou
+遺蹟龍獸·地巡	yi ji long shou di xun
+遺蹟龍獸·空巡	yi ji long shou kong xun
+遺蹟守衛	yi ji shou wei
+遺蹟巡弋者	yi ji xun yi zhe
+遺蹟偵察者	yi ji zhen cha zhe
+遺蹟之燭	yi ji zhi zhu
+遺蹟重機	yi ji zhong ji
+遺蹟重炮	yi ji zhong pao
+一件小事	yi jian xiao shi
+伊捷莉	yi jie li
+異界生命核	yi jie sheng ming he
+異界餘影	yi jie yu ying
+伊·卡科茨·伊齊瑪瓦夏	yi ka ke ci yi qi ma wa xia
+伊卡力	yi ka li
+伊卡尤	yi ka you
+伊凱卡	yi kai ka
+伊柯蒂	yi ke di
+伊科爾	yi ke er
+伊克娜	yi ke na
+伊庫·圖爾薩	yi ku tu er sa
+伊葵	yi kui
+伊·奎庫敘·茨博隆·庫·雷爾	yi kui ku xu ci bo long ku lei er
+伊萊爾	yi lai er
+伊·萊拉普赫·楚伊博盧	yi lai la pu he chu yi bo lu
+伊雷爾	yi lei er
+以理服人	yi li fu ren
+伊莉雅娜	yi li ya na
+伊利亞斯	yi li ya si
+伊黎耶島	yi li ye dao
+伊黎耶的野精靈	yi li ye de ye jing ling
+伊黎耶林區	yi li ye lin qu
+伊黎耶之歌	yi li ye zhi ge
+伊蓮	yi lian
+意料之外的委託	yi liao zhi wai de wei tuo
+伊琳娜	yi lin na
+遺留廟宇的祭奠所	yi liu miao yu de ji dian suo
+遺瓏埠	yi long bu
+一路順風	yi lu shun feng
+遺落的能量塊	yi luo de neng liang kuai
+伊洛克	yi luo ke
+伊馬雷	yi ma lei
+義賣與妙想	yi mai yu miao xiang
+一枚印章	yi mei yin zhang
+異夢溶媒	yi meng rong mei
+一夢治癒	yi meng zhi yu
+伊蜜	yi mi
+伊娜	yi na
+伊娜姆	yi na mu
+伊妮	yi ni
+伊涅芙	yi nie fu
+伊涅芙的工具箱	yi nie fu de gong ju xiang
+伊帕庫拉	yi pa ku la
+一捧綠野	yi peng lv ye
+異色結晶石	yi se jie jing shi
+異色球球章魚能力發生器	yi se qiu qiu zhang yu neng li fa sheng qi
+異色生物	yi se sheng wu
+溢神的猜想	yi shen de cai xiang
+溢神的論證	yi shen de lun zheng
+遺失宮殿	yi shi gong dian
+異世界行記	yi shi jie xing ji
+已逝去的末日	yi shi qu de mo ri
+遺世之路	yi shi zhi lu
+疑似寶石獨角魚	yi si bao shi du jiao yu
+伊絲黛萊	yi si dai lai
+伊斯塔露	yi si ta lu
+伊斯托利亞	yi si tuo li ya
+遺祀玉瓏	yi si yu long
+繹思振筆集	yi si zhen bi ji
+一條楓丹信息	yi tiao feng dan xin xi
+伊瓦爾	yi wa er
+遺忘之路	yi wang zhi lu
+伊維斯	yi wei si
+憶昔諸途巡歷	yi xi zhu tu xun li
+一弦	yi xian
+移霄導天真君	yi xiao dao tian zhen jun
+一心淨土	yi xin jing tu
+一葉好夢	yi ye hao meng
+伊伊馬尼	yi yi ma ni
+醫櫻	yi ying
+異域魚魚追漁行動	yi yu yu yu zhui yu xing dong
+伊約芭	yi yue ba
+意智寶珠	yi zhi bao zhu
+意志明晰的寄偶	yi zhi ming xi de ji ou
+意志破碎的殘片	yi zhi po sui de can pian
+意志巡遊的符像	yi zhi xun you de fu xiang
+異重力凝水體	yi zhong li ning shui ti
+一柱	yi zhu
+伊茲麥洛夫	yi zi mai luo fu
+伊茲梅洛	yi zi mei luo
+伊茲帕帕	yi zi pa pa
+以罪行懲戒罪人	yi zui xing cheng jie zui ren
+銀白古樹	yin bai gu shu
+音波共鳴點	yin bo gong ming dian
+引蝶之章	yin die zhi zhang
+銀閣	yin ge
+引火之源	yin huo zhi yuan
+因嘉	yin jia
+銀劍	yin jian
+因卡納克	yin ka na ke
+因愧疚而生的醫術	yin kui jiu er sheng de yi shu
+銀冷杉木	yin leng shan mu
+銀翎翦玉玄鳥	yin ling jian yu xuan niao
+隱匿的謎土	yin ni de mi tu
+因諾肯季	yin nuo ken ji
+銀瓶庭院	yin ping ting yuan
+陰燃之珠	yin ran zhi zhu
+蔭山	yin shan
+隱山猊獸	yin shan ni shou
+隱視元件	yin shi yuan jian
+隱獸鬼爪	yin shou gui zhao
+隱獸利爪	yin shou li zhua
+隱獸指爪	yin shou zhi zhao
+因提瓦特	yin ti wa te
+因薛尼	yin xue ni
+夤夜刻像	yin ye ke xiang
+吟遊者之壺	yin you zhe zhi hu
+隠玉之泉	yin yu zhi quan
+銀月之庭	yin yue zhi ting
+銀月之庭·伴月紀聞	yin yue zhi ting ban yue ji wen
+隱者王·多爾庫	yin zhe wang duo er ku
+隱眾遊園	yin zhong you yuan
+影	ying
+熒	ying
+熒草窟	ying cao ku
+應達	ying da
+影打刀鐔	ying da dao xin
+鶯兒	ying er
+應付盡付	ying fu jin fu
+熒光孢粉	ying guang bao fen
+熒光狹道	ying guang xia dao
+影幻牌面	ying huan pai mian
+應急食品	ying ji shi pin
+影狼丸	ying lang wan
+英靈的殘響	ying ling de can xiang
+盈滿之實	ying man zhi shi
+螢術士	ying shu shi
+鷹司朝秀	ying si chao xiu
+映天之章	ying tian zhi zhang
+影向祓行	ying xiang fu xing
+影像海螺	ying xiang hai luo
+鷹翔海灘	ying xiang hai tan
+影向山	ying xiang shan
+映影書寫札記	ying ying shu xie zha ji
+影域	ying yu
+影域的遺留	ying yu de yi liu
+盈月之鏡	ying yue zhi jing
+鷹之門	ying zhi men
+影中沉凝的幻滅	ying zhong chen ning de huan mie
+傭兵重劍	yong bing zhong jian
+永不停歇的修煉	yong bu ting xie de xiu lian
+永恆	yong heng
+永恆的信仰	yong heng de xin yang
+永恆綠洲	yong heng lv zhou
+湧流地	yong liu di
+湧流·霜夜靈嗣	yong liu shuang ye ling si
+永凝凍土	yong ning dong tu
+勇氣戴於心上	yong qi dai yu xin shang
+勇銳魁傑試煉戰記	yong rui kui jie shi lian zhan ji
+勇士的冠冕	yong shi de guan mian
+勇士的每一面	yong shi de mei yi mian
+勇士的期許	yong shi de qi xu
+勇士的勳章	yong shi de xun zhang
+勇士的壯行	yong shi de zhuang xing
+勇士之心	yong shi zhi xin
+永無止境的研究	yong wu zhi jing de yan jiu
+永續機芯	yong xu ji xin
+詠月使	yong yue shi
+幽閉花	you bi hua
+尤庇婭	you bi ya
+幽燈蕈	you deng xun
+有頂塔	you ding ta
+優恩花園	you en hua yuan
+尤爾瓦	you er wa
+優菲	you fei
+由風捎來的信	you feng shao lai de xin
+油封鴨腿	you feng ya tui
+尤夫騰	you fu teng
+幽浮鰩	you fu yao
+有隔閡的魂靈	you ge he de hun ling
+悠古絃音的殘章	you gu xian yin de can zhang
+悠古絃音的斷章	you gu xian yin de duan zhang
+悠古絃音的迴響	you gu xian yin de hui xiang
+悠古絃音的樂章	you gu xian yin de yue zhang
+遊光示現	you guang shi xian
+幽光星星	you guang xing xing
+幼嵴鋒龍	you ji feng long
+遊擊小隊隊長	you ji xiao dui dui zhang
+幽境危戰	you jing wei zhan
+悠久的磐巖	you jiu de pan yan
+悠可琴	you ke qin
+幽客之章	you ke zhi zhang
+優菈·勞倫斯	you la lao lun si
+優蘭尼婭湖	you lan ni ya hu
+幼狼	you lang
+有樂御簾切	you le yu lian qie
+游離者的裂甲	you li zhe de lie jia
+幽林霧道	you lin wu dao
+尤魯赫	you lu he
+尤洛	you luo
+尤洛娃	you luo wa
+優律	you lv
+幼暝視龍	you ming shi long
+幼嫩的分節樹	you nen de fen jie shu
+幼匿葉龍	you ni ye long
+尤潘基的回火	you pan ji de hui huo
+有朋自遠方來	you peng zi yuan fang lai
+幼鰭游龍	you qi you long
+遊刃由魚	you ren you yu
+幼絨翼龍	you rong yi long
+幼獅之章	you shi zhi zhang
+游水醞詩籍	you shui yun shi ji
+幽思閃念旋步舞	you si shan nian xuan bu wu
+尤斯塔奇	you si ta qi
+幽邃刻像	you sui ke xiang
+憂曇花	you tan hua
+憂曇花的花蕊	you tan hua de hua rui
+幼突角龍	you tu jiao long
+尤維爾	you wei er
+幽霧兜盔	you wu dou kui
+幽霧化形	you wu hua xing
+幽霧片甲	you wu pian jia
+遊隙靈道	you xi ling dao
+遊戲一場	you xi yi chang
+有香自西來	you xiang zi xi lai
+有香自西來·尋味北地	you xiang zi xi lai xun wei bei di
+有蟹有還	you xie you hai
+遊雪的護刃	you xue de hu ren
+遊學者	you xue zhe
+遊炎古琵鷺	you yan gu pi lu
+幼巖龍蜥	you yan long xi
+幽夜華爾茲	you ye hua er zi
+幽夜淨土	you ye jing tu
+遊醫	you yi
+有翼冰本真蕈	you yi bing ben zhen xun
+有翼草本真蕈	you yi cao ben zhen xun
+遊逸旅聞·鎏溢之章	you yi lv wen liu yi zhi zhang
+遊逸旅聞·詩匯之章	you yi lv wen shi hui zhi zhang
+遊逸旅聞·望月之章	you yi lv wen wang yue zhi zhang
+遊逸旅帳	you yi lv zhang
+幽幽大行軍	you you da xing jun
+悠悠度假村	you you du jia cun
+悠悠度假村地圖	you you du jia cun di tu
+悠悠度假村邀請函	you you du jia cun yao qing han
+悠悠海獺	you you hai ta
+悠悠徽章	you you hui zhang
+悠悠集市	you you ji shi
+悠悠律動舞力聚會	you you lv dong wu li ju hui
+悠悠慢莊園	you you man zhuang yuan
+尤約拉貓	you yue la mao
+柚子	you zi
+雨裁	yu cai
+雨的盡頭	yu de jin tou
+魚餌	yu er
+御伽木	yu ga mu
+魚鉤的物盡其用	yu gou de wu jin qi yong
+玉衡	yu heng
+毓華	yu hua
+雨化竹身	yu hua zhu shen
+玉璜古龜	yu huang gu gui
+玉璜龜	yu huang gui
+虞黃衣	yu huang yi
+獄火之蝶	yu huo zhi die
+玉剪著花	yu jian zhe hua
+玉京臺	yu jing tai
+愈療之水	yu liao zhi shui
+雨林	yu lin
+雨林沙拉	yu lin sha la
+雨奇晴好	yu qi qing hao
+羽球	yu qiu
+羽球節	yu qiu jie
+魚群大爆發	yu qun da bao fa
+魚群之家	yu qun zhi jia
+漁人吐司	yu ren tu si
+愚人者人愚之	yu ren zhe ren yu zhi
+愚人眾	yu ren zhong
+愚人眾·藏鏡仕女	yu ren zhong cang jing shi nv
+愚人眾·火之債務處理人	yu ren zhong huo zhi zhai wu chu li ren
+愚人眾特轄隊·冰雹重炮手	yu ren zhong te xia dui bing bao zhong pao shou
+愚人眾特轄隊·火刃突擊隊	yu ren zhong te xia dui huo ren tu ji dui
+愚人眾特轄隊·雷霰近衛軍	yu ren zhong te xia dui lei xian jin wei jun
+愚人眾特轄隊·療癒師	yu ren zhong te xia dui liao yu shi
+愚人眾特轄隊·榴銃手	yu ren zhong te xia dui liu chong shou
+愚人眾特轄隊·先鋒士	yu ren zhong te xia dui xian feng shi
+愚人眾特轄隊·線列軍	yu ren zhong te xia dui xian lie jun
+愚人眾特轄隊·擲彈兵	yu ren zhong te xia dui zhi dan bing
+愚人眾特轄隊·支援兵	yu ren zhong te xia dui zhi yuan bing
+愚人眾先遣隊	yu ren zhong xian qian dui
+愚人眾先遣隊·冰銃重衛士	yu ren zhong xian qian dui bing chong zhong wei shi
+愚人眾先遣隊·風拳前鋒軍	yu ren zhong xian qian dui feng quan qian feng jun
+愚人眾先遣隊·火銃遊擊兵	yu ren zhong xian qian dui huo chong you ji bing
+愚人眾先遣隊·雷錘前鋒軍	yu ren zhong xian qian dui lei chui qian feng jun
+愚人眾先遣隊·水銃重衛士	yu ren zhong xian qian dui shui chong zhong wei shi
+愚人眾先遣隊·巖使遊擊兵	yu ren zhong xian qian dui yan shi you ji bing
+魚肉	yu rou
+諭示裁定樞機	yu shi cai ding shu ji
+諭示機	yu shi ji
+諭示胎動的終焉之刻	yu shi tai dong de zhong yan zhi ke
+愚妄行宮	yu wang xing gong
+玉紋茶葉蛋	yu wen cha ye dan
+玉霞	yu xia
+魚線穩定器	yu xian wen ding qi
+魚香吐司	yu xiang tu si
+御引磐座	yu yin pan zuo
+御影爐心	yu ying lu xin
+御用在他鄉	yu yong zai ta xiang
+魚魚刨花	yu yu bao hua
+御輿千代	yu yu qian dai
+玉玉心羽鱸	yu yu xin yu lu
+魚魚詠唱派	yu yu yong chang pai
+御輿源次郎	yu yu yuan ci lang
+御輿源一郎	yu yu yuan yi lang
+逾淵地墟	yu yuan di xu
+玉璋護盾	yu zhang hu dun
+雨陣奔流之述演	yu zhen ben liu zhi shu yan
+與珍稀之鳥的短暫邂逅	yu zhen xi zhi niao de duan zan xie hou
+魚之味	yu zhi wei
+羽狀鰭翅	yu zhuang qi chi
+原初的那一位	yuan chu de na yi wei
+原初綠洲之初綻	yuan chu lv zhou zhi chu zhan
+原粹樹脂	yuan cui shu zhi
+遠黛	yuan dai
+遠方的少女之心	yuan fang de shao nv zhi xin
+遠古聖山	yuan gu sheng shan
+緣谷紫	yuan gu zi
+淵光鰭翅	yuan guang qi chi
+圓滾滾的易爆品	yuan gun gun de yi bao pin
+遠國監司	yuan guo jian si
+遠國御用	yuan guo yu yong
+原海海草	yuan hai hai cao
+遠海詩夏遊紀	yuan hai shi xia you ji
+原海水刃	yuan hai shui ren
+遠海夷地的瑚枝	yuan hai yi di de hu zhi
+遠海夷地的金枝	yuan hai yi di de jin zhi
+遠海夷地的瓊枝	yuan hai yi di de qiong zhi
+遠海夷地的玉枝	yuan hai yi di de yu zhi
+原海異種	yuan hai yi zhong
+遠航之風	yuan hang zhi feng
+圓環裝置	yuan huan zhuang zhi
+源火之聖座	yuan huo zhi sheng zuo
+原激化	yuan ji hua
+緣覺塔	yuan jue ta
+遠呂羽氏遺事	yuan lv yu shi yi shi
+遠呂羽氏尊	yuan lv yu shi zun
+原木刀	yuan mu dao
+元能構裝體	yuan neng gou zhuang ti
+元能構裝體·勘探機	yuan neng gou zhuang ti kan tan ji
+元能構裝體·力場發生器	yuan neng gou zhuang ti li chang fa sheng qi
+元能構裝體·重塑儀	yuan neng gou zhuang ti zhong su yi
+元能光束	yuan neng guang shu
+元能光錐	yuan neng guang zhui
+元能火炬	yuan neng huo ju
+元能火種	yuan neng huo zhong
+元能尖碑	yuan neng jian bei
+元能沙鍾	yuan neng sha zhong
+淵青寶珠	yuan qing bao zhu
+淵上	yuan shang
+原神	yuan shen
+源生嵌合體	yuan sheng qian he ti
+原石	yuan shi
+原始松脂	yuan shi song zhi
+原始胎海之水	yuan shi tai hai zhi shui
+淵蝕綜合徵	yuan shi zong he zheng
+元素	yuan su
+元素爆發	yuan su bao fa
+元素充能效率	yuan su chong neng xiao lv
+元素反應	yuan su fan ying
+元素方碑	yuan su fang bei
+元素共鳴	yuan su gong ming
+元素護盾	yuan su hu dun
+原素花蜜	yuan su hua mi
+元素精通	yuan su jing tong
+元素抗性	yuan su kang xing
+元素生命	yuan su sheng ming
+元素視野	yuan su shi ye
+元素骰	yuan su tou
+元素戰技	yuan su zhan ji
+遠眺之花	yuan tiao zhi hua
+淵下宮	yuan xia gong
+圓圓滾滾交叉火力	yuan yuan gun gun jiao cha huo li
+月菜	yue cai
+月蕩海	yue dang hai
+躍動節拍響應法	yue dong jie pai xiang ying fa
+約頓	yue dun
+月感電	yue gan dian
+月光聯絡你我	yue guang lian xi ni wo
+月光鰭	yue guang qi
+月光中共舞	yue guang zhong gong wu
+月光奏鳴曲	yue guang zou ming qu
+月桂	yue gui
+月海亭	yue hai ting
+玥輝	yue hui
+約霍	yue huo
+月結晶	yue jie jing
+月矩力	yue ju li
+月矩力試驗設計局	yue ju li shi yan she ji ju
+約卡	yue ka
+月蓮	yue lian
+約蓮妮	yue lian ni
+月靈	yue ling
+月流奔引	yue liu ben yin
+月籠	yue long
+月落銀	yue luo yin
+鉞矛	yue mao
+約娜	yue na
+月色鰭翅	yue se qi chi
+月神	yue shen
+越石村	yue shi cun
+越石丸	yue shi wan
+月疏	yue shu
+月髓	yue sui
+月髓之像	yue sui zhi xiang
+月童的庫藏	yue tong de ku cang
+樂團的晨光	yue tuan de chen guang
+月下的守望者	yue xia de shou wang zhe
+月下紀聞	yue xia ji wen
+月下小酌	yue xia xiao zhuo
+月引週巡之述演	yue yin zhou xun zhi shu yan
+月螢蟲	yue ying chong
+月映仙蹤	yue ying xian zong
+月諭的半步舞	yue yu de ban bu wu
+月浴淵之鑰	yue yu yuan zhi yao
+月浴之淵	yue yu zhi yuan
+躍躍律動舞力聚會	yue yue lv dong wu li ju hui
+月綻放	yue zhan fang
+月章星句	yue zhang xing ju
+月兆祝賜	yue zhao zhu ci
+月之暗面	yue zhi an mian
+月之尋寶羅盤	yue zhi xun bao luo pan
+月之印	yue zhi yin
+月中王國	yue zhong wang guo
+雲淡	yun dan
+蘊光凜狼	yun guang lin lang
+蕴光奇羊	yun guang qi yang
+蘊光刃犀	yun guang ren xi
+蘊光璇蛸	yun guang xuan shao
+蘊光月幻蝶	yun guang yue huan die
+蘊光月守宮	yun guang yue shou gong
+雲翰社	yun han she
+蘊火的幽墟	yun huo de you xu
+雲堇	yun jin
+雲來釣叟	yun lai diao sou
+雲來海	yun lai hai
+蘊熱的背殼	yun re de bei ke
+運輸局	yun shu ju
+雲先生	yun xian sheng
+雲巖裂葉	yun yan lie ye
+雲遮玉	yun zhe yu
+雲蒸奇遇記	yun zheng qi yu ji
+雜菇薈萃	za gu hui cui
+災悔	zai hui
+在迴環的寧靜中	zai hui huan de ning jing zhong
+在開滿鮮花的草地上	zai kai man xian hua de cao di shang
+在生命的寓所	zai sheng ming de yu suo
+在他们都喝醉的夜里	zai ta men dou he zui de ye li
+在他鄉	zai ta xiang
+在應許與遺忘之間	zai ying xu yu yi wang zhi jian
+栽種之法	zai zhong zhi fa
+贊迪克	zan di ke
+暫留此影	zan liu ci ying
+贊瑪蘭	zan ma lan
+暫行之策	zan xing zhi ce
+藻海的尋蹤	zao hai de xun zong
+灶神	zao shen
+棗椰	zao ye
+棗椰蜜糖	zao ye mi tang
+早柚	zao you
+澤拉沃米爾	ze la wo mi er
+澤納娜	ze na na
+澤維爾	ze wei er
+澤西切	ze xi qie
+贈予她驚喜	zeng yu ta jing xi
+炸春鮮	zha chun xian
+扎爾卡婭	zha er ka ya
+査霍爾	zha huo er
+扎卡	zha ka
+扎坎小吃攤	zha kan xiao chi tan
+詐狂	zha kuang
+扎拉	zha la
+扎列斯卡婭	zha lie si ka ya
+扎洛賓娜	zha luo bin na
+炸蘿蔔丸子	zha luo bo wan zi
+扎莫羅夫	zha mo luo fu
+炸肉排三明治	zha rou pai san ming zhi
+炸蝦豆球	zha xia dou qiu
+扎因	zha yin
+炸魚薯條	zha yu shu tiao
+摘星崖	zhai xing ya
+綻放	zhan fang
+戰歌吟唱時	zhan ge yin chang shi
+戰狂	zhan kuang
+戰狂的骨杯	zhan kuang de gu bei
+戰狂的鬼面	zhan kuang de gui mian
+戰狂的翎羽	zhan kuang de ling yu
+戰狂的薔薇	zhan kuang de qiang wei
+戰狂的時計	zhan kuang de shi ji
+沾露蝦仁	zhan lu xia ren
+戰士的鐵哨	zhan shi de tie shao
+譫妄聖主的容光	zhan wang sheng zhu de rong guang
+譫妄聖主的神面	zhan wang sheng zhu de shen mian
+譫妄聖主的朽敗	zhan wang sheng zhu de xiu bai
+譫妄聖主的餘哀	zhan wang sheng zhu de yu ai
+長杓之章	zhang biao zhi zhang
+長鬢虎	zhang bin hu
+長鬢虎羅闍	zhang bin hu luo du
+長柄武器	zhang bing wu qi
+長耳強襲者	zhang er qiang xi zhe
+長頸角犀	zhang jing jiao xi
+長順	zhang shun
+瘴雨蠻煙	zhang yu man yan
+召喚王大獎賽	zhao huan wang da jiang sai
+朝露之時	zhao lu zhi shi
+朝氣盒飯	zhao qi he fan
+肇始之鄉	zhao shi zhi xiang
+趙鐵牛	zhao tie niu
+昭武翎羽	zhao wu ling yu
+昭心	zhao xin
+兆載永劫龍獸	zhao zai yong jie long shou
+啁哳之沙	zhao zha zhi sha
+爪爪土豆餅	zhao zhao tu dou bing
+哲伯萊勒	zhe bo lai lei
+折光的胚芽	zhe guang de pei ya
+折箭覓蹤	zhe jian mi zong
+折脛谷	zhe jing gu
+哲列茲諾夫	zhe lie zi nuo fu
+哲平	zhe ping
+真	zhen
+偵察騎士	zhen cha qi shi
+偵察騎士烤肉	zhen cha qi shi kao rou
+陣代屋敷	zhen dai wu fu
+真·風神雜燴菜	zhen feng shen za hui cai
+真葛廢都	zhen ge fei dou
+珍貴的寶箱	zhen gui de bao xiang
+鴆棘魚	zhen ji yu
+真劍鬥蟲大鬼王	zhen jian dou chong da gui wang
+振晶的複核實驗	zhen jing de fu he shi yan
+振晶的研究	zhen jing de yan jiu
+震雷連山密宮	zhen lei lian shan mi gong
+陣列推想大作戰	zhen lie tui xiang da zuo zhan
+鎮靈	zhen ling
+鎮靈監牢	zhen ling jian lao
+鎮靈神龕	zhen ling shen kan
+鎮靈之枝	zhen ling zhi zhi
+甄強	zhen qiang
+鎮山之釘	zhen shan zhi ding
+真實之月	zhen shi zhi yue
+鎮守之森	zhen shou zhi sen
+真田	zhen tian
+真味茶泡飯	zhen wei cha pao fan
+振袖秋風問紅葉	zhen xiu qiu feng wen hong ye
+珍餚霞蹤	zhen yao xia zong
+枕玉	zhen yu
+真語秘匣	zhen yu mi xia
+珍珠翡翠白玉湯	zhen zhu fei cui bai yu tang
+證城	zheng cheng
+蒸發	zheng fa
+正法矩書	zheng fa ju shu
+正機之神	zheng ji zhi shen
+整理後的筆記	zheng li hou de bi ji
+蒸汽鳥報	zheng qi niao bao
+蒸汽鳥報社	zheng qi niao bao she
+證誓之明瞳	zheng shi zhi ming tong
+征討領域	zheng tao ling yu
+征討之花	zheng tao zhi hua
+證悟木	zheng wu mu
+正義	zheng yi
+征戰勇者淬鍊之界	zheng zhan yong zhe cui lian zhi jie
+知比山	zhi bi shan
+志村勘兵衛	zhi cun kan bing wei
+志村屋	zhi cun wu
+執燈人	zhi deng ren
+執燈人誓言	zhi deng ren shi yan
+至冬	zhi dong
+至冬堡	zhi dong bao
+至冬宮	zhi dong gong
+至冬宮的來信	zhi dong gong de lai xin
+至冬國通史	zhi dong guo tong shi
+至冬皇家軌道運輸局	zhi dong huang jia gui dao yun shu ju
+至冬皇家能源協會	zhi dong huang jia neng yuan xie hui
+至冬串燒	zhi dong kao chuan
+志華	zhi hua
+智慧	zhi hui
+指揮的禮帽	zhi hui de li mao
+智慧宮	zhi hui gong
+智慧之神	zhi hui zhi shen
+智慧主之章	zhi hui zhu zhi zhang
+直江久政	zhi jiang jiu zheng
+織金紅綢	zhi jin hong chou
+支離輪光	zhi li lun guang
+支離武備所	zhi li wu bei suo
+執律庭	zhi lv ting
+稚嫩的尖齒	zhi nen de jian chi
+智巧靈蕈大競逐	zhi qiao ling xun da jing zhu
+植絨草	zhi rong cao
+芷若	zhi ruo
+至少魚知道	zhi shao yu zhi dao
+只是一次朝會	zhi shi yi ci zhao hui
+織識者的傾醉	zhi shi zhe de qing zui
+智識之冕	zhi shi zhi mian
+智樹	zhi shu
+致水神	zhi shui shen
+執望三千里	zhi wang san qian li
+執行官	zhi xing guan
+秩序水果團	zhi xu shui guo tuan
+志璇	zhi xuan
+志遙	zhi yao
+紙映成戲	zhi ying cheng xi
+紙影尋餚	zhi ying xun yao
+支援牌	zhi yuan pai
+織月者的曙色	zhi yue zhe de shu se
+智中之寶·新計劃	zhi zhong zhi bao xin ji hua
+致自由之風	zhi zi you zhi feng
+終北禱歌集	zhong bei dao ge ji
+終北的夜行詩	zhong bei de ye xing shi
+終北遺嗣的哀榮	zhong bei yi si de ai rong
+終北遺嗣的禱獻	zhong bei yi si de dao xian
+終北遺嗣的煌熠	zhong bei yi si de huang yi
+終北遺嗣的迷頑	zhong bei yi si de mi wan
+中度冰寒	zhong du bing han
+柊弘嗣	zhong hong si
+重擊	zhong ji
+重甲護盾	zhong jia hu dun
+重甲蟹	zhong jia xie
+鍾劍	zhong jian
+鍾離	zhong li
+鍾離先生	zhong li xian sheng
+終末番	zhong mo fan
+終末嗟嘆之詩	zhong mo jie tan zhi shi
+終末綠洲的守望者	zhong mo lv zhou de shou wang zhe
+終幕的時計	zhong mu de shi ji
+柊千里	zhong qian li
+重拳出撃鴨	zhong quan chu ji ya
+重熔片劑	zhong rong pian ji
+柊慎介	zhong shen jie
+終天的閉幕曲	zhong tian de bi mu qu
+中西	zhong xi
+仲夏庭園	zhong xia ting yuan
+眾巖之裡	zhong yan zhi li
+重巖之意	zhong yan zhi yi
+中央實驗室遺址	zhong yang shi yan shi yi zhi
+中野	zhong ye
+眾葉覺蕊	zhong ye jue rui
+終夜長塋	zhong ye zhang ying
+終有獨行之日	zhong you du xing zhi ri
+中原雜碎	zhong yuan za sui
+終至破曉	zhong zhi po xiao
+種子鏡	zhong zi jing
+重佐	zhong zuo
+周本	zhou ben
+週期訓演	zhou qi xun yan
+周遊百寶	zhou you bai bao
+周遊壺靈	zhou you hu ling
+主板調試問題集	zhu ban tiao shi wen ti ji
+築巢的增殖生命體	zhu chao de zeng zhi sheng ming ti
+朱赤引火幽蝶	zhu chi yin huo you die
+珠鈿舫	zhu dian fang
+柱殿中央區	zhu dian zhong yang qu
+諸國遊記	zhu guo you ji
+逐花棋	zhu hua qi
+朱喙鵜鶘	zhu hui ti hu
+祝祭廳	zhu ji ting
+竹節	zhu jie
+諸景巡禮	zhu jing xun li
+鑄境研煉·無量疾戰	zhu jing yan lian wu liang ji zhan
+逐浪野	zhu lang ye
+朱老闆	zhu lao ban
+朱莉	zhu li
+主母	zhu mu
+朱南	zhu nan
+燭傘蘑菇	zhu san mo gu
+鑄砂勇士·叩問人	zhu sha yong shi kou wen ren
+鑄砂勇士·碎盾者	zhu sha yong shi sui dun zhe
+鑄砂勇士·投矛手	zhu sha yong shi tou mao shou
+祝聖交響樂	zhu sheng jiao xiang yue
+祝聖精華	zhu sheng jing hua
+祝聖秘境	zhu sheng mi jing
+祝聖油膏	zhu sheng you gao
+逐響擂臺	zhu xiang lei tai
+逐影獵人	zhu ying lie ren
+逐影庭	zhu ying ting
+茱萸	zhu yu
+朱羽古團雀	zhu yu gu tuan que
+逐月符	zhu yue fu
+逐月佳話	zhu yue jia hua
+逐月節	zhu yue jie
+築雲	zhu yun
+竺子	zhu zi
+轉行總是令人焦慮	zhuan hang zong shi ling ren jiao lv
+轉盤特調	zhuan pan te diao
+轉轉特調	zhuan zhuan te diao
+轉轉悠悠獸	zhuan zhuan you you shou
+裝備牌	zhuang bei pai
+莊園烤鬆餅	zhuang yuan kao song bing
+綴花之翎	zhui hua zhi ling
+追溯求真	zhui su qiu zhen
+追想練行	zhui xiang lian xing
+追想練行·豪鬥篇	zhui xiang lian xing hao dou pian
+追想練行·烈趣篇	zhui xiang lian xing lie qu pian
+墜星山谷	zhui xing shan gu
+追憶之風	zhui yi zhi feng
+追憶之注連	zhui yi zhi zhu lian
+捉蟲小隊最後出擊	zhuo chong xiao dui zui hou chu ji
+斫鋒之刃	zhuo feng zhi ren
+卓佳娜	zhuo jia na
+攫金鴉印	zhuo jin ya yin
+卓里克·謝斯特寧	zhuo li ke xie si te ning
+灼燃的燧原礦	zhuo ran de sui yuan kuang
+濁水的一滴	zhuo shui de yi di
+濁水的一掬	zhuo shui de yi ju
+濁水粉碎幻靈	zhuo shui fen sui huan ling
+濁水幻靈	zhuo shui huan ling
+濁水幻靈剋星	zhuo shui huan ling ke xing
+濁水噴吐幻靈	zhuo shui pen tu huan ling
+卓新	zhuo xin
+灼烜·霜夜靈嗣	zhuo xuan shuang ye ling si
+卓也	zhuo ye
+茁壯菌核	zhuo zhuang jun he
+灼灼彩菊	zhuo zhuo cai ju
+茲白	zi bai
+子彈藤壺	zi dan teng hu
+自動艦炮	zi dong jian pao
+紫金漁鷗	zi jin yu ou
+紫晶塊	zi jing kuai
+茲梅伊	zi mei yi
+茲梅伊娜	zi mei yi na
+自謎域歸	zi mi yu gui
+茲納緬斯基	zi na mian si ji
+自然哲學學院	zi ran zhe xue xue yuan
+子探測單元	zi tan ce dan yuan
+自體自身之塔	zi ti zi shen zhi ta
+紫微	zi wei
+茲沃妮	zi wo ni
+自由	zi you
+自有方圓	zi you fang yuan
+紫苑雲霓	zi yuan yun ni
+自在松石	zi zai song shi
+自在松石斷片	zi zai song shi duan pian
+自在松石塊	zi zai song shi kuai
+自在松石碎屑	zi zai song shi sui xie
+總得喝一杯	zong dei he yi bei
+棕鹿	zong lu
+縱聲歡唱	zong sheng huan chang
+宗室長劍	zong shi chang jian
+宗室大劍	zong shi da jian
+宗室獵槍	zong shi lie qiang
+宗室秘法錄	zong shi mi fa lu
+宗室面具	zong shi mian ju
+宗室時計	zong shi shi ji
+宗室銀甕	zong shi yin weng
+宗室長弓	zong shi zhang gong
+宗室之花	zong shi zhi hua
+宗室之翎	zong shi zhi ling
+總務司	zong wu si
+綜像勘錄儀	zong xiang kan lu yi
+總站大廳	zong zhan da ting
+走馬斬群魔	zou ma zhan qun mo
+走失的創意	zou shi de chuang yi
+祖拜爾劇場	zu bai er ju chang
+祖爾宛	zu er wan
+阻勒隘	zu lei ai
+祖莉亞·德斯特雷	zu li ya de si te lei
+祖潘科	zu pan ke
+祖遺廟宇	zu yi miao yu
+最初的大魔術	zui chu de da mo shu
+罪惡·非必要處理型	zui e fei bi yao chu li xing
+最高審判官	zui gao shen pan guan
+醉漢峽	zui han xia
+最後的審判	zui hou de shen pan
+最後的特諾奇茲托克人	zui hou de te nuo qi zi tuo ke ren
+最後的問題	zui hou de wen ti
+罪禍的終末	zui huo de zhong mo
+罪人	zui ren
+罪人舞步旋	zui ren wu bu xuan
+最勝紫金斷片	zui sheng zi jin duan pian
+最勝紫金碎屑	zui sheng zi jin sui xie
+最勝紫晶	zui sheng zi jing
+最勝紫晶塊	zui sheng zi jing kuai
+最終遠射瞄準線	zui zhong yuan she miao zhun xian
+佐洛托娃	zuo luo tuo wa
+佐藤	zuo teng
+佐西摩斯	zuo xi mo si
+佐婭·雪奈茨芙娜	zuo ya xue nai ci fu na
+左右加	zuo you jia
+佐佐木	zuo zuo mu
