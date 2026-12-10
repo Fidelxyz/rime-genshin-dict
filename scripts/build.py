@@ -17,8 +17,14 @@ POLYPHONE_CHARACTERS_PATH = PROJECT_DIRECTORY / "data" / "polyphone_characters.t
 POLYPHONE_PHRASES_PATH = PROJECT_DIRECTORY / "data" / "polyphone_phrases.tsv"
 OUTPUT_DIRECTORY = PROJECT_DIRECTORY / "dicts"
 
-HAN_OR_LATIN_RUN_PATTERN = regex.compile(r"(\p{Han}+)|([A-Za-z]+)")
-CHINESE_TEXT_PATTERN = regex.compile(r"[\p{Han}A-Za-z·]+")
+# The dataset uses 〇 as a placeholder rather than as the numeral, so texts containing it have no reading.
+HAN_CHARACTER_CLASS = r"[\p{Han}--\u3007]"
+HAN_OR_LATIN_RUN_PATTERN = regex.compile(
+    rf"({HAN_CHARACTER_CLASS}+)|([A-Za-z]+)", regex.VERSION1
+)
+CHINESE_TEXT_PATTERN = regex.compile(
+    rf"[{HAN_CHARACTER_CLASS}A-Za-z·]+", regex.VERSION1
+)
 ENGLISH_TEXT_PATTERN = regex.compile(r"[A-Za-z '-]+")
 TONELESS_SYLLABLE_PATTERN = regex.compile(r"[a-z]+")
 TONE_NUMBER_BY_COMBINING_MARK = {"\u0304": 1, "\u0301": 2, "\u030c": 3, "\u0300": 4}
