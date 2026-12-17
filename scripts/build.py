@@ -52,6 +52,7 @@ class Word(TypedDict):
     zhCN: NotRequired[str]
     zhTW: NotRequired[str]
     pinyins: NotRequired[list[PinyinOverride]]
+    tags: NotRequired[list[str]]
 
 
 type PolyphoneReading = tuple[str, str]
@@ -276,11 +277,16 @@ def add_chinese_entries(
 def add_english_entry(
     dictionaries: dict[str, set[DictionaryEntry]], word: Word, errors: list[str]
 ) -> None:
-    code = regex.sub(r"[^A-Za-z]", "", strip_diacritics(word["en"]))
-    if not code:
-        errors.append(f"{word['id']}: cannot encode en {word['en']!r}")
-        return
-    dictionaries["genshin_en"].add((word["en"], code))
+    """Add the English text and, for a main character, each of its space-separated names."""
+    texts = [word["en"]]
+    if "character-main" in word.get("tags", []):
+        texts.extend(word["en"].split())
+    for text in texts:
+        code = regex.sub(r"[^A-Za-z]", "", strip_diacritics(text))
+        if not code:
+            errors.append(f"{word['id']}: cannot encode en {text!r}")
+            continue
+        dictionaries["genshin_en"].add((text, code))
 
 
 def is_chinese_text(text: str | None) -> TypeIs[str]:
