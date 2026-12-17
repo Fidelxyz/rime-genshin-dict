@@ -5,7 +5,7 @@
 # Generated from https://github.com/xicri/genshin-langdata
 ---
 name: genshin_zh_cn_tone
-version: "2026-10-26"
+version: "2026-12-14"
 sort: by_weight
 ...
 
@@ -30,6 +30,7 @@ sort: by_weight
 阿尔帕	ā ěr pà
 阿尔秋姆	ā ěr qiū mǔ
 阿尔托	ā ěr tuō
+阿尔维斯	ā ěr wéi sī
 阿尔沃	ā ěr wò
 阿尔希普	ā ěr xī pǔ
 阿尔谢尼	ā ěr xiè ní
@@ -249,6 +250,7 @@ sort: by_weight
 昂吉安妮	áng jí ān nī
 奥比奇	ào bǐ qí
 奥伯龙	ào bó lóng
+奥布勒诺	ào bù lè nuò
 奥藏山	ào cáng shān
 奥黛塔	ào dài tǎ
 奥多夫	ào duō fū
@@ -278,6 +280,7 @@ sort: by_weight
 奥赛尔	ào sài ěr
 奥什卡里	ào shí kǎ lǐ
 奥特	ào tè
+奥特温	ào tè wēn
 奥维先尼科夫	ào wéi xiān ní kē fū
 奥乌兹	ào wū zī
 奥茜珀娃	ào xī pò wá
@@ -436,6 +439,7 @@ sort: by_weight
 悖理	bèi lǐ
 贝莲	bèi lián
 被怜爱的少女	bèi lián ài de shào nǚ
+贝洛沃迪港	bèi luò wò dí gǎng
 贝洛泽塞	bèi luò zé sài
 贝妮蒂	bèi nī dì
 贝努	bèi nǔ
@@ -490,7 +494,9 @@ sort: by_weight
 冰宫密令	bīng gōng mì lìng
 冰钩钩果汁	bīng gōu gōu guǒ zhī
 冰箭丘丘人	bīng jiàn qiū qiū rén
+冰结镜映体	bīng jié jìng yìng tǐ
 冰晶蝶	bīng jīng dié
+冰龙	bīng lóng
 冰漂浮灵	bīng piāo fú líng
 冰魄虫	bīng pò chóng
 冰丘丘萨满	bīng qiū qiū sà mǎn
@@ -505,7 +511,9 @@ sort: by_weight
 冰雪迷宫探行推演	bīng xuě mí gōng tàn xíng tuī yǎn
 冰萤	bīng yíng
 冰萤术士	bīng yíng shù shì
+冰映之镜宫	bīng yìng zhī jìng gōng
 冰之女皇	bīng zhī nǚ huáng
+冰之寻宝罗盘	bīng zhī xún bǎo luó pán
 并生嵌合胞	bìng shēng qiàn hé bāo
 波爱修斯	bō ài xiū sī
 波波拉诺	bō bō lā nuò
@@ -560,6 +568,7 @@ sort: by_weight
 布尔采夫	bù ěr cǎi fū
 布法蒂公馆	bù fǎ dì gōng guǎn
 布基纳	bù jī nà
+不可使一切江河干涸	bù kě shǐ yī qiè jiāng hé gān hé
 布兰琪	bù lán qí
 布雷克	bù léi kè
 布列松	bù liè sōng
@@ -758,6 +767,7 @@ sort: by_weight
 驰岚·霜夜灵嗣	chí lán shuāng yè líng sì
 驰轮车	chí lún chē
 池田总四郎	chí tián zǒng sì láng
+驰援战域	chí yuán zhàn yù
 池中宅邸	chí zhōng zhái dǐ
 翅膀折断的猎鹰	chì bǎng zhé duàn de liè yīng
 赤腹兰鸻	chì fù lán héng
@@ -820,6 +830,7 @@ sort: by_weight
 楚仪	chǔ yí
 楚瑜商行	chǔ yú shāng háng
 触不可及的恋人	chù bù kě jí de liàn rén
+穿越星贯之谷	chuān yuè xīng guàn zhī gǔ
 穿越烟帷与暗林	chuān yuè yān wéi yǔ àn lín
 传说任务	chuán shuō rèn wù
 传说中的天蛇船	chuán shuō zhōng de tiān shé chuán
@@ -841,6 +852,7 @@ sort: by_weight
 纯水精灵	chún shuǐ jīng líng
 纯水流华	chún shuǐ liú huá
 纯水骑士	chún shuǐ qí shì
+慈皑圣原	cí ái shèng yuán
 慈水怒涛之翼	cí shuǐ nù tāo zhī yì
 茨韦特科夫	cí wéi tè kē fū
 慈心	cí xīn
@@ -992,6 +1004,7 @@ sort: by_weight
 德克斯特	dé kè sī tè
 德拉萝诗	dé lā luó shī
 德肋庇革劳诺之箭	dé lē bì gé láo nuò zhī jiàn
+德罗金	dé luó jīn
 德罗兹多娃	dé luó zī duō wá
 德洛菲娅	dé luò fēi yà
 德米安	dé mǐ ān
@@ -1170,6 +1183,7 @@ sort: by_weight
 厄瑞玻斯	è ruì bō sī
 厄瑞玻斯的秘密	è ruì bō sī de mì mì
 厄舍	è shě
+厄生古树種	è shēng gǔ shù zhǒng
 厄水之祸	è shuǐ zhī huò
 恶王丸	è wáng wán
 鳄型涡流聚引原理鳄式外甲海战用重型舰炮式娱乐水球发射炮	è xíng wō liú jù yǐn yuán lǐ è shì wài jiǎ hǎi zhàn yòng zhòng xíng jiàn pào shì yú lè shuǐ qiú fā shè pào
@@ -1388,6 +1402,7 @@ sort: by_weight
 弗拉德	fú lā dé
 弗拉戈夫	fú lā gē fū
 弗莱琪	fú lái qí
+芙蕾德莉卡·古恩希尔德	fú lěi dé lì kǎ gǔ ēn xī ěr dé
 芙蕾尔	fú lěi ěr
 芙里达	fú lǐ dá
 弗里曼	fú lǐ màn
@@ -1427,6 +1442,7 @@ sort: by_weight
 腐殖之剑	fǔ zhí zhī jiàn
 腐殖之牙	fǔ zhí zhī yá
 复地重天	fù dì chóng tiān
+覆干尘与雪	fù gàn chén yǔ xuě
 富贵登门	fù guì dēng mén
 复刻	fù kè
 复律官	fù lǜ guān
@@ -1490,10 +1506,12 @@ sort: by_weight
 歌裴莉娅	gē péi lì yà
 歌裴莉娅的葬送	gē péi lì yà de zàng sòng
 歌仙之章	gē xiān zhī zhāng
+格拉诺夫	gé lā nuò fū
 格兰菲狄	gé lán fēi dí
 格里戈里	gé lǐ gē lǐ
 格里克	gé lǐ kè
 格列布	gé liè bù
+格林	gé lín
 格鲁波夫	gé lǔ bō fū
 格鲁波夫黑列巴	gé lǔ bō fū hēi liè bā
 葛罗丽	gé luó lì
@@ -1516,6 +1534,7 @@ sort: by_weight
 公爵	gōng jué
 龚妙	gōng miào
 攻守兼备	gōng shǒu jiān bèi
+宫廷烤鱼	gōng tíng kǎo yú
 公义的酬报	gōng yì de chóu bào
 攻逐飨会	gōng zhú xiǎng huì
 公子	gōng zǐ
@@ -1554,8 +1573,10 @@ sort: by_weight
 古拉卜	gǔ lā bǔ
 古老的颜色	gǔ lǎo de yán sè
 古老的自鸣音乐盒	gǔ lǎo de zì míng yīn yuè hé
+古老妖精之城	gǔ lǎo yāo jīng zhī chéng
 古雷试炼场	gǔ léi shì liàn chǎng
 古列维科夫	gǔ liè wéi kē fū
+古鳞者空窟	gǔ lín zhě kōng kū
 古卢霍夫	gǔ lú huò fū
 古洛韦	gǔ luò wéi
 古名	gǔ míng
@@ -1688,6 +1709,7 @@ sort: by_weight
 寒锋铁器	hán fēng tiě qì
 寒霜	hán shuāng
 寒天之钉	hán tiān zhī dīng
+寒息	hán xī
 寒鸦的系谱	hán yā de xì pǔ
 撼地者	hàn dì zhě
 汉娜洛蕾	hàn nà luò lěi
@@ -1724,6 +1746,7 @@ sort: by_weight
 赫尔曼	hè ěr màn
 鹤观	hè guān
 鹤径折旋之所	hè jìng zhé xuán zhī suǒ
+赫雷诺夫	hè léi nuò fū
 赫里沙夫	hè lǐ shā fū
 赫鲁塔廖夫	hè lǔ tǎ liào fū
 赫曼努比斯	hè màn nǔ bǐ sī
@@ -1868,6 +1891,7 @@ sort: by_weight
 淮安	huái ān
 怀宝应自珍	huái bǎo yìng zì zhēn
 怀尔德	huái ěr dé
+坏灭肇始之时	huài miè zhào shǐ zhī shí
 欢呼激流	huān hū jī liú
 欢聚总在寻觅后	huān jù zǒng zài xún mì hòu
 欢腾浮岛	huān téng fú dǎo
@@ -1917,6 +1941,7 @@ sort: by_weight
 荒野狂狩士	huāng yě kuáng shòu shì
 荒野幽徒	huāng yě yōu tú
 荒坠的圣迹	huāng zhuì de shèng jì
+皇家轨道运输局	huáng jiā guǐ dào yùn shū jú
 皇家軍事學院	huáng jiā jūn shì xué yuàn
 黄金剧团	huáng jīn jù tuán
 黄金流星	huáng jīn liú xīng
@@ -2035,6 +2060,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 机关正齿轮	jī guān zhèng chǐ lún
 激化	jī huà
 激活器件	jī huó qì jiàn
+基捷鸡	jī jié jī
 基里亚	jī lǐ yà
 激烈的开端理论	jī liè de kāi duān lǐ lùn
 激流精油	jī liú jīng yóu
@@ -2102,6 +2128,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 祭水之仪	jì shuǐ zhī yí
 寄想者剧场	jì xiǎng zhě jù chǎng
 纪行	jì xíng
+寄自彼岸的昨日	jì zì bǐ àn de zuó rì
 加奥凯	jiā ào kǎi
 加尔恰	jiā ěr qià
 加尔恰的赞歌	jiā ěr qià de zàn gē
@@ -2152,6 +2179,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 箭术示范	jiàn shù shì fàn
 健忘大王历险记	jiàn wàng dà wáng lì xiǎn jì
 键纹	jiàn wén
+僭续试炼	jiàn xù shì liàn
 剑鱼二番队	jiàn yú èr fān duì
 建造特化型机关	jiàn zào tè huà xíng jī guān
 鉴真人	jiàn zhēn rén
@@ -2218,6 +2246,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 金蕨	jīn jué
 金狼之章	jīn láng zhī zhāng
 金流监督	jīn liú jiān dū
+金律铸影	jīn lǜ zhù yǐng
 金礞·霜夜灵嗣	jīn méng shuāng yè líng sì
 金目乘黄月驹	jīn mù chéng huáng yuè jū
 津年科	jīn nián kē
@@ -2270,6 +2299,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 鲸井椛	jīng jǐng huā
 鲸井小弟	jīng jǐng xiǎo dì
 晶矿虫	jīng kuàng chóng
+晶矿精炼厂	jīng kuàng jīng liàn chǎng
 惊雷精油	jīng léi jīng yóu
 精炼材料	jīng liàn cái liào
 精炼等阶	jīng liàn děng jiē
@@ -2277,6 +2307,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 精密型月矩力冲鸭模具	jīng mì xíng yuè jǔ lì chōng yā mú jù
 晶凝之华	jīng níng zhī huá
 精石铜城	jīng shí tóng chéng
+晶树溶洞	jīng shù róng dòng
 鲸天之章	jīng tiān zhī zhāng
 精通秘境	jīng tōng mì jìng
 精通移涌	jīng tōng yí yǒng
@@ -2297,6 +2328,9 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 净炼火之章	jìng liàn huǒ zhī zhāng
 净琉璃工坊	jìng liú lí gōng fāng
 静谧之曲	jìng mì zhī qǔ
+镜面外的廊道	jìng miàn wài de láng dào
+镜面外的弃墟	jìng miàn wài de qì xū
+镜面外的厅堂	jìng miàn wài de tīng táng
 净善宫	jìng shàn gōng
 靖世九柱	jìng shì jiǔ zhù
 静水流涌之辉	jìng shuǐ liú yǒng zhī huī
@@ -2314,6 +2348,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 久利须	jiǔ lì xū
 久利由卖	jiǔ lì yóu mài
 久吕由命	jiǔ lǚ yóu mìng
+酒瓶里乌云	jiǔ píng lǐ wū yún
 久岐忍	jiǔ qí rěn
 九十九物	jiǔ shí jiǔ wù
 九条镰治	jiǔ tiáo lián zhì
@@ -2324,6 +2359,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 酒渍船帽	jiǔ zì chuán mào
 旧都梦夜奇谭	jiù dū mèng yè qí tán
 旧贵族	jiù guì zú
+旧基捷城	jiù jī jié chéng
 救苦渡厄真君	jiù kǔ dù è zhēn jūn
 旧日的统律之心	jiù rì de tǒng lǜ zhī xīn
 旧日之海	jiù rì zhī hǎi
@@ -2481,6 +2517,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 颗粒果	kē lì guǒ
 科罗德	kē luó dé
 科洛德纳娅	kē luò dé nà yà
+科洛夫	kē luò fū
 科洛列夫茨基剧院	kē luò liè fū cí jī jù yuàn
 科米娜	kē mǐ nà
 科莫奎	kē mò kuí
@@ -2490,6 +2527,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 柯奇妲	kē qí dá
 柯莎	kē shā
 柯莎玛	kē shā mǎ
+科什金	kē shí jīn
 科斯特利茨基	kē sī tè lì cí jī
 柯娅	kē yà
 科研的动力	kē yán de dòng lì
@@ -2519,6 +2557,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 刻晴	kè qíng
 克什尼克的炉心	kè shí ní kè de lú xīn
 克什尼克晶矿	kè shí ní kè jīng kuàng
+克什尼克矿区	kè shí ní kè kuàng qū
 克什尼克之炬	kè shí ní kè zhī jù
 克维库	kè wéi kù
 克谢尼娅	kè xiè ní yà
@@ -2583,6 +2622,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 狂猎	kuáng liè
 狂蔓隙境原体	kuáng màn xì jìng yuán tǐ
 狂人的约束	kuáng rén de yuē shù
+矿底的阴影浮流之地	kuàng dǐ de yīn yǐng fú liú zhī dì
 葵	kuí
 葵可	kuí kě
 葵娅乌赫奎扎尔	kuí yà wū hè kuí zhā ěr
@@ -2696,6 +2736,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 浪浪湾	làng làng wān
 浪沫羽鳃	làng mò yǔ sāi
 浪沫之章	làng mò zhī zhāng
+浪涛锚定者	làng tāo máo dìng zhě
 浪影阔剑	làng yǐng kuò jiàn
 牢固的箭簇	láo gù de jiàn cù
 劳伦斯	láo lún sī
@@ -2849,6 +2890,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 利文斯通博士	lì wén sī tōng bó shì
 利文斯通博士的货运请求	lì wén sī tōng bó shì de huò yùn qǐng qiú
 莉伊妲	lì yī dá
+厉影定格录	lì yǐng dìng gé lù
 历战的箭簇	lì zhàn de jiàn cù
 力争上游	lì zhēng shàng yóu
 莲花酥	lián huā sū
@@ -2895,6 +2937,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 林场雪原	lín chǎng xuě yuán
 林德曼	lín dé màn
 琳的苦恼	lín de kǔ nǎo
+鳞光咏叹调	lín guāng yǒng tàn diào
 林间低语	lín jiān dī yǔ
 林居狂语期	lín jū kuáng yǔ qī
 琳琅	lín láng
@@ -2941,7 +2984,9 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 零落丘墟	líng luò qiū xū
 灵濛山	líng méng shān
 灵濛山夜话	líng méng shān yè huà
+灵生分蘖节	líng shēng fēn niè jié
 灵生空根	líng shēng kōng gēn
+灵生盘枝心	líng shēng pán zhī xīn
 零时召唤	líng shí zhào huàn
 灵枢庭	líng shū tíng
 灵芯	líng xīn
@@ -3028,6 +3073,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 龙龙寻宝	lóng lóng xún bǎo
 龙蛇藏归辑录	lóng shé cáng guī jí lù
 龙蛇洞宫试炼记	lóng shé dòng gōng shì liàn jì
+笼兽困斗	lóng shòu kùn dòu
 龙嗣伪鳍	lóng sì wěi qí
 龙王	lóng wáng
 龙王之冕	lóng wáng zhī miǎn
@@ -3123,6 +3169,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 绿洲花园的恩惠	lǜ zhōu huā yuán de ēn huì
 绿洲花园的真谛	lǜ zhōu huā yuán de zhēn dì
 绿洲花园的追忆	lǜ zhōu huā yuán de zhuī yì
+绿洲旁的美丽假日	lǜ zhōu páng de měi lì jià rì
 绿洲之心	lǜ zhōu zhī xīn
 掠草行动	lüè cǎo xíng dòng
 掠食性增殖生命体	lüè shí xìng zēng zhí shēng mìng tǐ
@@ -3463,6 +3510,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 抹金折戟	mǒ jīn zhé jǐ
 莫	mò
 莫德斯特	mò dé sī tè
+莫尔斯果酿	mò ěr sī guǒ niàng
 莫尔泰区	mò ěr tài qū
 末光之剑	mò guāng zhī jiàn
 莫基	mò jī
@@ -3597,6 +3645,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 啮合齿轮	niè hé chǐ lún
 涅克拉索夫	niè kè lā suǒ fū
 涅兰	niè lán
+涅姆卡	niè mǔ kǎ
 涅日达诺夫	niè rì dá nuò fū
 涅斯捷洛娃	niè sī jié luò wá
 涅韦多姆斯卡娅	niè wéi duō mǔ sī kǎ yà
@@ -3609,6 +3658,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 凝露镇	níng lù zhèn
 宁宁	níng níng
 宁希姬娅	níng xī jī yà
+凝雪沉心	níng xuě chén xīn
 凝云鳞甲	níng yún lín jiǎ
 牛奶	niú nǎi
 扭曲的枯枝	niǔ qū de kū zhī
@@ -3624,6 +3674,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 挪德卡莱	nuó dé kǎ lái
 挪德卡莱热狗	nuó dé kǎ lái rè gǒu
 诺艾尔	nuò ài ěr
+诺迦法	nuò jiā fǎ
 诺玛	nuò mǎ
 诺奇特	nuò qí tè
 诺思托伊区	nuò sī tuō yī qū
@@ -3735,6 +3786,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 破魔之弓	pò mó zhī gōng
 破破岛	pò pò dǎo
 破缺棱晶	pò quē léng jīng
+破碎的稳定锚	pò suì de wěn dìng máo
 破碎旧录之规复	pò suì jiù lù zhī guī fù
 破碎之海	pò suì zhī hǎi
 破损的面具	pò sǔn de miàn jù
@@ -3747,6 +3799,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 普尔希娜光钉	pǔ ěr xī nà guāng dīng
 普克莱	pǔ kè lái
 普隆尼亚	pǔ lóng ní yà
+普鲁斯坚	pǔ lǔ sī jiān
 普玛	pǔ mǎ
 普普通通球	pǔ pǔ tōng tōng qiú
 普契涅拉	pǔ qì niè lā
@@ -3831,6 +3884,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 契科塔	qì kē tǎ
 气泡酸莓汁	qì pào suān méi zhī
 契约	qì yuē
+恰尔娜娅	qià ěr nà yà
 恰金娜	qià jīn nà
 恰斯卡	qià sī kǎ
 恰伊卡	qià yī kǎ
@@ -3870,9 +3924,11 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 钱眼儿	qián yǎn er
 乾子	qián zǐ
 浅濑神社	qiǎn lài shén shè
+嵌合鳄蹄兽	qiàn hé è tí shòu
 嵌合角熊	qiàn hé jiǎo xióng
 嵌合鍪甲兽	qiàn hé móu jiǎ shòu
 嵌合梭地兽	qiàn hé suō dì shòu
+嵌合蝎尾怪	qiàn hé xiē wěi guài
 嵌合翼骏狮	qiàn hé yì jùn shī
 嵌合翼象兽	qiàn hé yì xiàng shòu
 嵌合种	qiàn hé zhǒng
@@ -4002,11 +4058,13 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 全能美食队·寻食之旅	quán néng měi shí duì xún shí zhī lǚ
 全能美食队·职责之内	quán néng měi shí duì zhí zé zhī nèi
 泉有重喷日	quán yǒu chóng pēn rì
+全域镇卫·逆捍谬罚	quán yù zhèn wèi nì hàn miù fá
 权杖厅	quán zhàng tīng
 泉之境	quán zhī jìng
 却砂木	què shā mù
 却之	què zhī
 群山的影子	qún shān de yǐng zi
+群王局戏	qún wáng jú xì
 群玉阁	qún yù gé
 燃爆木	rán bào mù
 燃烧	rán shāo
@@ -4049,6 +4107,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 荣花与炎日之途	róng huā yǔ yán rì zhī tú
 融化	róng huà
 熔毁之刻	róng huǐ zhī kè
+熔猎异端之刃	róng liè yì duān zhī rèn
 绒绒大王花	róng róng dà wáng huā
 溶水域	róng shuǐ yù
 熔铁的孤塞	róng tiě de gū sài
@@ -4064,6 +4123,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 柔灯港	róu dēng gǎng
 柔灯铃	róu dēng líng
 柔灯挽歌	róu dēng wǎn gē
+柔风游弦	róu fēng yóu xián
 柔柔小章	róu róu xiǎo zhāng
 柔柔羊	róu róu yáng
 肉酱千层面	ròu jiàng qiān céng miàn
@@ -4084,6 +4144,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 如入幻梦	rú rù huàn mèng
 如汐歌幽诉之地	rú xī gē yōu sù zhī dì
 如意斗彩	rú yì dòu cǎi
+如翼之峰	rú yì zhī fēng
 如意祝柬	rú yì zhù jiǎn
 软猬兽	ruǎn wèi shòu
 瑞安维尔	ruì ān wéi ěr
@@ -4101,6 +4162,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 撒亚赞铎	sā yà zàn duó
 萨巴桑炸角	sà bā sāng zhá jiǎo
 萨博兰	sà bó lán
+萨杜诺娃	sà dù nuò wá
 萨尔特科夫	sà ěr tè kē fū
 萨尔沃夫	sà ěr wò fū
 萨法诺夫	sà fǎ nuò fū
@@ -4132,6 +4194,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 塞塔蕾	sài tǎ lěi
 塞西莉亚花	sài xī lì yà huā
 塞西莉亚苗圃	sài xī lì yà miáo pǔ
+塞泽娜	sài zé nà
 三彩团子	sān cǎi tuán zi
 三乘种子	sān chéng zhǒng zi
 三川花祭	sān chuān huā jì
@@ -4534,6 +4597,8 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 漱玉	shù yù
 漱玉工奇斗虫大玄境	shù yù gōng qí dòu chóng dà xuán jìng
 恕筠	shù yún
+霜冰收藏家	shuāng bīng shōu cáng jiā
+霜冻冰花汤	shuāng dòng bīng huā tāng
 双果卷	shuāng guǒ juǎn
 双果清露	shuāng guǒ qīng lù
 双辉长翎鹮	shuāng huī cháng líng huán
@@ -4605,6 +4670,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 瞬影旅集	shùn yǐng lǚ jí
 铄石之丘	shuò shí zhī qiū
 斯巴达克	sī bā dá kè
+斯尔尼	sī ěr ní
 斯偑兰扎	sī fēng lán zhā
 斯嘉莉	sī jiā lì
 斯捷潘	sī jié pān
@@ -4614,14 +4680,17 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 丝柯克	sī kē kè
 斯克弗努格	sī kè fú nǔ gé
 斯库拉	sī kù lā
+斯露德	sī lù dé
 斯露莎	sī lù shā
 斯露莎大人	sī lù shā dà rén
 斯米尔诺夫	sī mǐ ěr nuò fū
 斯米尔诺娃	sī mǐ ěr nuò wá
+斯莫林	sī mò lín
 斯彭西安号	sī péng xī ān hào
 丝切铗之章	sī qiē jiá zhī zhāng
 司颂之章	sī sòng zhī zhāng
 斯塔杜欧	sī tǎ dù ōu
+斯塔拉诺夫	sī tǎ lā nuò fū
 斯坦利	sī tǎn lì
 斯特里诺夫	sī tè lǐ nuò fū
 斯特鲁日娜	sī tè lǔ rì nà
@@ -4655,10 +4724,12 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 松鼠鱼	sōng shǔ yú
 送给哥伦比娅的贺卡	sòng gěi gē lún bǐ yà de hè kǎ
 送给孩子们的礼物	sòng gěi hái zi men de lǐ wù
+送面包的好心人	sòng miàn bāo de hǎo xīn rén
 送仙典仪	sòng xiān diǎn yí
 苏尔特洛奇	sū ěr tè luò qí
 苏二娘	sū èr niáng
 苏法什	sū fǎ shí
+苏古亚诺	sū gǔ yà nuò
 苏赫拉布	sū hè lā bù
 苏霍维赫	sū huò wéi hè
 苏里科夫	sū lǐ kē fū
@@ -4693,6 +4764,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 索菲亚	suǒ fēi yà
 锁国令	suǒ guó lìng
 索凯尔	suǒ kǎi ěr
+索科夫	suǒ kē fū
 索拉雅	suǒ lā yǎ
 索林	suǒ lín
 索琳蒂丝	suǒ lín dì sī
@@ -4734,6 +4806,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 踏破矿贼结新缘	tà pò kuàng zéi jié xīn yuán
 苔骨荒原	tái gǔ huāng yuán
 台上台下	tái shàng tái xià
+太古硬猬兽	tài gǔ yìng wèi shòu
 太郎丸	tài láng wán
 太山府	tài shān fǔ
 太田太郎	tài tián tài láng
@@ -4791,6 +4864,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 特诺奇兹托克	tè nuò qí zī tuō kè
 特诺切	tè nuò qiè
 特帕尔	tè pà ěr
+特普洛绿洲	tè pǔ luò lǜ zhōu
 特殊分析变焦镜头	tè shū fēn xī biàn jiāo jìng tóu
 特殊料理	tè shū liào lǐ
 特瓦林	tè wǎ lín
@@ -5003,6 +5077,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 王下近侍	wáng xià jìn shì
 亡者狭廊	wáng zhě xiá láng
 往冥府的安魂歌	wǎng míng fǔ de ān hún gē
+往日亦是风雪之日	wǎng rì yì shì fēng xuě zhī rì
 往生堂	wǎng shēng táng
 往昔的桓那兰那	wǎng xī de huán nà lán nà
 忘川之水	wàng chuān zhī shuǐ
@@ -5089,9 +5164,11 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 为了没有眼泪的明天	wèi le méi yǒu yǎn lèi de míng tiān
 为了纳塔	wèi le nà tǎ
 未能达成超越之水	wèi néng dá chéng chāo yuè zhī shuǐ
+为兽莫怪	wèi shòu mò guài
 未熟之玉	wèi shú zhī yù
 未熄的剑柄	wèi xī de jiàn bǐng
 未谢幕者	wèi xiè mù zhě
+为雪不净	wèi xuě bù jìng
 为寻一块冰镜的碎片	wèi xún yī kuài bīng jìng de suì piàn
 温迪	wēn dí
 温弗里德	wēn fú lǐ dé
@@ -5123,6 +5200,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 乌冬面	wū dōng miàn
 乌尔班	wū ěr bān
 乌尔法	wū ěr fǎ
+乌尔金	wū ěr jīn
 乌尔丽克	wū ěr lì kè
 乌尔曼	wū ěr màn
 污秽的面具	wū huì de miàn jù
@@ -5255,6 +5333,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 希格雯	xī gé wén
 希古居	xī gǔ jū
 稀光遗骼	xī guāng yí gé
+析晶褶伞	xī jīng zhě sǎn
 西口	xī kǒu
 西拉杰	xī lā jié
 西芒	xī máng
@@ -5306,6 +5385,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 匣里灭辰	xiá lǐ miè chén
 匣里日月	xiá lǐ rì yuè
 霞色宝珠	xiá sè bǎo zhū
+暇生一聚之翼	xiá shēng yī jù zhī yì
 峡湾长歌	xiá wān cháng gē
 霞蔚征涛记	xiá wèi zhēng tāo jì
 夏安卡	xià ān kǎ
@@ -5336,6 +5416,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 鲜奶珠珠派	xiān nǎi zhū zhū pài
 先驱秘源统辖阵列	xiān qū mì yuán tǒng xiá zhèn liè
 仙人	xiān rén
+先使大地张开裂口	xiān shǐ dà dì zhāng kāi liè kǒu
 仙速瓶	xiān sù píng
 仙跳墙	xiān tiào qiáng
 鲜虾脆薯盏	xiān xiā cuì shǔ zhǎn
@@ -5377,6 +5458,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 向冬日回归	xiàng dōng rì huí guī
 向沙中去	xiàng shā zhōng qù
 向深水中的晨星	xiàng shēn shuǐ zhōng de chén xīng
+向肖像借一枚金币	xiàng xiào xiàng jiè yī méi jīn bì
 向星星许愿	xiàng xīng xīng xǔ yuàn
 像一个雪球一样	xiàng yí gè xuě qiú yī yàng
 魈	xiāo
@@ -5455,6 +5537,8 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 新兵的徽记	xīn bīng de huī jì
 辛查	xīn chá
 新枫丹科学院	xīn fēng dān kē xué yuàn
+新基捷城	xīn jī jié chéng
+新基捷城市区	xīn jī jié chéng shì qū
 新六狐传	xīn liù hú chuán
 辛努海	xīn nǔ hǎi
 新式终端浮叶型	xīn shì zhōng duān fú yè xíng
@@ -5467,13 +5551,16 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 心猿大将	xīn yuán dà jiàng
 新月神像	xīn yuè shén xiàng
 新月轩	xīn yuè xuān
+新枝	xīn zhī
 新之丞	xīn zhī chéng
 信风舞姬	xìn fēng wǔ jī
 信盛	xìn shèng
 信使	xìn shǐ
 兴邦	xīng bāng
+星苍冬凌之翼	xīng cāng dōng líng zhī yì
 星超导	xīng chāo dǎo
 星锋剑	xīng fēng jiàn
+星贯长峡	xīng guàn zhǎng xiá
 星轨王城	xīng guǐ wáng chéng
 星轨王城的试炼	xīng guǐ wáng chéng de shì liàn
 星辉棱晶	xīng huī léng jīng
@@ -5526,8 +5613,10 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 旭东	xù dōng
 蓄水阶池	xù shuǐ jiē chí
 蓄水喷口	xù shuǐ pēn kǒu
+喧闹兽众	xuān nào shòu zhòng
 玄冬林檎	xuán dōng lín qín
 悬壶之章	xuán hú zhī zhāng
+悬黎千钧	xuán lí qiān jūn
 悬练山	xuán liàn shān
 悬铃木	xuán líng mù
 漩流颂歌	xuán liú sòng gē
@@ -5560,6 +5649,10 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 雪鹤之章	xuě hè zhī zhāng
 雪后曙光	xuě hòu shǔ guāng
 雪狐	xuě hú
+雪桦车站	xuě huà chē zhàn
+雪结镜心	xuě jié jìng xīn
+雪结片心	xuě jié piàn xīn
+雪结无明心	xuě jié wú míng xīn
 雪界访客	xuě jiè fǎng kè
 雪精	xuě jīng
 雪浪与苍林之舞	xuě làng yǔ cāng lín zhī wǔ
@@ -5567,6 +5660,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 雪奈茨芙娜	xuě nài cí fú nà
 雪奈茨维奇	xuě nài cí wéi qí
 雪球花	xuě qiú huā
+雪色夜曲	xuě sè yè qǔ
 雪山大勘测	xuě shān dà kān cè
 雪山迷踪	xuě shān mí zōng
 雪山再勘测	xuě shān zài kān cè
@@ -5619,6 +5713,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 蕈王钩喙	xùn wáng gōu huì
 蕈之贤主	xùn zhī xián zhǔ
 蕈猪	xùn zhū
+压力方块粉碎计划	yā lì fāng kuài fěn suì jì huà
 鸦羽弓	yā yǔ gōng
 压制特化型机关	yā zhì tè huà xíng jī guān
 牙	yá
@@ -5699,6 +5794,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 羊杂哈吉斯	yáng zá hā jí sī
 杨轸	yáng zhěn
 养育的增殖生命体	yǎng yù de zēng zhí shēng mìng tǐ
+妖精绿艾	yāo jīng lǜ ài
 妖狸	yāo lí
 妖力	yāo lì
 要求特别多的作家	yāo qiú tè bié duō de zuò jiā
@@ -5759,6 +5855,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 谒圣山峡	yè shèng shān xiá
 叶什娜	yè shí nà
 夜守暖汤	yè shǒu nuǎn tāng
+叶斯菲莉	yè sī fēi lì
 谒颂幽境	yè sòng yōu jìng
 谒颂主	yè sòng zhǔ
 谒索雷痕	yè suǒ léi hén
@@ -5861,6 +5958,8 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 遗迹之烛	yí jì zhī zhú
 遗迹重机	yí jì zhòng jī
 遗迹重炮	yí jì zhòng pào
+遺鱗与灾厄之晶的空城	yí lín yǔ zāi è zhī jīng de kōng chéng
+遗留悲响的旧街	yí liú bēi xiǎng de jiù jiē
 遗留庙宇的祭奠所	yí liú miào yǔ de jì diàn suǒ
 遗珑埠	yí lóng bù
 遗落的能量块	yí luò de néng liàng kuài
@@ -5909,6 +6008,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 因提瓦特	yīn tí wǎ tè
 因薛尼	yīn xuē ní
 银白古樹	yín bái gǔ shù
+银釭	yín gāng
 银阁	yín gé
 银剑	yín jiàn
 银冷杉木	yín lěng shān mù
@@ -5955,6 +6055,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 应付尽付	yìng fù jìn fù
 应急食品	yìng jí shí pǐn
 映天之章	yìng tiān zhī zhāng
+映向仇雠的镜影	yìng xiàng chóu chóu de jìng yǐng
 映影书写札记	yìng yǐng shū xiě zhá jì
 佣兵重剑	yōng bīng zhòng jiàn
 永不停歇的修炼	yǒng bù tíng xiē de xiū liàn
@@ -6092,6 +6193,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 鱼鱼咏唱派	yú yú yǒng chàng pài
 逾渊地墟	yú yuān dì xū
 鱼之味	yú zhī wèi
+鱼子酱布林饼	yú zi jiàng bù lín bǐng
 雨裁	yǔ cái
 雨的尽头	yǔ de jìn tóu
 雨化竹身	yǔ huà zhú shēn
@@ -6278,6 +6380,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 泽纳娜	zé nà nà
 泽维尔	zé wéi ěr
 泽西切	zé xī qiè
+憎恨与憎恨者的宝座	zēng hèn yǔ zēng hèn zhě de bǎo zuò
 赠予她惊喜	zèng yǔ tā jīng xǐ
 扎尔卡娅	zhā ěr kǎ yà
 査霍尔	zhā huò ěr
@@ -6311,6 +6414,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 战士的铁哨	zhàn shì de tiě shào
 长杓之章	zhǎng biāo zhī zhāng
 长顺	zhǎng shùn
+长峡深处的晶石城	zhǎng xiá shēn chù de jīng shí chéng
 瘴雨蛮烟	zhàng yǔ mán yān
 朝露之时	zhāo lù zhī shí
 朝气盒饭	zhāo qì hé fàn
@@ -6533,6 +6637,7 @@ I·伊万诺夫娜·N	i yī wàn nuò fū nà n
 自谜域归	zì mí yù guī
 自然哲学学院	zì rán zhé xué xué yuàn
 自体自身之塔	zì tǐ zì shēn zhī tǎ
+自阴影中脱身	zì yīn yǐng zhōng tuō shēn
 自由	zì yóu
 自有方圆	zì yǒu fāng yuán
 自在松石	zì zài sōng shí

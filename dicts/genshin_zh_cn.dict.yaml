@@ -5,7 +5,7 @@
 # Generated from https://github.com/xicri/genshin-langdata
 ---
 name: genshin_zh_cn
-version: "2026-10-26"
+version: "2026-12-14"
 sort: by_weight
 ...
 
@@ -30,6 +30,7 @@ sort: by_weight
 阿尔帕	a er pa
 阿尔秋姆	a er qiu mu
 阿尔托	a er tuo
+阿尔维斯	a er wei si
 阿尔沃	a er wo
 阿尔希普	a er xi pu
 阿尔谢尼	a er xie ni
@@ -249,6 +250,7 @@ sort: by_weight
 昂吉安妮	ang ji an ni
 奥比奇	ao bi qi
 奥伯龙	ao bo long
+奥布勒诺	ao bu le nuo
 奥藏山	ao cang shan
 奥黛塔	ao dai ta
 奥多夫	ao duo fu
@@ -278,6 +280,7 @@ sort: by_weight
 奥赛尔	ao sai er
 奥什卡里	ao shi ka li
 奥特	ao te
+奥特温	ao te wen
 奥维先尼科夫	ao wei xian ni ke fu
 奥乌兹	ao wu zi
 奥茜珀娃	ao xi po wa
@@ -434,6 +437,7 @@ sort: by_weight
 北陆法器原胚	bei lu fa qi yuan pei
 北陆弓原胚	bei lu gong yuan pei
 北陆双手剑原胚	bei lu shuang shou jian yuan pei
+贝洛沃迪港	bei luo wo di gang
 贝洛泽塞	bei luo ze sai
 碑铭的研究	bei ming de yan jiu
 贝妮蒂	bei ni di
@@ -490,7 +494,9 @@ sort: by_weight
 冰宫密令	bing gong mi ling
 冰钩钩果汁	bing gou gou guo zhi
 冰箭丘丘人	bing jian qiu qiu ren
+冰结镜映体	bing jie jing ying ti
 冰晶蝶	bing jing die
+冰龙	bing long
 冰漂浮灵	bing piao fu ling
 冰魄虫	bing po chong
 冰丘丘萨满	bing qiu qiu sa man
@@ -506,7 +512,9 @@ sort: by_weight
 冰雪迷宫探行推演	bing xue mi gong tan xing tui yan
 冰萤	bing ying
 冰萤术士	bing ying shu shi
+冰映之镜宫	bing ying zhi jing gong
 冰之女皇	bing zhi nv huang
+冰之寻宝罗盘	bing zhi xun bao luo pan
 波爱修斯	bo ai xiu si
 博比克	bo bi ke
 波波拉诺	bo bo la nuo
@@ -560,6 +568,7 @@ sort: by_weight
 捕风的异乡人	bu feng de yi xiang ren
 捕风瓶	bu feng ping
 布基纳	bu ji na
+不可使一切江河干涸	bu ke shi yi qie jiang he gan he
 布兰琪	bu lan qi
 布雷克	bu lei ke
 布列松	bu lie song
@@ -791,6 +800,7 @@ sort: by_weight
 嗤笑之面	chi xiao zhi mian
 炽岩斗士急流鱼	chi yan dou shi ji liu yu
 赤羽团扇	chi yu tuan shan
+驰援战域	chi yuan zhan yu
 赤月	chi yue
 赤月之形	chi yue zhi xing
 赤璋城垣	chi zhang cheng yuan
@@ -826,6 +836,7 @@ sort: by_weight
 传送锚点	chuan song mao dian
 船坞长剑	chuan wu chang jian
 传心同视	chuan xin tong shi
+穿越星贯之谷	chuan yue xing guan zhi gu
 穿越烟帷与暗林	chuan yue yan wei yu an lin
 创生法·拟造阳华	chuang sheng fa ni zao yang hua
 创世结晶	chuang shi jie jing
@@ -841,6 +852,7 @@ sort: by_weight
 纯水骑士	chun shui qi shi
 春曦画桃符	chun xi hua tao fu
 春香窑	chun xiang yao
+慈皑圣原	ci ai sheng yuan
 赐福森林	ci fu sen lin
 刺葵木	ci kui mu
 刺梨小径	ci li xiao jing
@@ -994,6 +1006,7 @@ sort: by_weight
 德肋庇革劳诺之箭	de le bi ge lao nuo zhi jian
 的粒果片片	de li guo pian pian
 德洛菲娅	de luo fei ya
+德罗金	de luo jin
 德罗兹多娃	de luo zi duo wa
 德米安	de mi an
 德米多夫	de mi duo fu
@@ -1170,6 +1183,7 @@ sort: by_weight
 厄瑞玻斯	e rui bo si
 厄瑞玻斯的秘密	e rui bo si de mi mi
 厄舍	e she
+厄生古树種	e sheng gu shu zhong
 厄水之祸	e shui zhi huo
 恶王丸	e wang wan
 鳄型涡流聚引原理鳄式外甲海战用重型舰炮式娱乐水球发射炮	e xing wo liu ju yin yuan li e shi wai jia hai zhan yong zhong xing jian pao shi yu le shui qiu fa she pao
@@ -1380,6 +1394,7 @@ sort: by_weight
 否定裁断	fou ding cai duan
 伏鳌谷	fu ao gu
 复地重天	fu di chong tian
+覆干尘与雪	fu gan chen yu xue
 浮光鸣召	fu guang ming zhao
 浮光球	fu guang qiu
 浮光之路	fu guang zhi lu
@@ -1391,6 +1406,7 @@ sort: by_weight
 弗拉德	fu la de
 弗拉戈夫	fu la ge fu
 弗莱琪	fu lai qi
+芙蕾德莉卡·古恩希尔德	fu lei de li ka gu en xi er de
 芙蕾尔	fu lei er
 福利餐	fu li can
 芙里达	fu li da
@@ -1480,12 +1496,14 @@ sort: by_weight
 歌尔琴娜	ge er qin na
 戈尔什科夫	ge er shi ke fu
 歌剧院	ge ju yuan
+格拉诺夫	ge la nuo fu
 格兰菲狄	ge lan fei di
 格里戈里	ge li ge li
 格里克	ge li ke
 戈利科夫	ge li ke fu
 戈里尼什青	ge li ni shi qing
 格列布	ge lie bu
+格林	ge lin
 格鲁波夫	ge lu bo fu
 格鲁波夫黑列巴	ge lu bo fu hei lie ba
 哥伦比娅·希珀塞莱尼娅	ge lun bi ya xi po sai lai ni ya
@@ -1522,6 +1540,7 @@ sort: by_weight
 龚妙	gong miao
 共鸣	gong ming
 攻守兼备	gong shou jian bei
+宫廷烤鱼	gong ting kao yu
 公义的酬报	gong yi de chou bao
 共饮之杯	gong yin zhi bei
 攻逐飨会	gong zhu xiang hui
@@ -1548,8 +1567,10 @@ sort: by_weight
 古拉卜	gu la bu
 古老的颜色	gu lao de yan se
 古老的自鸣音乐盒	gu lao de zi ming yin yue he
+古老妖精之城	gu lao yao jing zhi cheng
 古雷试炼场	gu lei shi lian chang
 古列维科夫	gu lie wei ke fu
+古鳞者空窟	gu lin zhe kong ku
 古卢霍夫	gu lu huo fu
 古洛韦	gu luo wei
 古名	gu ming
@@ -1692,6 +1713,7 @@ sort: by_weight
 汉斯	han si
 汉斯·亚齐博尔德	han si ya qi bo er de
 寒天之钉	han tian zhi ding
+寒息	han xi
 寒鸦的系谱	han ya de xi pu
 酣悦晶石	han yue jing shi
 好感度	hao gan du
@@ -1715,6 +1737,7 @@ sort: by_weight
 鹤观	he guan
 合剂演进	he ji yan jin
 鹤径折旋之所	he jing zhe xuan zhi suo
+赫雷诺夫	he lei nuo fu
 赫里沙夫	he li sha fu
 赫鲁塔廖夫	he lu ta liao fu
 赫曼努比斯	he man nu bi si
@@ -1868,6 +1891,7 @@ sort: by_weight
 淮安	huai an
 怀宝应自珍	huai bao ying zi zhen
 怀尔德	huai er de
+坏灭肇始之时	huai mie zhao shi zhi shi
 鹮穿之喙	huan chuan zhi hui
 幻光奇技实录	huan guang qi ji shi lu
 欢呼激流	huan hu ji liu
@@ -1905,6 +1929,7 @@ sort: by_weight
 荒废砌造坞	huang fei qi zao wu
 荒谷	huang gu
 荒海	huang hai
+皇家轨道运输局	huang jia gui dao yun shu ju
 皇家軍事學院	huang jia jun shi xue yuan
 黄金剧团	huang jin ju tuan
 黄金流星	huang jin liu xing
@@ -2059,6 +2084,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 祭火礼冠	ji huo li guan
 激活器件	ji huo qi jian
 祭火之人	ji huo zhi ren
+基捷鸡	ji jie ji
 寂静园	ji jing yuan
 寂静圆满期	ji jing yuan man qi
 寂静之塔下的风向	ji jing zhi ta xia de feng xiang
@@ -2102,6 +2128,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 基耶塔	ji ye ta
 极夜真梦	ji ye zhen meng
 极致一钓	ji zhi yi diao
+寄自彼岸的昨日	ji zi bi an de zuo ri
 加奥凯	jia ao kai
 贾尔贾	jia er jia
 加尔恰	jia er qia
@@ -2149,6 +2176,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 坚铜罗盘	jian tong luo pan
 健忘大王历险记	jian wang da wang li xian ji
 键纹	jian wen
+僭续试炼	jian xu shi lian
 坚岩隘谷	jian yan ai gu
 剪影辑帧	jian ying ji zhen
 剑鱼二番队	jian yu er fan dui
@@ -2228,6 +2256,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 金狼之章	jin lang zhi zhang
 金流监督	jin liu jian du
 锦落庭	jin luo ting
+金律铸影	jin lv zhu ying
 金礞·霜夜灵嗣	jin meng shuang ye ling si
 金目乘黄月驹	jin mu cheng huang yue ju
 津年科	jin nian ke
@@ -2277,6 +2306,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 净觉湖	jing jue hu
 净觉花	jing jue hua
 晶矿虫	jing kuang chong
+晶矿精炼厂	jing kuang jing lian chang
 惊雷精油	jing lei jing you
 精炼材料	jing lian cai liao
 精炼等阶	jing lian deng jie
@@ -2285,11 +2315,15 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 晶螺糕	jing luo gao
 精密型月矩力冲鸭模具	jing mi xing yue ju li chong ya mu ju
 静谧之曲	jing mi zhi qu
+镜面外的廊道	jing mian wai de lang dao
+镜面外的弃墟	jing mian wai de qi xu
+镜面外的厅堂	jing mian wai de ting tang
 晶凝之华	jing ning zhi hua
 净善宫	jing shan gong
 井上	jing shang
 靖世九柱	jing shi jiu zhu
 精石铜城	jing shi tong cheng
+晶树溶洞	jing shu rong dong
 静水流涌之辉	jing shui liu yong zhi hui
 净水之心	jing shui zhi xin
 静态风景	jing tai feng jing
@@ -2312,11 +2346,13 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 旧贵族	jiu gui zu
 九果甘露饮	jiu guo gan lu yin
 究极霸王超级魔剑	jiu ji ba wang chao ji mo jian
+旧基捷城	jiu ji jie cheng
 救苦渡厄真君	jiu ku du e zhen jun
 九老师	jiu lao shi
 久利须	jiu li xu
 久利由卖	jiu li you mai
 久吕由命	jiu lv you ming
+酒瓶里乌云	jiu ping li wu yun
 久岐忍	jiu qi ren
 旧日的统律之心	jiu ri de tong lv zhi xin
 旧日之海	jiu ri zhi hai
@@ -2495,6 +2531,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 克洛达尔·亚尔伯里奇	ke luo da er ya er bo li qi
 科罗德	ke luo de
 科洛德纳娅	ke luo de na ya
+科洛夫	ke luo fu
 克罗丽丝	ke luo li si
 科洛列夫茨基剧院	ke luo lie fu ci ji ju yuan
 克洛琳德	ke luo lin de
@@ -2509,8 +2546,10 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 客卿	ke qing
 柯莎	ke sha
 柯莎玛	ke sha ma
+科什金	ke shi jin
 克什尼克的炉心	ke shi ni ke de lu xin
 克什尼克晶矿	ke shi ni ke jing kuang
+克什尼克矿区	ke shi ni ke kuang qu
 克什尼克之炬	ke shi ni ke zhi ju
 渴水的废都	ke shui de fei du
 科斯特利茨基	ke si te li ci ji
@@ -2577,6 +2616,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 跨野寻踪	kua ye xun zong
 快刀陈	kuai dao chen
 快腿罗斯	kuai tui luo si
+矿底的阴影浮流之地	kuang di de yin ying fu liu zhi di
 狂风精油	kuang feng jing you
 狂风之核	kuang feng zhi he
 哐哐当当雀雀球	kuang kuang dang dang que que qiu
@@ -2695,6 +2735,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 浪浪湾	lang lang wan
 浪沫羽鳃	lang mo yu sai
 浪沫之章	lang mo zhi zhang
+浪涛锚定者	lang tao mao ding zhe
 狼牙	lang ya
 浪影阔剑	lang ying kuo jian
 老芬奇	lao fen qi
@@ -2843,6 +2884,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 利文斯通博士的货运请求	li wen si tong bo shi de huo yun qing qiu
 梨香	li xiang
 莉伊妲	li yi da
+厉影定格录	li ying ding ge lu
 璃月	li yue
 璃月地灵龛之钥	li yue di ling kan zhi yao
 璃月港	li yue gang
@@ -2900,6 +2942,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 凛风奔狼的怀乡	lin feng ben lang de huai xiang
 凛风奔狼的裂齿	lin feng ben lang de lie chi
 凛风奔狼的始龀	lin feng ben lang de shi he
+鳞光咏叹调	lin guang yong tan diao
 林间低语	lin jian di yu
 凛角鹿	lin jiao lu
 林居狂语期	lin ju kuang yu qi
@@ -2941,7 +2984,9 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 零落丘墟	ling luo qiu xu
 灵濛山	ling meng shan
 灵濛山夜话	ling meng shan ye hua
+灵生分蘖节	ling sheng fen nie jie
 灵生空根	ling sheng kong gen
+灵生盘枝心	ling sheng pan zhi xin
 零时召唤	ling shi zhao huan
 灵枢庭	ling shu ting
 灵芯	ling xin
@@ -3028,6 +3073,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 龙龙寻宝	long long xun bao
 龙蛇藏归辑录	long she cang gui ji lu
 龙蛇洞宫试炼记	long she dong gong shi lian ji
+笼兽困斗	long shou kun dou
 龙嗣伪鳍	long si wei qi
 龙王	long wang
 龙王之冕	long wang zhi mian
@@ -3123,6 +3169,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 绿洲花园的恩惠	lv zhou hua yuan de en hui
 绿洲花园的真谛	lv zhou hua yuan de zhen di
 绿洲花园的追忆	lv zhou hua yuan de zhui yi
+绿洲旁的美丽假日	lv zhou pang de mei li jia ri
 绿洲之心	lv zhou zhi xin
 掠草行动	lve cao xing dong
 掠食性增殖生命体	lve shi xing zeng zhi sheng ming ti
@@ -3420,6 +3467,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 摹本	mo ben
 魔导绪论	mo dao xu lun
 莫德斯特	mo de si te
+莫尔斯果酿	mo er si guo niang
 莫尔泰区	mo er tai qu
 魔法肉酱面	mo fa rou jiang mian
 蘑菇	mo gu
@@ -3597,6 +3645,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 啮合齿轮	nie he chi lun
 涅克拉索夫	nie ke la suo fu
 涅兰	nie lan
+涅姆卡	nie mu ka
 涅日达诺夫	nie ri da nuo fu
 涅斯捷洛娃	nie si jie luo wa
 涅韦多姆斯卡娅	nie wei duo mu si ka ya
@@ -3609,6 +3658,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 凝露镇	ning lu zhen
 宁宁	ning ning
 宁希姬娅	ning xi ji ya
+凝雪沉心	ning xue chen xin
 凝云鳞甲	ning yun lin jia
 牛奶	niu nai
 扭曲的枯枝	niu qu de ku zhi
@@ -3624,6 +3674,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 诺艾尔	nuo ai er
 挪德卡莱	nuo de ka lai
 挪德卡莱热狗	nuo de ka lai re gou
+诺迦法	nuo jia fa
 诺玛	nuo ma
 诺奇特	nuo qi te
 诺思托伊区	nuo si tuo yi qu
@@ -3734,6 +3785,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 破魔之弓	po mo zhi gong
 破破岛	po po dao
 破缺棱晶	po que leng jing
+破碎的稳定锚	po sui de wen ding mao
 破碎旧录之规复	po sui jiu lu zhi gui fu
 破碎之海	po sui zhi hai
 破损的面具	po sun de mian ju
@@ -3745,6 +3797,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 蒲公英籽	pu gong ying zi
 普克莱	pu ke lai
 普隆尼亚	pu long ni ya
+普鲁斯坚	pu lu si jian
 普玛	pu ma
 普普通通球	pu pu tong tong qiu
 普契涅拉	pu qi nie la
@@ -3831,6 +3884,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 契约	qi yue
 岐之试炼	qi zhi shi lian
 棋子	qi zi
+恰尔娜娅	qia er na ya
 恰金娜	qia jin na
 恰斯卡	qia si ka
 恰伊卡	qia yi ka
@@ -3840,10 +3894,12 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 千朵玫瑰带来的黎明	qian duo mei gui dai lai de li ming
 千风佳酿	qian feng jia niang
 千风神殿	qian feng shen dian
+嵌合鳄蹄兽	qian he e ti shou
 嵌合角熊	qian he jiao xiong
 嵌合鍪甲兽	qian he mou jia shou
 千壑沙地	qian he sha di
 嵌合梭地兽	qian he suo di shou
+嵌合蝎尾怪	qian he xie wei guai
 嵌合翼骏狮	qian he yi jun shi
 嵌合翼象兽	qian he yi xiang shou
 嵌合种	qian he zhong
@@ -4002,11 +4058,13 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 全能美食队·寻食之旅	quan neng mei shi dui xun shi zhi lv
 全能美食队·职责之内	quan neng mei shi dui zhi ze zhi nei
 泉有重喷日	quan you chong pen ri
+全域镇卫·逆捍谬罚	quan yu zhen wei ni han miu fa
 权杖厅	quan zhang ting
 泉之境	quan zhi jing
 却砂木	que sha mu
 却之	que zhi
 群山的影子	qun shan de ying zi
+群王局戏	qun wang ju xi
 群玉阁	qun yu ge
 燃爆木	ran bao mu
 染境	ran jing
@@ -4046,6 +4104,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 荣花演武	rong hua yan wu
 荣花与炎日之途	rong hua yu yan ri zhi tu
 熔毁之刻	rong hui zhi ke
+熔猎异端之刃	rong lie yi duan zhi ren
 茸茸城堡大喵险	rong rong cheng bao da miao xian
 绒绒大王花	rong rong da wang hua
 茸茸獾	rong rong huan
@@ -4064,6 +4123,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 柔灯港	rou deng gang
 柔灯铃	rou deng ling
 柔灯挽歌	rou deng wan ge
+柔风游弦	rou feng you xian
 肉酱千层面	rou jiang qian ceng mian
 肉龙掌	rou long zhang
 肉满满寿司	rou man man shou si
@@ -4084,6 +4144,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 如入幻梦	ru ru huan meng
 如汐歌幽诉之地	ru xi ge you su zhi di
 如意斗彩	ru yi dou cai
+如翼之峰	ru yi zhi feng
 如意祝柬	ru yi zhu jian
 软猬兽	ruan wei shou
 瑞安维尔	rui an wei er
@@ -4100,6 +4161,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 若紫	ruo zi
 萨巴桑炸角	sa ba sang zha jiao
 萨博兰	sa bo lan
+萨杜诺娃	sa du nuo wa
 萨尔特科夫	sa er te ke fu
 萨尔沃夫	sa er wo fu
 萨法诺夫	sa fa nuo fu
@@ -4132,6 +4194,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 塞塔蕾	sai ta lei
 塞西莉亚花	sai xi li ya hua
 塞西莉亚苗圃	sai xi li ya miao pu
+塞泽娜	sai ze na
 散兵	san bing
 三彩团子	san cai tuan zi
 三乘种子	san cheng zhong zi
@@ -4534,6 +4597,8 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 漱玉工奇斗虫大玄境	shu yu gong qi dou chong da xuan jing
 恕筠	shu yun
 淑之	shu zhi
+霜冰收藏家	shuang bing shou cang jia
+霜冻冰花汤	shuang dong bing hua tang
 双果卷	shuang guo juan
 双果清露	shuang guo qing lu
 双辉长翎鹮	shuang hui chang ling huan
@@ -4606,6 +4671,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 铄石之丘	shuo shi zhi qiu
 斯巴达克	si ba da ke
 四处捣乱球	si chu dao luan qiu
+斯尔尼	si er ni
 四方八方之网	si fang ba fang zhi wang
 四方和平	si fang he ping
 斯偑兰扎	si feng lan zha
@@ -4620,14 +4686,17 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 斯克弗努格	si ke fu nu ge
 丝柯克	si ke ke
 斯库拉	si ku la
+斯露德	si lu de
 斯露莎	si lu sha
 斯露莎大人	si lu sha da ren
 斯米尔诺夫	si mi er nuo fu
 斯米尔诺娃	si mi er nuo wa
+斯莫林	si mo lin
 斯彭西安号	si peng xi an hao
 丝切铗之章	si qie jia zhi zhang
 司颂之章	si song zhi zhang
 斯塔杜欧	si ta du ou
+斯塔拉诺夫	si ta la nuo fu
 斯坦利	si tan li
 斯特里诺夫	si te li nuo fu
 斯特鲁日娜	si te lu ri na
@@ -4650,6 +4719,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 送给孩子们的礼物	song gei hai zi men de li wu
 松果	song guo
 松籁响起之时	song lai xiang qi zhi shi
+送面包的好心人	song mian bao de hao xin ren
 松木	song mu
 松潘特利	song pan te li
 松珀香	song po xiang
@@ -4660,6 +4730,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 苏二娘	su er niang
 苏尔特洛奇	su er te luo qi
 苏法什	su fa shi
+苏古亚诺	su gu ya nuo
 苏赫拉布	su he la bu
 溯火而归的终局	su huo er gui de zhong ju
 苏霍维赫	su huo wei he
@@ -4693,6 +4764,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 索菲亚	suo fei ya
 锁国令	suo guo ling
 索凯尔	suo kai er
+索科夫	suo ke fu
 索拉雅	suo la ya
 索林	suo lin
 索琳蒂丝	suo lin di si
@@ -4733,6 +4805,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 塔西娅	ta xi ya
 塔伊希娅	ta yi xi ya
 苔骨荒原	tai gu huang yuan
+太古硬猬兽	tai gu ying wei shou
 太郎丸	tai lang wan
 太山府	tai shan fu
 台上台下	tai shang tai xia
@@ -4791,6 +4864,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 特诺奇兹托克	te nuo qi zi tuo ke
 特诺切	te nuo qie
 特帕尔	te pa er
+特普洛绿洲	te pu luo lv zhou
 特殊分析变焦镜头	te shu fen xi bian jiao jing tou
 特殊料理	te shu liao li
 特瓦林	te wa lin
@@ -5005,6 +5079,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 妄念的创痕	wang nian de chuang hen
 王平安	wang ping an
 忘却之峡	wang que zhi xia
+往日亦是风雪之日	wang ri yi shi feng xue zhi ri
 王山厅	wang shan ting
 往生堂	wang sheng tang
 望舒客栈	wang shu ke zhan
@@ -5075,6 +5150,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 维热	wei re
 薇若妮卡	wei ruo ni ka
 维瑟弗尼尔	wei se fu ni er
+为兽莫怪	wei shou mo guai
 未熟之玉	wei shu zhi yu
 维斯菈娃	wei si la wa
 薇斯纳	wei si na
@@ -5088,6 +5164,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 危险运输现象	wei xian yun shu xian xiang
 韦谢洛夫	wei xie luo fu
 未谢幕者	wei xie mu zhe
+为雪不净	wei xue bu jing
 为寻一块冰镜的碎片	wei xun yi kuai bing jing de sui pian
 惟耶之实	wei ye zhi shi
 唯一的真相	wei yi de zhen xiang
@@ -5129,6 +5206,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 乌冬面	wu dong mian
 乌尔班	wu er ban
 乌尔法	wu er fa
+乌尔金	wu er jin
 乌尔丽克	wu er li ke
 乌尔曼	wu er man
 无法反驳的命题	wu fa fan bo de ming ti
@@ -5260,6 +5338,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 稀光遗骼	xi guang yi ge
 隙间之核	xi jian zhi he
 隙境原体	xi jing yuan ti
+析晶褶伞	xi jing zhe san
 西口	xi kou
 西拉杰	xi la jie
 洗理嵴锋	xi li ji feng
@@ -5321,6 +5400,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 夏诺蒂拉	xia nuo di la
 虾肉浓汤	xia rou nong tang
 霞色宝珠	xia se bao zhu
+暇生一聚之翼	xia sheng yi ju zhi yi
 峡湾长歌	xia wan chang ge
 霞蔚征涛记	xia wei zheng tao ji
 夏温	xia wen
@@ -5341,6 +5421,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 先驱秘源统辖阵列	xian qu mi yuan tong xia zhen lie
 仙人	xian ren
 现人神巫女	xian ren shen wu nv
+先使大地张开裂口	xian shi da di zhang kai lie kou
 仙速瓶	xian su ping
 仙跳墙	xian tiao qiang
 险途勘探	xian tu kan tan
@@ -5370,6 +5451,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 向沙中去	xiang sha zhong qu
 向深水中的晨星	xiang shen shui zhong de chen xing
 翔太	xiang tai
+向肖像借一枚金币	xiang xiao xiang jie yi mei jin bi
 香辛果	xiang xin guo
 香辛料	xiang xin liao
 向星星许愿	xiang xing xing xu yuan
@@ -5456,6 +5538,8 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 辛查	xin cha
 新枫丹科学院	xin feng dan ke xue yuan
 信风舞姬	xin feng wu ji
+新基捷城	xin ji jie cheng
+新基捷城市区	xin ji jie cheng shi qu
 新六狐传	xin liu hu chuan
 辛努海	xin nu hai
 信盛	xin sheng
@@ -5470,11 +5554,14 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 心猿大将	xin yuan da jiang
 新月神像	xin yue shen xiang
 新月轩	xin yue xuan
+新枝	xin zhi
 新之丞	xin zhi cheng
 兴邦	xing bang
 刑部小判	xing bu xiao pan
+星苍冬凌之翼	xing cang dong ling zhi yi
 星超导	xing chao dao
 星锋剑	xing feng jian
+星贯长峡	xing guan zhang xia
 星轨王城	xing gui wang cheng
 星轨王城的试炼	xing gui wang cheng de shi lian
 星辉棱晶	xing hui leng jing
@@ -5528,9 +5615,11 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 须臾树脂	xu yu shu zhi
 玄冬林檎	xuan dong lin qin
 悬壶之章	xuan hu zhi zhang
+悬黎千钧	xuan li qian jun
 悬练山	xuan lian shan
 悬铃木	xuan ling mu
 漩流颂歌	xuan liu song ge
+喧闹兽众	xuan nao shou zhong
 玄鸟仙子	xuan niao xian zi
 玄文兽	xuan wen shou
 漩涡的余威	xuan wo de yu wei
@@ -5552,7 +5641,11 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 雪后曙光	xue hou shu guang
 血斛	xue hu
 雪狐	xue hu
+雪桦车站	xue hua che zhan
 雪界访客	xue jie fang ke
+雪结镜心	xue jie jing xin
+雪结片心	xue jie pian xin
+雪结无明心	xue jie wu ming xin
 雪精	xue jing
 雪浪与苍林之舞	xue lang yu cang lin zhi wu
 雪琳	xue lin
@@ -5561,6 +5654,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 雪球花	xue qiu hua
 血染黑的骑士	xue ran hei de qi shi
 血染荒城	xue ran huang cheng
+雪色夜曲	xue se ye qu
 雪山大勘测	xue shan da kan ce
 雪山迷踪	xue shan mi zong
 雪山再勘测	xue shan zai kan ce
@@ -5628,6 +5722,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 雅珂达	ya ke da
 雅蕾希	ya lei xi
 雅里	ya li
+压力方块粉碎计划	ya li fang kuai fen sui ji hua
 亚琉	ya liu
 雅洛	ya luo
 雅罗斯拉夫	ya luo si la fu
@@ -5706,6 +5801,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 摇滚团子牛奶	yao gun tuan zi niu nai
 摇撼山岳之龙	yao han shan yue zhi long
 药剂应对法	yao ji ying dui fa
+妖精绿艾	yao jing lv ai
 药君	yao jun
 妖力	yao li
 妖狸	yao li
@@ -5755,6 +5851,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 谒圣山峡	ye sheng shan xia
 叶什娜	ye shi na
 夜守暖汤	ye shou nuan tang
+叶斯菲莉	ye si fei li
 谒颂幽境	ye song you jing
 谒颂主	ye song zhu
 谒索雷痕	ye suo lei hen
@@ -5843,6 +5940,8 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 伊莲	yi lian
 意料之外的委託	yi liao zhi wai de wei tuo
 伊琳娜	yi lin na
+遺鱗与灾厄之晶的空城	yi lin yu zai e zhi jing de kong cheng
+遗留悲响的旧街	yi liu bei xiang de jiu jie
 遗留庙宇的祭奠所	yi liu miao yu de ji dian suo
 遗珑埠	yi long bu
 一路顺风	yi lu shun feng
@@ -5902,6 +6001,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 银白古樹	yin bai gu shu
 音波共鸣点	yin bo gong ming dian
 引蝶之章	yin die zhi zhang
+银釭	yin gang
 银阁	yin ge
 引火之源	yin huo zhi yuan
 因嘉	yin jia
@@ -5946,6 +6046,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 萤术士	ying shu shi
 鹰司朝秀	ying si chao xiu
 映天之章	ying tian zhi zhang
+映向仇雠的镜影	ying xiang chou chou de jing ying
 影向祓行	ying xiang fu xing
 影像海螺	ying xiang hai luo
 鹰翔海滩	ying xiang hai tan
@@ -6125,6 +6226,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 与珍稀之鸟的短暂邂逅	yu zhen xi zhi niao de duan zan xie hou
 鱼之味	yu zhi wei
 羽状鳍翅	yu zhuang qi chi
+鱼子酱布林饼	yu zi jiang bu lin bing
 原初的那一位	yuan chu de na yi wei
 原初绿洲之初绽	yuan chu lv zhou zhi chu zhan
 原粹树脂	yuan cui shu zhi
@@ -6278,6 +6380,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 泽纳娜	ze na na
 泽维尔	ze wei er
 泽西切	ze xi qie
+憎恨与憎恨者的宝座	zeng hen yu zeng hen zhe de bao zuo
 赠予她惊喜	zeng yu ta jing xi
 炸春鲜	zha chun xian
 扎尔卡娅	zha er ka ya
@@ -6311,6 +6414,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 谵妄圣主的余哀	zhan wang sheng zhu de yu ai
 长杓之章	zhang biao zhi zhang
 长顺	zhang shun
+长峡深处的晶石城	zhang xia shen chu de jing shi cheng
 瘴雨蛮烟	zhang yu man yan
 召唤王大奖赛	zhao huan wang da jiang sai
 朝露之时	zhao lu zhi shi
@@ -6532,6 +6636,7 @@ I·伊万诺夫娜·N	i yi wan nuo fu na n
 自体自身之塔	zi ti zi shen zhi ta
 紫微	zi wei
 兹沃妮	zi wo ni
+自阴影中脱身	zi yin ying zhong tuo shen
 自由	zi you
 自有方圆	zi you fang yuan
 紫苑云霓	zi yuan yun ni

@@ -5,7 +5,7 @@
 # Generated from https://github.com/xicri/genshin-langdata
 ---
 name: genshin_en
-version: "2026-10-26"
+version: "2026-12-14"
 sort: by_weight
 ...
 
@@ -50,9 +50,11 @@ A Little Game	ALittleGame
 A Little Raid	ALittleRaid
 A Little Walk Home	ALittleWalkHome
 A Lone Ship In Guyun	ALoneShipInGuyun
+A Lovely Oasis Holiday	ALovelyOasisHoliday
 A Machine With Xenochromatic Ball Octopus Abilities	AMachineWithXenochromaticBallOctopusAbilities
 A Magical Mix	AMagicalMix
 A Message From the Junior	AMessageFromtheJunior
+A Mirror That Reflects the Foe	AMirrorThatReflectstheFoe
 A Muddy Bizarre Adventure	AMuddyBizarreAdventure
 A Mysterious Outsourced Contract	AMysteriousOutsourcedContract
 A Nameless Adventurer's Notes	ANamelessAdventurersNotes
@@ -86,6 +88,7 @@ A Thread of Dawn-Light	AThreadofDawnLight
 A Toast Beneath the Moon	AToastBeneaththeMoon
 A Tour of Wonders	ATourofWonders
 A Traveler on a Winter's Night	ATraveleronaWintersNight
+A Yesterday Sent From Beyond	AYesterdaySentFromBeyond
 Aamu	Aamu
 Aarav	Aarav
 Aarto	Aarto
@@ -125,6 +128,7 @@ Adelinde	Adelinde
 Adeptal energy	Adeptalenergy
 Adepti Seeker's Stove	AdeptiSeekersStove
 Adepti Sigil	AdeptiSigil
+Adeptus	Adeptus
 Adeptus' Temptation	AdeptusTemptation
 Adeptus name	Adeptusname
 Aderfi	Aderfi
@@ -164,6 +168,7 @@ Aino	Aino
 Aino's Toolbox	AinosToolbox
 Aisa Bathhouse	AisaBathhouse
 Aizen Medaka	AizenMedaka
+Ajaw	Ajaw
 Ajax	Ajax
 Ajilenakh Nut	AjilenakhNut
 Akademiya Extravaganza	AkademiyaExtravaganza
@@ -182,6 +187,7 @@ Alain Guillotin	AlainGuillotin
 Alatus	Alatus
 Alatus Chapter	AlatusChapter
 Albedo	Albedo
+Alberich	Alberich
 Albert	Albert
 Albizzi	Albizzi
 Alchemical Ascension	AlchemicalAscension
@@ -223,6 +229,7 @@ Alphonse	Alphonse
 Alrani	Alrani
 Alta Semita	AltaSemita
 Altar of Mirages	AltarofMirages
+Alvis	Alvis
 Alvo	Alvo
 Alyosha	Alyosha
 Alzbeta	Alzbeta
@@ -262,6 +269,7 @@ An Invitation From the Spark Knight	AnInvitationFromtheSparkKnight
 An Ode to Yonder City	AnOdetoYonderCity
 An Official Mission	AnOfficialMission
 An Omen of Annihilation and the Final Entreaty	AnOmenofAnnihilationandtheFinalEntreaty
+Anastasya	Anastasya
 Anastasya Feodorovna Snezhnaya	AnastasyaFeodorovnaSnezhnaya
 Anatole	Anatole
 Ancestral Temple	AncestralTemple
@@ -271,10 +279,12 @@ Ancient Colors	AncientColors
 Ancient Firewalker Spoonbill	AncientFirewalkerSpoonbill
 Ancient Glazeback Turtle	AncientGlazebackTurtle
 Ancient Iron Coin	AncientIronCoin
+Ancient Ironquill	AncientIronquill
 Ancient Mountain Path	AncientMountainPath
 Ancient Name	AncientName
 Ancient Sacred Mountain	AncientSacredMountain
 Ancient Scarlet-Plume Finch	AncientScarletPlumeFinch
+Ancient Streets Where Sorrows Linger	AncientStreetsWhereSorrowsLinger
 Ancient Watchowner	AncientWatchowner
 Andou	Andou
 Andreas	Andreas
@@ -374,6 +384,7 @@ Ararakalari	Ararakalari
 Ararycan	Ararycan
 Arasaka	Arasaka
 Arashakun	Arashakun
+Arataki	Arataki
 Arataki Gang	AratakiGang
 Arataki Itto	AratakiItto
 Arataki's Great and Glorious Drum	AratakisGreatandGloriousDrum
@@ -449,6 +460,7 @@ Assault Specialist Mek	AssaultSpecialistMek
 Assistant Instructor Yehyeh	AssistantInstructorYehyeh
 Astral Vulture's Crimson Plumage	AstralVulturesCrimsonPlumage
 Astrolabos Chapter	AstrolabosChapter
+Astrologist	Astrologist
 Astrologist Mona Megistus	AstrologistMonaMegistus
 At Least the Fish Know	AtLeasttheFishKnow
 Atapetra Conch	AtapetraConch
@@ -490,6 +502,8 @@ Avisura	Avisura
 Avrelian	Avrelian
 Awaiting the Dawn	AwaitingtheDawn
 Axis of the Secret Source	AxisoftheSecretSource
+Ayaka	Ayaka
+Ayato	Ayato
 Ayin	Ayin
 Ayn Al-Ahmar	AynAlAhmar
 Ayo	Ayo
@@ -542,6 +556,7 @@ Baofei	Baofei
 Baptiste	Baptiste
 Baraka	Baraka
 Baranov	Baranov
+Barbara	Barbara
 Barbara Pegg	BarbaraPegg
 Barbatos	Barbatos
 Barbatos Ratatouille	BarbatosRatatouille
@@ -563,6 +578,7 @@ Bathysmal Vishap Herd	BathysmalVishapHerd
 Battle Pass	BattlePass
 Battle of Imagined Arrays	BattleofImaginedArrays
 Battle of Revenge	BattleofRevenge
+Bay	Bay
 Bayda Harbor	BaydaHarbor
 Bayt Al-Hayah	BaytAlHayah
 Bayt Al-Muazzam	BaytAlMuazzam
@@ -570,6 +586,8 @@ Bayt Al-Sukr	BaytAlSukr
 Bazhenov	Bazhenov
 Beacon of the Reed Sea	BeaconoftheReedSea
 Beastly Rift	BeastlyRift
+Beasts Will Be Beasts	BeastsWillBeBeasts
+Beasts in a Gage	BeastsinaGage
 Beatrice	Beatrice
 Beaumont Workshop	BeaumontWorkshop
 Bedrock Keys	BedrockKeys
@@ -587,6 +605,7 @@ Belozersky	Belozersky
 Belsky	Belsky
 Belyi Tsar	BelyiTsar
 Benben	Benben
+Beneath Dust And Snow	BeneathDustAndSnow
 Beneath the Dragon-Queller	BeneaththeDragonQueller
 Bennett	Bennett
 Bennu	Bennu
@@ -722,6 +741,7 @@ Boreal Wolf's Milk Tooth	BorealWolfsMilkTooth
 Boreal Wolf's Nostalgia	BorealWolfsNostalgia
 Boreas	Boreas
 Boredom-Busting Bubblegum	BoredomBustingBubblegum
+Borrowing a Gold Coin From a Portrait	BorrowingaGoldCoinFromaPortrait
 Borscht	Borscht
 Bosacius	Bosacius
 Bosch	Bosch
@@ -740,6 +760,7 @@ Brass Bull Zhao	BrassBullZhao
 Brave Heart	BraveHeart
 Breacher Primus	BreacherPrimus
 Break the Sword Cemetery Seal	BreaktheSwordCemeterySeal
+Breezeborne Refrain	BreezeborneRefrain
 Breeze of Sabaa	BreezeofSabaa
 Breezy Snapshots	BreezySnapshots
 Brek	Brek
@@ -790,6 +811,7 @@ Butter Crab	ButterCrab
 Buturlina	Buturlina
 Bu'yun	Buyun
 Byakko Plain	ByakkoPlain
+Byaroza Station	ByarozaStation
 Bystrov	Bystrov
 CRIT Rate	CRITRate
 Cacahuatl	Cacahuatl
@@ -853,6 +875,7 @@ Catalyze	Catalyze
 Caterpillar	Caterpillar
 Cat's Tail	CatsTail
 Cauich	Cauich
+Caviar Blini	CaviarBlini
 Cazcal	Cazcal
 Ceaseless Training	CeaselessTraining
 Cecilia	Cecilia
@@ -866,6 +889,7 @@ Central Laboratory Ruins	CentralLaboratoryRuins
 Central Station	CentralStation
 Cerberus Chapter	CerberusChapter
 Ceremonial War-Plume	CeremonialWarPlume
+Cerny	Cerny
 Cesar	Cesar
 Chaco	Chaco
 Chagina	Chagina
@@ -900,6 +924,7 @@ Chard Lombro	ChardLombro
 Charity and Creativity	CharityandCreativity
 Charles	Charles
 Charlotte	Charlotte
+Charnaya	Charnaya
 Charnikova	Charnikova
 Chasca	Chasca
 Chasm Spelunkers	ChasmSpelunkers
@@ -932,6 +957,7 @@ Chevreuse	Chevreuse
 Chiba	Chiba
 Chic Badger	ChicBadger
 Chichikova	Chichikova
+Chicken Kitezhgrad	ChickenKitezhgrad
 Chicken-Mushroom Skewer	ChickenMushroomSkewer
 Chicken Tofu Pudding	ChickenTofuPudding
 Chicota	Chicota
@@ -948,7 +974,9 @@ Chime	Chime
 Chimeric Armored Beast	ChimericArmoredBeast
 Chimeric Burrowbeast	ChimericBurrowbeast
 Chimeric Core	ChimericCore
+Chimeric Crocohoof	ChimericCrocohoof
 Chimeric Horned Bear	ChimericHornedBear
+Chimeric Skorp	ChimericSkorp
 Chimeric Winged Elephant	ChimericWingedElephant
 Chimeric Winged Lion	ChimericWingedLion
 Chinju Forest	ChinjuForest
@@ -972,6 +1000,7 @@ Choudy	Choudy
 Chromatic Ode of Candies and Roses	ChromaticOdeofCandiesandRoses
 Chronicle of Shifting Stratagems	ChronicleofShiftingStratagems
 Chubby	Chubby
+Chudomirovich	Chudomirovich
 Chugunov	Chugunov
 Chulkaturin	Chulkaturin
 Chunk of Aerosiderite	ChunkofAerosiderite
@@ -999,6 +1028,7 @@ Circle of Embers	CircleofEmbers
 Circlet of Logos	CircletofLogos
 Cisoria Chapter	CisoriaChapter
 Citadel of Regzar	CitadelofRegzar
+Citadel of the Ancient Fae	CitadeloftheAncientFae
 Citlali	Citlali
 Citrus	Citrus
 City States Sigil	CityStatesSigil
@@ -1006,6 +1036,7 @@ City of Gold	CityofGold
 City of Hidden Runes	CityofHiddenRunes
 City of the Deceased	CityoftheDeceased
 Clarion of the Pale Star Army	ClarionofthePaleStarArmy
+Clash of Kings	ClashofKings
 Clash of Lone Blades	ClashofLoneBlades
 Claustroflora	Claustroflora
 Claw Convoy	ClawConvoy
@@ -1027,6 +1058,7 @@ Clink-Clank Krumkake Craftshop	ClinkClankKrumkakeCraftshop
 Clink Clank Legion	ClinkClankLegion
 Clitopho	Clitopho
 Clivus Capitolinus	ClivusCapitolinus
+Clockwork	Clockwork
 Clockwork Meka	ClockworkMeka
 Clockwork Princess	ClockworkPrincess
 Clorinde	Clorinde
@@ -1046,6 +1078,7 @@ Cocijo	Cocijo
 Cocogoat	Cocogoat
 Cocouik	Cocouik
 Coffee Beans	CoffeeBeans
+Coiled Core of Life	CoiledCoreofLife
 Cold-Cracked Shellshard	ColdCrackedShellshard
 Cold Cut Platter	ColdCutPlatter
 Cold Noodles with Mountain Delicacies	ColdNoodleswithMountainDelicacies
@@ -1054,6 +1087,7 @@ Collegium Phonascorum	CollegiumPhonascorum
 Collei	Collei
 Colorfall Cave	ColorfallCave
 Colorfall Cliffs	ColorfallCliffs
+Columbina	Columbina
 Columbina Hyposelenia	ColumbinaHyposelenia
 Come and Get It	ComeandGetIt
 Commission Quest	CommissionQuest
@@ -1061,6 +1095,7 @@ Common Axehead Fish	CommonAxeheadFish
 Common Chest	CommonChest
 Comonqui	Comonqui
 Companion Caper Chronicles	CompanionCaperChronicles
+Companions on the Frost Road	CompanionsontheFrostRoad
 Compound Bow	CompoundBow
 Concealed Claw	ConcealedClaw
 Concealed Land of Enigmas	ConcealedLandofEnigmas
@@ -1107,6 +1142,7 @@ Corder	Corder
 Core of Chu'ulel	CoreofChuulel
 Core of the Apparatus	CoreoftheApparatus
 Corps of Thirty	CorpsofThirty
+Corridor Beyond the Mirror	CorridorBeyondtheMirror
 Cosanzeana	Cosanzeana
 Cost-Effective Hook	CostEffectiveHook
 Counterfeit Classics	CounterfeitClassics
@@ -1165,6 +1201,7 @@ Cryo Archon	CryoArchon
 Cryo Cicin	CryoCicin
 Cryo Cicin Mage	CryoCicinMage
 Cryo Crystalfly	CryoCrystalfly
+Cryo Dragon	CryoDragon
 Cryo Hilichurl Grenadier	CryoHilichurlGrenadier
 Cryo Hilichurl Shooter	CryoHilichurlShooter
 Cryo Hypostasis	CryoHypostasis
@@ -1172,6 +1209,7 @@ Cryo Regisvine	CryoRegisvine
 Cryo Samachurl	CryoSamachurl
 Cryo Slime	CryoSlime
 Cryo Specter	CryoSpecter
+Cryo Treasure Compass	CryoTreasureCompass
 Cryo Whopperflower	CryoWhopperflower
 Crystal Beetle	CrystalBeetle
 Crystal Chunk	CrystalChunk
@@ -1179,6 +1217,7 @@ Crystal Core	CrystalCore
 Crystal Marrow	CrystalMarrow
 Crystal Prism	CrystalPrism
 Crystal Shrimp	CrystalShrimp
+Crystal-Tree Grotto	CrystalTreeGrotto
 Crystalfish	Crystalfish
 Crystalfly	Crystalfly
 Crystalfly Trap	CrystalflyTrap
@@ -1342,10 +1381,12 @@ Diderot	Diderot
 Die Heilige Sinfonie	DieHeiligeSinfonie
 Different Phantoms	DifferentPhantoms
 Dihua Marsh	DihuaMarsh
+Diluc	Diluc
 Diluc Ragnvindr	DilucRagnvindr
 Diluvies Chapter	DiluviesChapter
 Diminished Seventh Arpeggio	DiminishedSeventhArpeggio
 Dinner of Judgment	DinnerofJudgment
+Diona	Diona
 Diona Kätzlein	DionaKatzlein
 Diotima	Diotima
 Dip Yeuk	DipYeuk
@@ -1406,6 +1447,7 @@ Donya	Donya
 Doolan	Doolan
 Dopey Dazzler's Notes on Graffit	DopeyDazzlersNotesonGraffit
 Doppelgangers	Doppelgangers
+Dori	Dori
 Dori Sangemah Bay	DoriSangemahBay
 Dormant Fungal Nucleus	DormantFungalNucleus
 Dornman Port	DornmanPort
@@ -1414,6 +1456,7 @@ Dorokhov	Dorokhov
 Dough King	DoughKing
 Dougier	Dougier
 Down Time	DownTime
+Downtown Novokitezhgrad	DowntownNovokitezhgrad
 Dozorov	Dozorov
 Dracaena Somnolenta Chapter	DracaenaSomnolentaChapter
 Draco Rubedo Chapter	DracoRubedoChapter
@@ -1446,6 +1489,7 @@ Dreamy Paititi	DreamyPaititi
 Drifting Toward a Promised Sky	DriftingTowardaPromisedSky
 Drills by Lamplight	DrillsbyLamplight
 Driyosh	Driyosh
+Drogin	Drogin
 Drop of Tainted Water	DropofTaintedWater
 Dross of Pure Sacred Dewdrop	DrossofPureSacredDewdrop
 Drozdova	Drozdova
@@ -1539,6 +1583,7 @@ Ekaterina	Ekaterina
 Ekbert	Ekbert
 Elain	Elain
 Elchingen	Elchingen
+Elder Blighttree	ElderBlighttree
 Eleazar	Eleazar
 Electro	Electro
 Electro Abyss Mage	ElectroAbyssMage
@@ -1599,6 +1644,7 @@ Emblem of Severed Fate	EmblemofSeveredFate
 Emblem of Steadfast Valor	EmblemofSteadfastValor
 Emerald Orb	EmeraldOrb
 Emergency	Emergency
+Emergency Barricade	EmergencyBarricade
 Emergency Food	EmergencyFood
 Emilie	Emilie
 Emma	Emma
@@ -1625,6 +1671,7 @@ Energy Amplifier Initiation	EnergyAmplifierInitiation
 Energy Extraction Device	EnergyExtractionDevice
 Energy Nectar	EnergyNectar
 Energy Recharge	EnergyRecharge
+Energy-Replenishing Meal	EnergyReplenishingMeal
 Enghiene	Enghiene
 Engulfing Lightning	EngulfingLightning
 Enhanced Pneumousia Amplifier	EnhancedPneumousiaAmplifier
@@ -1665,6 +1712,7 @@ Eroded Scale-Feather	ErodedScaleFeather
 Eroded Sunfire	ErodedSunfire
 Eroding Avatar of Lava	ErodingAvatarofLava
 Escofier	Escofier
+Esfir	Esfir
 Esmond	Esmond
 Esnoir	Esnoir
 Esoteric Arrays	EsotericArrays
@@ -1680,6 +1728,7 @@ Ethereal Crystalscale Stone	EtherealCrystalscaleStone
 Ethereal Glimmershard	EtherealGlimmershard
 Etherlight Spindlelute	EtherlightSpindlelute
 Etherwing Moth	EtherwingMoth
+Eula	Eula
 Eula Lawrence	EulaLawrence
 Euphrasie	Euphrasie
 Eury	Eury
@@ -1737,6 +1786,7 @@ Fading Candle	FadingCandle
 Fading Twilight	FadingTwilight
 Fading Veteran	FadingVeteran
 Fagio	Fagio
+Fairy Wormwood	FairyWormwood
 Faissolle	Faissolle
 Faith Eternal	FaithEternal
 Fajeyi	Fajeyi
@@ -1801,6 +1851,7 @@ Fellflower	Fellflower
 Fellfrost Peak	FellfrostPeak
 Felonious Floaters	FeloniousFloaters
 Fengyun	Fengyun
+Feodorovna	Feodorovna
 Feofan Sergeyevich Veksel	FeofanSergeyevichVeksel
 Ferdinand	Ferdinand
 Ferigees	Ferigees
@@ -1838,6 +1889,7 @@ Firmin	Firmin
 Firnas	Firnas
 First Miasmic Contact	FirstMiasmicContact
 Firstborn Firesprite	FirstbornFiresprite
+Fischl	Fischl
 Fischl von Luftschloss Narfidort	FischlvonLuftschlossNarfidort
 Fish	Fish
 Fish-Flavored Toast	FishFlavoredToast
@@ -1954,6 +2006,7 @@ Forged Primal Light	ForgedPrimalLight
 Forged Sand Interrogator	ForgedSandInterrogator
 Forged Sand Javelineer	ForgedSandJavelineer
 Forged Sand Shieldbreaker	ForgedSandShieldbreaker
+Forged by the Golden Melody	ForgedbytheGoldenMelody
 Formalo Ray	FormaloRay
 Formation Estate	FormationEstate
 Forrest of Blessings	ForrestofBlessings
@@ -1982,8 +2035,10 @@ Fragment of a Golden Melody	FragmentofaGoldenMelody
 Fragment of an Ancient Chord	FragmentofanAncientChord
 Fragrant Cedar Wood	FragrantCedarWood
 Fragrant Mashed Potatoes	FragrantMashedPotatoes
+Frames of Fierce Splendor	FramesofFierceSplendor
 Fravashi Tree	FravashiTree
 Freda	Freda
+Frederica Gunnhildr	FredericaGunnhildr
 Free Verse	FreeVerse
 Freedom-Sworn	FreedomSworn
 Freeman	Freeman
@@ -2002,6 +2057,7 @@ From One Case to Another	FromOneCasetoAnother
 Front-Line Surveyor	FrontLineSurveyor
 Frontier Recon	FrontierRecon
 Frost	Frost
+Frost Collector	FrostCollector
 Frost-Etched Warrant	FrostEtchedWarrant
 FrostFlower Dew	FrostFlowerDew
 Frost Moon	FrostMoon
@@ -2010,6 +2066,7 @@ Frost-Weaved Dignity	FrostWeavedDignity
 Frostarm Lawachurl	FrostarmLawachurl
 Frostbearer	Frostbearer
 Frostbearing Tree	FrostbearingTree
+Frostbreath	Frostbreath
 Frosted Axehead Fish	FrostedAxeheadFish
 Frostfairy Flower	FrostfairyFlower
 Frostfin Whale	FrostfinWhale
@@ -2154,6 +2211,7 @@ Glazed Sand Crystal	GlazedSandCrystal
 Gleaming Lamp	GleamingLamp
 Glenfidia	Glenfidia
 Glimpses of Mysterious Inazuma	GlimpsesofMysteriousInazuma
+Glinin	Glinin
 Glittering Gemstones	GlitteringGemstones
 Gloomy Statuette	GloomyStatuette
 Glory	Glory
@@ -2232,9 +2290,11 @@ Grand Narukami Shrine	GrandNarukamiShrine
 Grand Sage	GrandSage
 Grandmaster Hanakado	GrandmasterHanakado
 Granna	Granna
+Granny	Granny
 Granny Itztli	GrannyItztli
 Granny Ruoxin	GrannyRuoxin
 Granny Shan	GrannyShan
+Granov	Granov
 Graph Adversarial Technology Experiment Log	GraphAdversarialTechnologyExperimentLog
 Graven Innocence	GravenInnocence
 Gray Crystal	GrayCrystal
@@ -2293,12 +2353,14 @@ Guide to Transience	GuidetoTransience
 Guide to Vagrancy	GuidetoVagrancy
 Guilan	Guilan
 Guili Plains	GuiliPlains
+Guillotin	Guillotin
 Guizhong	Guizhong
 Guizhong Ballista	GuizhongBallista
 Guiztli Path	GuiztliPath
 Guiztli Rudge	GuiztliRudge
 Gulab	Gulab
 Gulebu	Gulebu
+Gunnhildr	Gunnhildr
 Gunnhildr Clan	GunnhildrClan
 Gunther	Gunther
 Guoba	Guoba
@@ -2329,6 +2391,8 @@ Halberd	Halberd
 Halberd-Crest Bird	HalberdCrestBird
 Halcyon Jade Axe Marlin	HalcyonJadeAxeMarlin
 Halfdan	Halfdan
+Hall Beyond the Mirror	HallBeyondtheMirror
+Hallowed Plain	HallowedPlain
 Halsey	Halsey
 Halvamazd	Halvamazd
 Hamayumi	Hamayumi
@@ -2384,6 +2448,7 @@ Heavy Horn	HeavyHorn
 Hedvika	Hedvika
 Hedwig	Hedwig
 Heihachi	Heihachi
+Heizou	Heizou
 Helen	Helen
 Helene	Helene
 Hell	Hell
@@ -2395,6 +2460,7 @@ Her Palace Collapses Into the Blizzard	HerPalaceCollapsesIntotheBlizzard
 Her Past	HerPast
 Herbalist Gui	HerbalistGui
 Herblord	Herblord
+Heretic's Molten Blade	HereticsMoltenBlade
 Herman	Herman
 Hermanubis	Hermanubis
 Herne	Herne
@@ -2446,7 +2512,9 @@ Historia Antiqua Chapter	HistoriaAntiquaChapter
 Hitotsume	Hitotsume
 Hoarder Weasel Thief	HoarderWeaselThief
 Hoarfrost Core	HoarfrostCore
+Hoarfrost Soup	HoarfrostSoup
 Hollow Root of Life	HollowRootofLife
+Hollow of the Ancient Scaled One	HollowoftheAncientScaledOne
 Holy Blade of Narzissenkreuz	HolyBladeofNarzissenkreuz
 Holy Lyre der Himmel	HolyLyrederHimmel
 Home Lies Over the Ocean	HomeLiesOvertheOcean
@@ -2459,6 +2527,7 @@ Hopeful Heart	HopefulHeart
 Hopkins the Marvelous	HopkinstheMarvelous
 Horellou	Horellou
 Horken	Horken
+Horse	Horse
 Horsetail	Horsetail
 Hortus Euergetis	HortusEuergetis
 Hosseini	Hosseini
@@ -2466,6 +2535,7 @@ Hot Spring O'Clock	HotSpringOClock
 Hotel Bouffes d'ete	HotelBouffesdete
 Hotel Debord	HotelDebord
 Hourglass of Thunder	HourglassofThunder
+Hour of Ruin	HourofRuin
 Hour of Soothing Thunder	HourofSoothingThunder
 House of Daena	HouseofDaena
 House of Hesperides	HouseofHesperides
@@ -2473,6 +2543,7 @@ House of the Hearth	HouseoftheHearth
 Houzhang	Houzhang
 How to Make Friends	HowtoMakeFriends
 Hroptatyr	Hroptatyr
+Hu	Hu
 Hu Tao	HuTao
 Huachu	Huachu
 Huaguang Stone Forest	HuaguangStoneForest
@@ -2543,6 +2614,7 @@ Hymns of the For North	HymnsoftheForNorth
 Hyperbloom	Hyperbloom
 Hyperborea	Hyperborea
 Hyperion's Dirge	HyperionsDirge
+Hyposelenia	Hyposelenia
 Hypostyle Desert	HypostyleDesert
 Iansan	Iansan
 Iaune	Iaune
@@ -2552,6 +2624,7 @@ Icahua	Icahua
 Icayo	Icayo
 Ice Shield Hilichurl Guard	IceShieldHilichurlGuard
 Ice Shieldwall Mitachurl	IceShieldwallMitachurl
+Icebound Reflection	IceboundReflection
 Icebreaker's Resolve	IcebreakersResolve
 Icewind Suite	IcewindSuite
 Icy Issues	IcyIssues
@@ -2670,6 +2743,7 @@ Iratxa	Iratxa
 Iridescence Tour	IridescenceTour
 Iridescence Under the Tree's Shade	IridescenceUndertheTreesShade
 Iridescent Arataki Rockin' for Life Tour de Force of Awesomeness	IridescentAratakiRockinforLifeTourdeForceofAwesomeness
+Iridescent Aria	IridescentAria
 Iridescent Cloud-Striding	IridescentCloudStriding
 Iridescent Moon	IridescentMoon
 Iridescent Splendor	IridescentSplendor
@@ -2691,8 +2765,10 @@ Isle of Tozoz	IsleofTozoz
 Istaroth	Istaroth
 Istomina	Istomina
 Istoria	Istoria
+Itto	Itto
 Itty Bitty Octobaby	IttyBittyOctobaby
 Itzpapa	Itzpapa
+Itztli	Itztli
 Ivanovich	Ivanovich
 Ivar	Ivar
 Ix Ajkotz'i'j Iq'ismal Waxak	IxAjkotzijIqismalWaxak
@@ -2721,6 +2797,7 @@ Jade-Plumed Silverwing	JadePlumedSilverwing
 Jade Radish	JadeRadish
 Jade Seeker	JadeSeeker
 Jade Shield	JadeShield
+Jade Vista	JadeVista
 Jadefall's Splendor	JadefallsSplendor
 Jademouth	Jademouth
 Jadeplume Terrorshroom	JadeplumeTerrorshroom
@@ -2736,6 +2813,7 @@ Janusz	Janusz
 Jarjar	Jarjar
 Jarosznski	Jarosznski
 Jary	Jary
+Jean	Jean
 Jean Gunnhildr	JeanGunnhildr
 Jebrael	Jebrael
 Jeht	Jeht
@@ -2753,6 +2831,7 @@ Jiewu	Jiewu
 Jifang	Jifang
 Jill	Jill
 Jilliana	Jilliana
+Jin	Jin
 Jinghe	Jinghe
 Jinn Branch	JinnBranch
 Jinn Shrine	JinnShrine
@@ -2793,8 +2872,10 @@ Kaarina	Kaarina
 Kaboomball Kombat	KaboomballKombat
 Kachina	Kachina
 Kaede	Kaede
+Kaedehara	Kaedehara
 Kaedehara Kazuha	KaedeharaKazuha
 Kaeho	Kaeho
+Kaeya	Kaeya
 Kaeya Alberich	KaeyaAlberich
 Kageroumaru	Kageroumaru
 Kageuchi Handguard	KageuchiHandguard
@@ -2812,6 +2893,7 @@ Kama	Kama
 Kamei Munehisa	KameiMunehisa
 Kamenov	Kamenov
 Kamera	Kamera
+Kamisato	Kamisato
 Kamisato Ayaka	KamisatoAyaka
 Kamisato Ayato	KamisatoAyato
 Kamisato Clan	KamisatoClan
@@ -2847,10 +2929,12 @@ Katia	Katia
 Katsu Sandwich	KatsuSandwich
 Katsuragikiri Nagamasa	KatsuragikiriNagamasa
 Katya	Katya
+Kätzlein	Katzlein
 Kaulu	Kaulu
 Kauro	Kauro
 Kautilya	Kautilya
 Kaveh	Kaveh
+Kazuha	Kazuha
 Keijirou	Keijirou
 Keita	Keita
 Keqing	Keqing
@@ -2867,6 +2951,7 @@ Khemenu Temple	KhemenuTemple
 Khitrov	Khitrov
 Kholmogorov	Kholmogorov
 Kholodnaya	Kholodnaya
+Khrenov	Khrenov
 Khrustalev	Khrustalev
 Khvarena	Khvarena
 Khvarena Barrier	KhvarenaBarrier
@@ -2898,6 +2983,7 @@ Kiyeta	Kiyeta
 Klee	Klee
 Klim	Klim
 Klingsor	Klingsor
+Knave	Knave
 Knights of Favonius	KnightsofFavonius
 Knuckle Duckle	KnuckleDuckle
 Knyazev	Knyazev
@@ -2908,8 +2994,10 @@ Koharu	Koharu
 Koholasaur Dolls	KoholasaurDolls
 Koholasaur Whelp	KoholasaurWhelp
 Koholasaurus	Koholasaurus
+Kokomi	Kokomi
 Kokpon	Kokpon
 Kokuchuu	Kokuchuu
+Kolov	Kolov
 Komaniya Express	KomaniyaExpress
 Komina	Komina
 Komore Teahouse	KomoreTeahouse
@@ -2925,6 +3013,7 @@ Korybantes	Korybantes
 Koseki Village	KosekiVillage
 Kosekimaru	Kosekimaru
 Koshchei	Koshchei
+Koshkin	Koshkin
 Koski	Koski
 Kosterlitzky	Kosterlitzky
 Kouichi	Kouichi
@@ -2932,9 +3021,12 @@ Kozouppa	Kozouppa
 Kozue	Kozue
 Kreideprinz	Kreideprinz
 Kresnik Kristall	KresnikKristall
+Kresnik Kristall Mines	KresnikKristallMines
 Kresnik's Burning Heart	KresniksBurningHeart
 Kresnik's Torch	KresniksTorch
 Kristall Bug	KristallBug
+Kristall Refinery	KristallRefinery
+Kristallfold	Kristallfold
 Krodo	Krodo
 Kruchek	Kruchek
 Krumkake Bolt	KrumkakeBolt
@@ -2942,11 +3034,14 @@ Krylov	Krylov
 Ksenia	Ksenia
 Kshahrewar	Kshahrewar
 Kshama	Kshama
+K'uhul	Kuhul
 K'uhul Ajaw	KuhulAjaw
 Kujirai Momiji	KujiraiMomiji
+Kujou	Kujou
 Kujou Encampment	KujouEncampment
 Kujou Kamaji	KujouKamaji
 Kujou Sara	KujouSara
+Kuki	Kuki
 Kuki Shinobu	KukiShinobu
 Kukkia	Kukkia
 Kukulkan	Kukulkan
@@ -2977,6 +3072,7 @@ Kuzmichev	Kuzmichev
 Kuzmichi	Kuzmichi
 Kvass	Kvass
 Kweku	Kweku
+Kyryll	Kyryll
 Kyryll Chudomirovich Flins	KyryllChudomirovichFlins
 La Chanson d'Erinnyes	LaChansondErinnyes
 La Lettre a Focalors	LaLettreaFocalors
@@ -3072,6 +3168,7 @@ Lesser Lord Kusanali	LesserLordKusanali
 Lessig Lawrence	LessigLawrence
 Lestocq	Lestocq
 Leszek	Leszek
+Let Not All Rivers Run Dry	LetNotAllRiversRunDry
 Lev	Lev
 Levi	Levi
 Levonty	Levonty
@@ -3143,6 +3240,7 @@ Lion's Roar	LionsRoar
 Liouba	Liouba
 Lipphart	Lipphart
 Liriwu	Liriwu
+Lisa	Lisa
 Lisa Minci	LisaMinci
 Lisha	Lisha
 Li style	Listyle
@@ -3214,6 +3312,7 @@ Lucky Encounter in the Clouds	LuckyEncounterintheClouds
 Lucky Snow Delight	LuckySnowDelight
 Lucky Spin	LuckySpin
 Ludi Harpastum	LudiHarpastum
+Luftschloss	Luftschloss
 Luhua Landscape	LuhuaLandscape
 Luhua Pool	LuhuaPool
 Luke	Luke
@@ -3438,6 +3537,7 @@ Medyntsev	Medyntsev
 Mega-Meaty Sushi	MegaMeatySushi
 Mega Meka Melee	MegaMekaMelee
 Mega Radish	MegaRadish
+Megistus	Megistus
 Mehrak	Mehrak
 Melanta	Melanta
 Melies	Melies
@@ -3484,12 +3584,14 @@ Midsummer Courtyard	MidsummerCourtyard
 Midsummer Island Adventure	MidsummerIslandAdventure
 Mihir	Mihir
 Miitoboru	Miitoboru
+Mika	Mika
 Mika Schmidt	MikaSchmidt
 Mikage Furnace	MikageFurnace
 Mikawa Akane	MikawaAkane
 Mikawa Flower Festival	MikawaFlowerFestival
 Mikhail	Mikhail
 Mikko	Mikko
+Miko	Miko
 Mikoshi Chiyo	MikoshiChiyo
 Mikoshi Genichirou	MikoshiGenichirou
 Mikoshi Genjirou	MikoshiGenjirou
@@ -3507,9 +3609,11 @@ Mimetic Replication	MimeticReplication
 Mimi Tomo	MimiTomo
 Mimisbrunnr Books	MimisbrunnrBooks
 Minacious Isle	MinaciousIsle
+Minci	Minci
 Mingxiao Lantern	MingxiaoLantern
 Mingxing Jewelry	MingxingJewelry
 Mingyun Village	MingyunVillage
+Mini	Mini
 Mini Asha Pockets	MiniAshaPockets
 Mini Durin	MiniDurin
 Ministry of Civil Affairs	MinistryofCivilAffairs
@@ -3556,6 +3660,7 @@ Mitya	Mitya
 Mixed Yakisoba	MixedYakisoba
 Miyuki	Miyuki
 Miztli	Miztli
+Mizuki	Mizuki
 Mocking Mask	MockingMask
 Moco	Moco
 Modeste	Modeste
@@ -3569,6 +3674,7 @@ Moment of Respite	MomentofRespite
 Moment of Syzygy	MomentofSyzygy
 Momiji-Dyed Court	MomijiDyedCourt
 Momoyo	Momoyo
+Mona	Mona
 Mondstadt	Mondstadt
 Mondstadt General Goods	MondstadtGeneralGoods
 Mondstadt Grilled Fish	MondstadtGrilledFish
@@ -3622,6 +3728,7 @@ Moricztill	Moricztill
 Moritz	Moritz
 Morning Dew's Moment	MorningDewsMoment
 Morris	Morris
+Mors	Mors
 Morte Region	MorteRegion
 Moshiri Ceremonial Site	MoshiriCeremonialSite
 Moshiri Kara	MoshiriKara
@@ -3707,6 +3814,7 @@ Naphis	Naphis
 Nappa	Nappa
 Nara	Nara
 Narcissus	Narcissus
+Narfidort	Narfidort
 Narrow Inquiry	NarrowInquiry
 Narukami Island	NarukamiIsland
 Narukami's Affection	NarukamisAffection
@@ -3737,6 +3845,7 @@ Neko Is a Cat	NekoIsaCat
 Nekrasov	Nekrasov
 Nellan	Nellan
 Nemesis of Coppelius	NemesisofCoppelius
+Nemka	Nemka
 Neo Akasha Terminal	NeoAkashaTerminal
 Nepecha	Nepecha
 Nereides Chapter	NereidesChapter
@@ -3746,6 +3855,7 @@ Netsuke no Gen Crafts	NetsukenoGenCrafts
 Neuvillette	Neuvillette
 Nevedomskaya	Nevedomskaya
 Never-Ending Battle	NeverEndingBattle
+New Bough	NewBough
 New Chronicles of the Six Kitsune	NewChroniclesoftheSixKitsune
 New Fontaine Research Institute	NewFontaineResearchInstitute
 New Year's Cheer	NewYearsCheer
@@ -3753,6 +3863,7 @@ Newborn Tainted Hydro Phantasm	NewbornTaintedHydroPhantasm
 Nezhdanov	Nezhdanov
 Nibelung	Nibelung
 Nice to Meet You	NicetoMeetYou
+Nicole	Nicole
 Nicole Reeyn	NicoleReeyn
 Night Jade	NightJade
 Night Kingdom	NightKingdom
@@ -3824,8 +3935,10 @@ Northlander Polearm Billet	NorthlanderPolearmBillet
 Northlander Sword Billet	NorthlanderSwordBillet
 Nostoi Region	NostoiRegion
 Nothing Passage	NothingPassage
+Novokitezhgrad	Novokitezhgrad
 Now's No Time for Tears	NowsNoTimeforTears
 Noy	Noy
+Nukvah	Nukvah
 Numbering Machine	NumberingMachine
 Nur	Nur
 Nursery of Lost Dreams	NurseryofLostDreams
@@ -3843,6 +3956,7 @@ Oathsworn Eye	OathswornEye
 Obata	Obata
 Oberon	Oberon
 Oblation of the Far-North Scions	OblationoftheFarNorthScions
+Obrenov	Obrenov
 Obscuring Cell	ObscuringCell
 Obsidian Codex	ObsidianCodex
 Obsidian Totem Pole	ObsidianTotemPole
@@ -3880,6 +3994,7 @@ Old Core of Chu'ulel	OldCoreofChuulel
 Old Finch	OldFinch
 Old Friends and New Knowledge	OldFriendsandNewKnowledge
 Old Handguard	OldHandguard
+Old Kitezhgrad	OldKitezhgrad
 Old Merc's Pal	OldMercsPal
 Old Notes and New Friends	OldNotesandNewFriends
 Old Sanatorium Site	OldSanatoriumSite
@@ -3939,6 +4054,7 @@ Orobashi no Mikoto	OrobashinoMikoto
 Orobashi's Legacy	OrobashisLegacy
 Ororon	Ororon
 Orqo	Orqo
+Ortwin	Ortwin
 Osawe	Osawe
 Osial	Osial
 Osipova	Osipova
@@ -3982,6 +4098,7 @@ Painted Presents	PaintedPresents
 Paivio	Paivio
 Pakaa Nui	PakaaNui
 Palace in a Pool	PalaceinaPool
+Palace of Glacial Reflections	PalaceofGlacialReflections
 Palais Mermonia	PalaisMermonia
 Pale Crown Palace	PaleCrownPalace
 Pale Fire	PaleFire
@@ -4035,8 +4152,10 @@ Peak of Vindagnyr	PeakofVindagnyr
 Pearl Galley	PearlGalley
 Pecherskaya	Pecherskaya
 Peculiar Pinion	PeculiarPinion
+Pegg	Pegg
 Pelageya	Pelageya
 Pele Nui	PeleNui
+Penumbral Escape	PenumbralEscape
 Pepe	Pepe
 Perch Proliferating Organism	PerchProliferatingOrganism
 Percussive Prancing Mushroom	PercussivePrancingMushroom
@@ -4155,6 +4274,7 @@ Ponum de Ambra Chapter	PonumdeAmbraChapter
 Popcorn	Popcorn
 Pop's Teas	PopsTeas
 Pops Zhou	PopsZhou
+Port Belovodye	PortBelovodye
 Port Ormos	PortOrmos
 Portable Aerodynamic Gelatinous Bubble Generator	PortableAerodynamicGelatinousBubbleGenerator
 Portable Bearing	PortableBearing
@@ -4202,6 +4322,7 @@ Primordial Jade Cutter	PrimordialJadeCutter
 Primordial Jade Winged-Spear	PrimordialJadeWingedSpear
 Prince	Prince
 Princeps Cretaceus Chapter	PrincepsCretaceusChapter
+Princess	Princess
 Princess Mina of the Fallen Nation	PrincessMinaoftheFallenNation
 Prinzessin der Verurteilung	PrinzessinderVerurteilung
 Priorities First	PrioritiesFirst
@@ -4230,6 +4351,7 @@ Prototype Rancour	PrototypeRancour
 Prototype Starglitter	PrototypeStarglitter
 Provender Proliferating Organism	ProvenderProliferatingOrganism
 Prune	Prune
+Prusten	Prusten
 Pseudo-Stamens	PseudoStamens
 Pseudoshark Unihornfish	PseudosharkUnihornfish
 Pseudostar Pedestal	PseudostarPedestal
@@ -4328,9 +4450,11 @@ Radomir	Radomir
 Radoslaw	Radoslaw
 Rag and Bone Shop	RagandBoneShop
 Ragin	Ragin
+Ragnvindr	Ragnvindr
 Ragnvindr Clan	RagnvindrClan
 Rahetar	Rahetar
 Rahman	Rahman
+Raiden	Raiden
 Raiden Gokaden	RaidenGokaden
 Raiden Shogun	RaidenShogun
 Raimei Angelfish	RaimeiAngelfish
@@ -4403,12 +4527,14 @@ Redrot Bait	RedrotBait
 Reed Miller XIII	ReedMillerXIII
 Reel Ad-Venture	ReelAdVenture
 Reetta	Reetta
+Reeyn	Reeyn
 Refinement Material	RefinementMaterial
 Refractive Bud	RefractiveBud
 Refreshing Lakka Bait	RefreshingLakkaBait
 Regrator	Regrator
 Regulatory Issues	RegulatoryIssues
 Reign of Violet	ReignofViolet
+Reinforce Combat Zone	ReinforceCombatZone
 Reinforced Drive Shaft	ReinforcedDriveShaft
 Reins of Revival	ReinsofRevival
 Reko	Reko
@@ -4529,16 +4655,19 @@ Rotor Hovering Daybed	RotorHoveringDaybed
 Roulette Special	RouletteSpecial
 Rovere Pellicia	RoverePellicia
 Rowboat's Wake	RowboatsWake
+Rowdy Beast Host	RowdyBeastHost
 Royal Bow	RoyalBow
 Royal Energy Commission of Snezhnaya	RoyalEnergyCommissionofSnezhnaya
 Royal Flora	RoyalFlora
 Royal Greatsword	RoyalGreatsword
+Royal Grilled Fish	RoyalGrilledFish
 Royal Grimoire	RoyalGrimoire
 Royal Longsword	RoyalLongsword
 Royal Masque	RoyalMasque
 Royal Military Academy	RoyalMilitaryAcademy
 Royal Plume	RoyalPlume
 Royal Pocket Watch	RoyalPocketWatch
+Royal Railway Transport Bureau	RoyalRailwayTransportBureau
 Royal Silver Urn	RoyalSilverUrn
 Royal Spear	RoyalSpear
 Rozel	Rozel
@@ -4562,6 +4691,7 @@ Ruin Sentinel	RuinSentinel
 Ruin Serpent	RuinSerpent
 Ruined Armament Workshop	RuinedArmamentWorkshop
 Ruined Hilt	RuinedHilt
+Ruins Beyond the Mirror	RuinsBeyondtheMirror
 Ruins of Dahri	RuinsofDahri
 Ruins of Thirsting Capital	RuinsofThirstingCapital
 Rukkhashava Mushrooms	RukkhashavaMushrooms
@@ -4593,6 +4723,7 @@ Sacrificial Greatsword	SacrificialGreatsword
 Sacrificial Jade	SacrificialJade
 Sacrificial Sword	SacrificialSword
 Sadife	Sadife
+Sadunova	Sadunova
 Safe Engagement Training	SafeEngagementTraining
 Safhe Shatranj	SafheShatranj
 Safonov	Safonov
@@ -4641,8 +4772,10 @@ Sanden	Sanden
 Sandrone	Sandrone
 Sands of Eon	SandsofEon
 Sangayaki	Sangayaki
+Sangemah	Sangemah
 Sango	Sango
 Sango Pearl	SangoPearl
+Sangonomiya	Sangonomiya
 Sangonomiya Chronicles	SangonomiyaChronicles
 Sangonomiya Kokomi	SangonomiyaKokomi
 Sangonomiya Shrine	SangonomiyaShrine
@@ -4695,6 +4828,7 @@ Scattered Piece of Decarabian's Dream	ScatteredPieceofDecarabiansDream
 Scattered Ruins	ScatteredRuins
 Scent of Spring	ScentofSpring
 Scheffield	Scheffield
+Schmidt	Schmidt
 Scholar	Scholar
 Scholar's Bookmark	ScholarsBookmark
 Scholar's Clock	ScholarsClock
@@ -4771,6 +4905,7 @@ Sethos	Sethos
 Seven-Colored Statue	SevenColoredStatue
 Severelk	Severelk
 Seymour	Seymour
+Sezhna	Sezhna
 Shackles of the Dandelion Gladiator	ShacklesoftheDandelionGladiator
 Shadow Lantern	ShadowLantern
 Shadow Realms	ShadowRealms
@@ -4799,6 +4934,7 @@ Sharp Arrowhead	SharpArrowhead
 Sharpshooter on Hand	SharpshooteronHand
 Sharpshooter's Oath	SharpshootersOath
 Shatskaya	Shatskaya
+Shattered Stability Anchor	ShatteredStabilityAnchor
 Shattered Toytanium Mines	ShatteredToytaniumMines
 Shattering Ice	ShatteringIce
 Shatterstone Breacher Primus	ShatterstoneBreacherPrimus
@@ -4814,6 +4950,7 @@ Sherilyn	Sherilyn
 Shesepankh	Shesepankh
 Shiba Murasaki	ShibaMurasaki
 Shigeru	Shigeru
+Shikanoin	Shikanoin
 Shikanoin Heizou	ShikanoinHeizou
 Shiki Taishou	ShikiTaishou
 Shiliu	Shiliu
@@ -4824,6 +4961,7 @@ Shimmering Nectar	ShimmeringNectar
 Shimura Kanbei	ShimuraKanbei
 Shimura's	Shimuras
 Shinnojou	Shinnojou
+Shinobu	Shinobu
 Shinozuka	Shinozuka
 Shirikoro Peak	ShirikoroPeak
 Shishkin	Shishkin
@@ -4836,6 +4974,7 @@ Shivada Jade Sliver	ShivadaJadeSliver
 Shmeleva	Shmeleva
 Shoal's Haven	ShoalsHaven
 Shocking Essential Oil	ShockingEssentialOil
+Shogun	Shogun
 Shogunate	Shogunate
 Should We Meet Again	ShouldWeMeetAgain
 Shousei	Shousei
@@ -4872,6 +5011,7 @@ Silver Bottle Courtyard	SilverBottleCourtyard
 Silver Companion	SilverCompanion
 Silver Fir Wood	SilverFirWood
 Silver Goblet of the Pristine Sea	SilverGobletofthePristineSea
+Silver Light	SilverLight
 Silver Raven Insignia	SilverRavenInsignia
 Silver Sword	SilverSword
 Silver Talisman of the Forest Dew	SilverTalismanoftheForestDew
@@ -4927,6 +5067,7 @@ Smirnova	Smirnova
 Smoked Fish Steak	SmokedFishSteak
 Smoked Fowl	SmokedFowl
 Smoldering Pearl	SmolderingPearl
+Smolin	Smolin
 Snapdragon	Snapdragon
 Snapshots	Snapshots
 Snare Hook	SnareHook
@@ -4946,12 +5087,16 @@ Snow Weasel	SnowWeasel
 Snowball Blooms Atop Snowfields	SnowballBloomsAtopSnowfields
 Snowball Flower	SnowballFlower
 Snowboar	Snowboar
+Snowborn Heart of Ignorance	SnowbornHeartofIgnorance
+Snowborn Heartshard	SnowbornHeartshard
+Snowborn Mirrorheart	SnowbornMirrorheart
 Snow on the Hearth	SnowontheHearth
 Snowrealm Okroshkas	SnowrealmOkroshkas
 Snowrealm Visitors	SnowrealmVisitors
 Snowstrider	Snowstrider
 Snowswept Memory	SnowsweptMemory
 Snowtrace	Snowtrace
+Snowy Nocturne	SnowyNocturne
 Soba Noodles	SobaNoodles
 Sobek	Sobek
 Sobek Oasis	SobekOasis
@@ -4961,6 +5106,7 @@ Sofya	Sofya
 Soga Sumidaryu Sakon Shigehira	SogaSumidaryuSakonShigehira
 Sojourner's Battle Pass	SojournersBattlePass
 Sojourns of the Barking Fox	SojournsoftheBarkingFox
+Sokov	Sokov
 Sol Invictus Chapter	SolInvictusChapter
 Solar Pearl	SolarPearl
 Sole of the Deep	SoleoftheDeep
@@ -5046,6 +5192,7 @@ Springs of Hidden jade	SpringsofHiddenjade
 Springtime Charms	SpringtimeCharms
 Springvale	Springvale
 Sprinting Stratagems	SprintingStratagems
+Sprout Node of Life	SproutNodeofLife
 Sproutie	Sproutie
 Squirrel Fish	SquirrelFish
 Sretomorozsk	Sretomorozsk
@@ -5056,7 +5203,9 @@ Staff of the Scarlet Sands	StaffoftheScarletSands
 Stained Mask	StainedMask
 Stainless Bloom	StainlessBloom
 Stanley	Stanley
+Star-Piercing Canyon	StarPiercingCanyon
 Star-Seeker's Sojourn	StarSeekersSojourn
+Staranov	Staranov
 Starconch	Starconch
 Starfell Lake	StarfellLake
 Starfell Valley	StarfellValley
@@ -5118,6 +5267,7 @@ Streaming Essential Oil	StreamingEssentialOil
 Streaming Projector	StreamingProjector
 Street Fighting Fontainian	StreetFightingFontainian
 Streetward Rambler	StreetwardRambler
+Stress Block Smashing Project	StressBlockSmashingProject
 Stretchy Anemo Fungus	StretchyAnemoFungus
 Stretchy Geo Fungus	StretchyGeoFungus
 Stretchy Pyro Fungus	StretchyPyroFungus
@@ -5140,6 +5290,7 @@ Sucrose	Sucrose
 Suda's Flow	SudasFlow
 Sugardew Bait	SugardewBait
 Suigetsu Pool	SuigetsuPool
+Sukhanov	Sukhanov
 Sukhovykh	Sukhovykh
 Sukhrab	Sukhrab
 Sulfurous Veins	SulfurousVeins
@@ -5261,6 +5412,7 @@ Tang Wen	TangWen
 Tang Yigang	TangYigang
 Tanit Camps	TanitCamps
 Tanit tribe	Tanittribe
+Tao	Tao
 Tao Dou	TaoDou
 Tapirus Somniator Chapter	TapirusSomniatorChapter
 Taraneh	Taraneh
@@ -5343,6 +5495,7 @@ Tepal	Tepal
 Tepeacac Rise	TepeacacRise
 Tepetlisaur Whelp	TepetlisaurWhelp
 Tepetlisaurus	Tepetlisaurus
+Teplo Oasis	TeploOasis
 Teppei	Teppei
 Tequemecam Valley	TequemecamValley
 Teticpac Peak	TeticpacPeak
@@ -5355,6 +5508,7 @@ Teyvat Fried Egg	TeyvatFriedEgg
 Teyvat Travel Guide	TeyvatTravelGuide
 Thalatta Submarine Canyon	ThalattaSubmarineCanyon
 That Which Was Once Ehecatl	ThatWhichWasOnceEhecatl
+The	The
 The Adventurers' Guild's Affairs	TheAdventurersGuildsAffairs
 The Akademiya	TheAkademiya
 The Alley Flash	TheAlleyFlash
@@ -5372,6 +5526,7 @@ The Call of Mystical Martial Arts	TheCallofMysticalMartialArts
 The Captain	TheCaptain
 The Case of the Crafting Bench	TheCaseoftheCraftingBench
 The Cat's Trail	TheCatsTrail
+The Central Hub	TheCentralHub
 The Chasm	TheChasm
 The Chasm Charters	TheChasmCharters
 The Chasm Delvers	TheChasmDelvers
@@ -5383,8 +5538,10 @@ The Coordinates of Sun and Rain	TheCoordinatesofSunandRain
 The Crane Returns on the Wind	TheCraneReturnsontheWind
 The Crux Clash	TheCruxClash
 The Crux Fleet	TheCruxFleet
+The Crystal City in the Gorge's Depths	TheCrystalCityintheGorgesDepths
 The Dark Valley	TheDarkValley
 The Daybreak Chronicles	TheDaybreakChronicles
+The Days of Old Were Days of Snow	TheDaysofOldWereDaysofSnow
 The Dirge of Bilqis	TheDirgeofBilqis
 The Disturbance Caused by Theft	TheDisturbanceCausedbyTheft
 The Divine Damsel of Devastation	TheDivineDamselofDevastation
@@ -5442,6 +5599,7 @@ The Jade Mystery	TheJadeMystery
 The Jester	TheJester
 The Journey Home	TheJourneyHome
 The Joyous Floating Island	TheJoyousFloatingIsland
+The Kind Soul Who Brings Bread	TheKindSoulWhoBringsBread
 The Knave	TheKnave
 The Korolevskiy Theater	TheKorolevskiyTheater
 The Last Survivor of Tenochtzitoc	TheLastSurvivorofTenochtzitoc
@@ -5576,6 +5734,8 @@ Thrilling Tales of Dragon Slayers	ThrillingTalesofDragonSlayers
 Throne of the Primal Fire	ThroneofthePrimalFire
 Through Mists of Smoke and Forests Dark	ThroughMistsofSmokeandForestsDark
 Through the Mists	ThroughtheMists
+Through the Start-Piercing Valley	ThroughtheStartPiercingValley
+Thrud	Thrud
 Thunder Barrier	ThunderBarrier
 Thunder Manifestation	ThunderManifestation
 Thunder Sakura Bough	ThunderSakuraBough
@@ -5715,6 +5875,7 @@ Tri-Flavored Skewer	TriFlavoredSkewer
 Tri-Lakshana Creature	TriLakshanaCreature
 Tri-Yana Seed	TriYanaSeed
 Trial Grounds of Thunder	TrialGroundsofThunder
+Trial of Usurpation	TrialofUsurpation
 Trial of Valor	TrialofValor
 Trial of the Bastion	TrialoftheBastion
 Trials of the Brave Warrior	TrialsoftheBraveWarrior
@@ -5833,9 +5994,11 @@ Unyielding	Unyielding
 Unyielding Delusion of the Far-North Scions	UnyieldingDelusionoftheFarNorthScions
 Upon a Flowery Field of Grass	UponaFloweryFieldofGrass
 Upstream Variations	UpstreamVariations
+Up to Snow Good	UptoSnowGood
 Uraku Misugiri	UrakuMisugiri
 Urgent Neko Parcel	UrgentNekoParcel
 Urgent Repairs	UrgentRepairs
+Urkin	Urkin
 Ursa	Ursa
 Ursula	Ursula
 Urubamba	Urubamba
@@ -6061,6 +6224,7 @@ Waterfall Wen	WaterfallWen
 Waterlogged Ruins	WaterloggedRuins
 Waters of Lethe	WatersofLethe
 Wave-Kissed Sands	WaveKissedSands
+Wavebinder	Wavebinder
 Wavebreaker's Fin	WavebreakersFin
 Wavechaser Plain	WavechaserPlain
 Waverider	Waverider
@@ -6094,6 +6258,8 @@ Wheat	Wheat
 Wheel	Wheel
 When Flowers Bloom	WhenFlowersBloom
 When War Songs Rise	WhenWarSongsRise
+Where Scales and Calamitous Crystals Remain	WhereScalesandCalamitousCrystalsRemain
+Where Shadows Drift and Flow in the Mine Depths	WhereShadowsDriftandFlowintheMineDepths
 Where Waves Meet the Reef	WhereWavesMeettheReef
 Where the Springs Return	WheretheSpringsReturn
 Whirling Cryo Fungus	WhirlingCryoFungus
@@ -6104,6 +6270,7 @@ Whisper Beneath the Waves	WhisperBeneaththeWaves
 Whispering Woods	WhisperingWoods
 Whisper in the Woods	WhisperintheWoods
 Whispers of Stars and Smoke	WhispersofStarsandSmoke
+White	White
 White Birch Snowgrave	WhiteBirchSnowgrave
 White Chestnut Oak Wood	WhiteChestnutOakWood
 White Horse Adeptus	WhiteHorseAdeptus
@@ -6161,12 +6328,16 @@ Wings of Descension	WingsofDescension
 Wings of Fate's Course Intertwined	WingsofFatesCourseIntertwined
 Wings of First Flight	WingsofFirstFlight
 Wings of Golden Flight	WingsofGoldenFlight
+Wings of Leisurely Moment	WingsofLeisurelyMoment
 Wings of Soaring Flame	WingsofSoaringFlame
+Wings of Starry Winterfrost	WingsofStarryWinterfrost
 Wings of the Forest	WingsoftheForest
 Wings of the Silent Moon	WingsoftheSilentMoon
 Wings of the Stormstrider	WingsoftheStormstrider
+Wingspan Peak	WingspanPeak
 Winslow	Winslow
 Winter Icelea	WinterIcelea
+Winter's Heavy Heart	WintersHeavyHeart
 Wisdom Orb	WisdomOrb
 Wise Doctor's Pinion	WiseDoctorsPinion
 Wish	Wish
@@ -6247,6 +6418,7 @@ Xueyoni	Xueyoni
 Yachimatahiko's Trial	YachimatahikosTrial
 Yachimatahime's Trial	YachimatahimesTrial
 Yadova	Yadova
+Yae	Yae
 Yae Miko	YaeMiko
 Yae Publishing House	YaePublishingHouse
 Yae Publishing House's Invitation	YaePublishingHousesInvitation
@@ -6254,6 +6426,7 @@ Yaguzhinsky	Yaguzhinsky
 Yamada	Yamada
 Yamashiro Kenta	YamashiroKenta
 Yamaue	Yamaue
+Yan	Yan
 Yanbo	Yanbo
 Yan'er	Yaner
 Yanfei	Yanfei
@@ -6320,10 +6493,12 @@ Yuhua	Yuhua
 Yujing Terrace	YujingTerrace
 Yukio	Yukio
 Yumemiru Wood	YumemiruWood
+Yumemizuki	Yumemizuki
 Yumemizuki Mizuki	YumemizukiMizuki
 Yumkasaur Whelp	YumkasaurWhelp
 Yumkasaurus	Yumkasaurus
 Yummy Yum Cha	YummyYumCha
+Yun	Yun
 Yun-Han Opera Troupe	YunHanOperaTroupe
 Yun Jin	YunJin
 Yundan	Yundan
@@ -6453,6 +6628,7 @@ the Sponsian	theSponsian
 the mighty and illuminated adepti	themightyandilluminatedadepti
 the old hag	theoldhag
 tumbleweed	tumbleweed
+von	von
 water cannon	watercannon
 weekly boss	weeklyboss
 wisdom	wisdom
